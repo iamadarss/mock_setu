@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Setu — Minimalist CBT Mock Test Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Global Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Top Navbar (Hidden in CBT Mode) -->
+  <header id="site-navbar" class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Mock Setu Home">
+        <span class="logo-placeholder">[Mock Setu Logo]</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#admin" class="nav-link" data-nav="admin">Admin Panel</a>
+        <a
+          href="https://github.com/your-repo"
+          class="nav-icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub Repository"
+          title="GitHub Repository"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main">
+    <!-- ==================== VIEW 1: HOMEPAGE ==================== -->
+    <section id="view-home" class="view active">
+      <div class="container">
+        <div class="hero">
+          <p class="hero-eyebrow">Distraction-Free Exam Practice</p>
+          <h1 class="hero-title">Authentic CBT Mock Tests for Indian Competitive Exams.</h1>
+          <p class="hero-subtitle">
+            Practice SSC, Banking, and Railways exams in a clean, bilingual (English &amp; हिंदी) Computer-Based Test interface with real-time scoring and built-in question management.
+          </p>
+          <div class="hero-actions">
+            <button type="button" id="btn-home-start" class="btn btn-primary btn-lg">Start Mock</button>
+          </div>
+        </div>
+
+        <div class="editorial-sections">
+          <article class="editorial-row">
+            <div class="editorial-num">01</div>
+            <div class="editorial-body">
+              <h2>Authentic CBT Exam Environment</h2>
+              <p>
+                Full-screen test mode modeled after real Indian CBT portals—complete with a live countdown timer, color-coded question palette, mark-for-review workflow, and instant English/Hindi toggling.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-row">
+            <div class="editorial-num">02</div>
+            <div class="editorial-body">
+              <h2>Customizable Subject Selection</h2>
+              <p>
+                Attempt full-length papers or focus on specific subjects like Quantitative Aptitude or Reasoning. The test timer scales automatically to match your selected subjects.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-row">
+            <div class="editorial-num">03</div>
+            <div class="editorial-body">
+              <h2>Built-in Question Management</h2>
+              <p>
+                Add, edit, or delete bilingual questions directly in the Admin Panel, or bulk-import question sets using a simple JSON file—all persisted locally in your browser.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <span class="logo-placeholder">[Mock Setu Logo]</span>
+            <p class="footer-tagline">Minimalist CBT mock test &amp; admin platform.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#home" data-nav="home">Home</a>
+            <a href="#select" data-nav="select">Start Mock</a>
+            <a href="#admin" data-nav="admin">Admin Panel</a>
+            <a href="https://github.com/your-repo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          <div class="footer-copy">&copy; 2026 Mock Setu</div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW 2: EXAM & SUBJECT SELECTION ==================== -->
+    <section id="view-select" class="view" hidden>
+      <div class="container select-container">
+        <div class="page-header">
+          <h1>Configure Your Mock Test</h1>
+          <p class="text-secondary">Search any exam or select a category, paper, and subjects to begin.</p>
+        </div>
+
+        <!-- Quick Search Bar -->
+        <div class="exam-search-wrap">
+          <input
+            type="search"
+            id="exam-search-input"
+            class="exam-search-input"
+            placeholder="Search any exam (e.g., CTET, Agniveer, UP Police, SSC CGL)..."
+            aria-label="Search any exam"
+          />
+        </div>
+
+        <!-- Step 1: Category -->
+        <div class="step-block">
+          <h2 class="step-title">Step 1 — Select Exam Category</h2>
+          <div id="category-list" class="option-pill-group"></div>
+        </div>
+
+        <!-- Step 2: Specific Exam -->
+        <div id="step-exam" class="step-block" hidden>
+          <h2 class="step-title">Step 2 — Select Specific Exam</h2>
+          <div id="exam-list" class="exam-list"></div>
+        </div>
+
+        <!-- Step 3: Subject Checkboxes & Timer -->
+        <div id="step-subjects" class="step-block" hidden>
+          <h2 class="step-title">Step 3 — Select Subjects &amp; Timer</h2>
+          <div id="subject-list" class="subject-list"></div>
+
+          <div class="selection-summary">
+            <div class="summary-stat">
+              <span class="summary-label">Selected Subjects</span>
+              <strong id="summary-subjects-count">0</strong>
+            </div>
+            <div class="summary-stat">
+              <span class="summary-label">Available Questions</span>
+              <strong id="summary-questions-count">0</strong>
+            </div>
+            <div class="summary-stat">
+              <label for="custom-timer-input" class="summary-label">Duration (Minutes)</label>
+              <input
+                type="number"
+                id="custom-timer-input"
+                class="timer-input"
+                min="1"
+                max="300"
+                value="15"
+              />
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button type="button" id="btn-start-test" class="btn btn-primary btn-lg" disabled>
+              Start Test
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: AUTHENTIC CBT MODE ==================== -->
+    <section id="view-cbt" class="view cbt-view" hidden>
+      <!-- Top Exam Header -->
+      <header class="cbt-header">
+        <div class="cbt-header-left">
+          <span id="cbt-exam-name" class="cbt-exam-title">Exam Name</span>
+          <div id="cbt-subject-tabs" class="cbt-subject-tabs" role="tablist"></div>
+        </div>
+        <div class="cbt-header-right">
+          <div class="lang-toggle" role="group" aria-label="Language Toggle">
+            <button type="button" class="lang-btn active" data-lang="en">English</button>
+            <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+          </div>
+          <div id="cbt-timer" class="cbt-timer" aria-live="polite">00:00</div>
+          <button type="button" id="btn-cbt-submit" class="btn btn-primary btn-sm">Submit Test</button>
+        </div>
+      </header>
+
+      <!-- Main Split Layout (72% / 28%) -->
+      <div class="cbt-main">
+        <!-- Left Panel: Question Area -->
+        <div class="cbt-question-panel">
+          <div class="cbt-q-meta">
+            <div class="cbt-q-meta-left">
+              <strong id="cbt-q-number">Question 1</strong>
+              <span id="cbt-q-subject" class="badge">Subject</span>
+            </div>
+            <div id="cbt-q-marking" class="cbt-marking">+2.0 / -0.5</div>
+          </div>
+
+          <div class="cbt-q-body">
+            <p id="cbt-q-text" class="cbt-q-text"></p>
+            <div id="cbt-options" class="cbt-options" role="radiogroup"></div>
+          </div>
+
+          <div class="cbt-action-bar">
+            <div class="cbt-action-left">
+              <button type="button" id="btn-cbt-prev" class="btn btn-outline">Previous</button>
+              <button type="button" id="btn-cbt-clear" class="btn btn-outline">Clear Response</button>
+            </div>
+            <div class="cbt-action-right">
+              <button type="button" id="btn-cbt-review" class="btn btn-secondary">Mark for Review &amp; Next</button>
+              <button type="button" id="btn-cbt-save-next" class="btn btn-primary">Save &amp; Next</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel: Question Palette -->
+        <aside class="cbt-palette-panel" aria-label="Question Palette">
+          <div class="palette-legend">
+            <div class="legend-item">
+              <span class="legend-dot status-answered" id="count-answered">0</span>
+              <span>Answered</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot status-not-answered" id="count-not-answered">0</span>
+              <span>Not Answered</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot status-marked" id="count-marked">0</span>
+              <span>Marked for Review</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot status-not-visited" id="count-not-visited">0</span>
+              <span>Not Visited</span>
+            </div>
+          </div>
+
+          <div class="palette-grid-wrap">
+            <h3 class="palette-heading">Question Palette</h3>
+            <div id="cbt-palette-grid" class="palette-grid"></div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Submit Confirmation Modal -->
+      <div id="submit-modal" class="modal-backdrop" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
+          <h2 id="submit-modal-title">Submit Mock Test?</h2>
+          <p class="text-secondary">Please review your attempt summary before final submission.</p>
+          <div class="modal-stats">
+            <div><span>Total Questions</span><strong id="modal-total">0</strong></div>
+            <div><span>Attempted</span><strong id="modal-attempted">0</strong></div>
+            <div><span>Unattempted</span><strong id="modal-unattempted">0</strong></div>
+          </div>
+          <div class="modal-actions">
+            <button type="button" id="btn-modal-cancel" class="btn btn-outline">Cancel</button>
+            <button type="button" id="btn-modal-confirm" class="btn btn-primary">Confirm Submit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: RESULT & ANSWER REVIEW ==================== -->
+    <section id="view-result" class="view" hidden>
+      <div class="container result-container">
+        <div class="result-header">
+          <div>
+            <h1 id="result-exam-title">Test Result</h1>
+            <p class="text-secondary">Detailed scorecard and question-by-question answer review.</p>
+          </div>
+          <div class="result-header-actions">
+            <div class="lang-toggle" role="group" aria-label="Review Language Toggle">
+              <button type="button" class="lang-btn active" data-review-lang="en">English</button>
+              <button type="button" class="lang-btn" data-review-lang="hi">हिंदी</button>
+            </div>
+            <button type="button" id="btn-retake-mock" class="btn btn-outline">Retake Mock</button>
+            <button type="button" id="btn-result-home" class="btn btn-primary">Back to Home</button>
+          </div>
+        </div>
+
+        <!-- Scorecard Summary Bar -->
+        <div class="scorecard-bar">
+          <div class="score-metric score-metric-main">
+            <span class="score-label">Final Score</span>
+            <strong id="res-score">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Total Qs</span>
+            <strong id="res-total">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Attempted</span>
+            <strong id="res-attempted">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Correct</span>
+            <strong id="res-correct" class="text-green">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Incorrect</span>
+            <strong id="res-incorrect" class="text-red">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Unattempted</span>
+            <strong id="res-unattempted">0</strong>
+          </div>
+          <div class="score-metric">
+            <span class="score-label">Accuracy</span>
+            <strong id="res-accuracy">0%</strong>
+          </div>
+        </div>
+
+        <!-- Detailed Answer Review -->
+        <div class="review-section">
+          <h2>Detailed Answer Review</h2>
+          <div id="review-list" class="review-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: ADMIN PANEL ==================== -->
+    <section id="view-admin" class="view" hidden>
+      <div class="container admin-container">
+        <div class="page-header">
+          <h1>Admin Panel — Question Bank</h1>
+          <p class="text-secondary">Manage bilingual questions or bulk-upload via JSON. Changes save automatically to localStorage.</p>
+        </div>
+
+        <!-- Cascading Selectors -->
+        <div class="admin-selectors">
+          <div class="form-group">
+            <label for="admin-category">Category</label>
+            <select id="admin-category" class="form-control"></select>
+          </div>
+          <div class="form-group">
+            <label for="admin-exam">Exam</label>
+            <select id="admin-exam" class="form-control"></select>
+          </div>
+          <div class="form-group">
+            <label for="admin-subject">Subject</label>
+            <select id="admin-subject" class="form-control"></select>
+          </div>
+        </div>
+
+        <div class="admin-grid">
+          <!-- Left: Add / Edit Question Form + JSON Bulk Upload -->
+          <div class="admin-forms-col">
+            <form id="admin-question-form" class="admin-box">
+              <h2 id="admin-form-title">Add New Question</h2>
+              <input type="hidden" id="admin-edit-id" value="" />
+
+              <div class="form-group">
+                <label for="q-en">Question (English)</label>
+                <textarea id="q-en" class="form-control" rows="2" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="q-hi">Question (हिंदी)</label>
+                <textarea id="q-hi" class="form-control" rows="2" required></textarea>
+              </div>
+
+              <div class="options-form-grid">
+                <div class="form-group">
+                  <label for="opt-en-0">Option A (English)</label>
+                  <input type="text" id="opt-en-0" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="opt-hi-0">Option A (हिंदी)</label>
+                  <input type="text" id="opt-hi-0" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="opt-en-1">Option B (English)</label>
+                  <input type="text" id="opt-en-1" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="opt-hi-1">Option B (हिंदी)</label>
+                  <input type="text" id="opt-hi-1" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="opt-en-2">Option C (English)</label>
+                  <input type="text" id="opt-en-2" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="opt-hi-2">Option C (हिंदी)</label>
+                  <input type="text" id="opt-hi-2" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="opt-en-3">Option D (English)</label>
+                  <input type="text" id="opt-en-3" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="opt-hi-3">Option D (हिंदी)</label>
+                  <input type="text" id="opt-hi-3" class="form-control" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="q-correct">Correct Answer</label>
+                <select id="q-correct" class="form-control">
+                  <option value="0">Option A</option>
+                  <option value="1">Option B</option>
+                  <option value="2">Option C</option>
+                  <option value="3">Option D</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="btn-admin-save" class="btn btn-primary">Save Question</button>
+                <button type="button" id="btn-admin-cancel" class="btn btn-outline" hidden>Cancel Edit</button>
+              </div>
+            </form>
+
+            <!-- JSON Bulk Upload -->
+            <div class="admin-box">
+              <h2>JSON Bulk Upload</h2>
+              <p class="text-secondary small-text">
+                Upload a <code>.json</code> file containing an array of questions. New questions are appended to the currently selected subject.
+              </p>
+              <div class="bulk-upload-actions">
+                <input type="file" id="json-upload-input" accept=".json" class="file-input" />
+                <button type="button" id="btn-download-sample" class="btn btn-outline btn-sm">
+                  Download Sample JSON Format
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Existing Questions List -->
+          <div class="admin-list-col">
+            <div class="admin-box">
+              <div class="admin-list-header">
+                <h2>Existing Questions (<span id="admin-q-count">0</span>)</h2>
+              </div>
+              <div id="admin-questions-list" class="admin-questions-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
