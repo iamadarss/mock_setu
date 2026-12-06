@@ -1,0 +1,69 @@
+{
+  "portals": [
+    { "category": "SSC", "title": "Staff Selection Commission (Official)", "url": "https://ssc.gov.in", "tag": "Official Portal" },
+    { "category": "Banking", "title": "IBPS Official Portal", "url": "https://www.ibps.in", "tag": "Official Portal" },
+    { "category": "Banking", "title": "Reserve Bank of India (RBI)", "url": "https://www.rbi.org.in", "tag": "Official Portal" },
+    { "category": "Railways", "title": "Indian Railways (RRB)", "url": "https://indianrailways.gov.in", "tag": "Official Portal" },
+    { "category": "Teaching", "title": "CTET Official Portal", "url": "https://ctet.nic.in", "tag": "Official Portal" },
+    { "category": "Teaching", "title": "NCERT Official Textbooks", "url": "https://ncert.nic.in", "tag": "Official Portal" },
+    { "category": "UPSC/State", "title": "UPSC Official Portal", "url": "https://upsc.gov.in", "tag": "Official Portal" },
+    { "category": "Defence", "title": "Join Indian Army", "url": "https://joinindianarmy.nic.in", "tag": "Official Portal" }
+  ],
+  "youtube": [
+    { "category": "Teaching", "title": "NCERT Official Channel", "url": "https://www.youtube.com/@NCERTOFFICIAL", "tag": "YouTube" },
+    { "category": "Entrance", "title": "NPTEL-NOC IITM", "url": "https://www.youtube.com/@nptel-nociitm9240", "tag": "YouTube" },
+    { "category": "Entrance", "title": "Khan Academy India", "url": "https://www.youtube.com/@KhanAcademyIndia", "tag": "YouTube" },
+    { "category": "UPSC/State", "title": "Sansad TV (Current Affairs & Debates)", "url": "https://www.youtube.com/@SansadTV", "tag": "YouTube" }
+  ],
+  "notes": [
+    {
+      "id": "note_quant",
+      "title": "Quantitative Aptitude — Core Formula Sheet",
+      "category": "SSC / Banking / Railways",
+      "items": [
+        "Percentage Change: ((New - Old) / Old) × 100",
+        "Profit % = (Profit / CP) × 100 | Loss % = (Loss / CP) × 100",
+        "Simple Interest (SI) = (P × R × T) / 100",
+        "Compound Interest (CI) = P(1 + R/100)^T - P",
+        "Speed = Distance / Time | 1 m/s = 18/5 km/h | 1 km/h = 5/18 m/s",
+        "Average Speed (equal distances) = (2xy) / (x + y)"
+      ]
+    },
+    {
+      "id": "note_english",
+      "title": "English Grammar — High-Frequency Rules",
+      "category": "SSC / Banking / Defence",
+      "items": [
+        "Use 'since' for a point of time (since 2018, since Monday) and 'for' for a duration (for 5 years).",
+        "With 'Neither...nor' and 'Either...or', the verb agrees with the nearer subject.",
+        "'Each', 'Every', 'Everyone', 'Someone', 'Nobody' take singular verbs.",
+        "After 'did', 'does', 'do', always use the base form of the verb (V1)."
+      ]
+    },
+    {
+      "id": "note_polity",
+      "title": "Indian Polity — Key Constitutional Articles",
+      "category": "UPSC / SSC / Police",
+      "items": [
+        "Articles 14–18: Right to Equality",
+        "Articles 19–22: Right to Freedom",
+        "Article 21A: Right to Education (86th Amendment, 2002)",
+        "Article 32: Right to Constitutional Remedies (Heart & Soul of Constitution)",
+        "Article 40: Organization of Village Panchayats (DPSP)",
+        "Article 51A: Fundamental Duties (42nd Amendment, 1976)"
+      ]
+    },
+    {
+      "id": "note_gk",
+      "title": "Static GK — Important Days & Headquarters",
+      "category": "All Exams",
+      "items": [
+        "National Science Day: 28 February",
+        "World Environment Day: 5 June",
+        "ISRO Headquarters: Bengaluru | RBI Headquarters: Mumbai",
+        "Largest Freshwater Lake in India: Wular Lake (J&K)",
+        "Dakshin Ganga: Godavari River"
+      ]
+    }
+  ]
+}

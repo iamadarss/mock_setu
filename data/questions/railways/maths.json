@@ -1,0 +1,74 @@
+[
+  {
+    "id": "q_railways_maths_json_1",
+    "question_en": "A train 150 m long passes a pole in 15 seconds. What is its speed in km/h?",
+    "question_hi": "150 मीटर लंबी एक ट्रेन एक खंभे को 15 सेकंड में पार करती है। इसकी गति किमी/घंटा में क्या है?",
+    "options_en": [
+      "32 km/h",
+      "36 km/h",
+      "40 km/h",
+      "45 km/h"
+    ],
+    "options_hi": [
+      "32 किमी/घंटा",
+      "36 किमी/घंटा",
+      "40 किमी/घंटा",
+      "45 किमी/घंटा"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_railways_maths_json_2",
+    "question_en": "If 20% of a number is 45, what is 60% of that number?",
+    "question_hi": "यदि किसी संख्या का 20%, 45 है, तो उस संख्या का 60% क्या होगा?",
+    "options_en": [
+      "120",
+      "135",
+      "150",
+      "180"
+    ],
+    "options_hi": [
+      "120",
+      "135",
+      "150",
+      "180"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_railways_maths_json_3",
+    "question_en": "The average of 5 consecutive odd numbers is 27. What is the largest number?",
+    "question_hi": "5 क्रमागत विषम संख्याओं का औसत 27 है। सबसे बड़ी संख्या क्या है?",
+    "options_en": [
+      "29",
+      "31",
+      "33",
+      "35"
+    ],
+    "options_hi": [
+      "29",
+      "31",
+      "33",
+      "35"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "q_railways_maths_json_4",
+    "question_en": "A shopkeeper buys an item for ₹800 and sells it for ₹920. Find the profit percentage.",
+    "question_hi": "एक दुकानदार ₹800 में एक वस्तु खरीदता है और ₹920 में बेचता है। लाभ प्रतिशत ज्ञात कीजिए।",
+    "options_en": [
+      "12%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "options_hi": [
+      "12%",
+      "15%",
+      "18%",
+      "20%"
+    ],
+    "correctIndex": 1
+  }
+]

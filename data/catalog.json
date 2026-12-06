@@ -1,0 +1,1673 @@
+[
+  {
+    "id": "ssc",
+    "name": "SSC",
+    "fullName": "Staff Selection Commission",
+    "exams": [
+      {
+        "id": "ssc_cgl",
+        "name": "SSC CGL (Tier 1)",
+        "positiveMarks": 2,
+        "negativeMarks": 0.5,
+        "subjects": [
+          {
+            "id": "general_intelligence_reasoning_1",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 15,
+            "dataFile": "ssc/reasoning.json"
+          },
+          {
+            "id": "general_awareness_2",
+            "name": "General Awareness",
+            "durationMin": 15,
+            "dataFile": "ssc/gk_ga.json"
+          },
+          {
+            "id": "quantitative_aptitude_3",
+            "name": "Quantitative Aptitude",
+            "durationMin": 15,
+            "dataFile": "ssc/computer.json"
+          },
+          {
+            "id": "english_comprehension_4",
+            "name": "English Comprehension",
+            "durationMin": 15,
+            "dataFile": "ssc/english.json"
+          }
+        ]
+      },
+      {
+        "id": "ssc_chsl",
+        "name": "SSC CHSL (Tier 1)",
+        "positiveMarks": 2,
+        "negativeMarks": 0.5,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 15,
+            "dataFile": "ssc/english.json"
+          },
+          {
+            "id": "general_intelligence_2",
+            "name": "General Intelligence",
+            "durationMin": 15,
+            "dataFile": "ssc/reasoning.json"
+          },
+          {
+            "id": "quantitative_aptitude_3",
+            "name": "Quantitative Aptitude",
+            "durationMin": 15,
+            "dataFile": "ssc/computer.json"
+          },
+          {
+            "id": "general_awareness_4",
+            "name": "General Awareness",
+            "durationMin": 15,
+            "dataFile": "ssc/gk_ga.json"
+          }
+        ]
+      },
+      {
+        "id": "ssc_gd",
+        "name": "SSC GD Constable",
+        "positiveMarks": 2,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "general_intelligence_reasoning_1",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 15,
+            "dataFile": "ssc/reasoning.json"
+          },
+          {
+            "id": "general_knowledge_awareness_2",
+            "name": "General Knowledge & Awareness",
+            "durationMin": 15,
+            "dataFile": "ssc/gk_ga.json"
+          },
+          {
+            "id": "elementary_mathematics_3",
+            "name": "Elementary Mathematics",
+            "durationMin": 15,
+            "dataFile": "ssc/quant.json"
+          },
+          {
+            "id": "hindi_english_4",
+            "name": "Hindi / English",
+            "durationMin": 15,
+            "dataFile": "ssc/english.json"
+          }
+        ]
+      },
+      {
+        "id": "ssc_mts",
+        "name": "SSC MTS",
+        "positiveMarks": 3,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "numerical_mathematical_ability_1",
+            "name": "Numerical & Mathematical Ability",
+            "durationMin": 23,
+            "dataFile": "ssc/computer.json"
+          },
+          {
+            "id": "reasoning_ability_2",
+            "name": "Reasoning Ability",
+            "durationMin": 23,
+            "dataFile": "ssc/computer.json"
+          },
+          {
+            "id": "general_awareness_3",
+            "name": "General Awareness",
+            "durationMin": 22,
+            "dataFile": "ssc/gk_ga.json"
+          },
+          {
+            "id": "english_language_4",
+            "name": "English Language",
+            "durationMin": 22,
+            "dataFile": "ssc/english.json"
+          }
+        ]
+      },
+      {
+        "id": "ssc_cpo",
+        "name": "SSC CPO (Paper 1)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "general_intelligence_reasoning_1",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 30,
+            "dataFile": "ssc/reasoning.json"
+          },
+          {
+            "id": "general_knowledge_2",
+            "name": "General Knowledge",
+            "durationMin": 30,
+            "dataFile": "ssc/gk_ga.json"
+          },
+          {
+            "id": "quantitative_aptitude_3",
+            "name": "Quantitative Aptitude",
+            "durationMin": 30,
+            "dataFile": "ssc/computer.json"
+          },
+          {
+            "id": "english_comprehension_4",
+            "name": "English Comprehension",
+            "durationMin": 30,
+            "dataFile": "ssc/english.json"
+          }
+        ]
+      },
+      {
+        "id": "ssc_steno",
+        "name": "SSC Stenographer (Grade C & D)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "general_intelligence_reasoning_1",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 40,
+            "dataFile": "ssc/reasoning.json"
+          },
+          {
+            "id": "general_awareness_2",
+            "name": "General Awareness",
+            "durationMin": 40,
+            "dataFile": "ssc/gk_ga.json"
+          },
+          {
+            "id": "english_language_comprehension_3",
+            "name": "English Language & Comprehension",
+            "durationMin": 40,
+            "dataFile": "ssc/english.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banking",
+    "name": "Banking & Insurance",
+    "fullName": "IBPS, SBI, RBI & LIC",
+    "exams": [
+      {
+        "id": "ibps_po",
+        "name": "IBPS PO (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          },
+          {
+            "id": "quantitative_aptitude_2",
+            "name": "Quantitative Aptitude",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "reasoning_ability_3",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "ibps_clerk",
+        "name": "IBPS Clerk (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          },
+          {
+            "id": "numerical_ability_2",
+            "name": "Numerical Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "reasoning_ability_3",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "sbi_po",
+        "name": "SBI PO (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          },
+          {
+            "id": "quantitative_aptitude_2",
+            "name": "Quantitative Aptitude",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "reasoning_ability_3",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "sbi_clerk",
+        "name": "SBI Clerk (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          },
+          {
+            "id": "numerical_ability_2",
+            "name": "Numerical Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "reasoning_ability_3",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "ibps_rrb",
+        "name": "IBPS RRB PO / Clerk (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "reasoning_ability_1",
+            "name": "Reasoning Ability",
+            "durationMin": 23,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "numerical_ability_2",
+            "name": "Numerical Ability",
+            "durationMin": 22,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "rbi_assistant",
+        "name": "RBI Assistant (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_language_1",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          },
+          {
+            "id": "numerical_ability_2",
+            "name": "Numerical Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "reasoning_ability_3",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "lic_aao",
+        "name": "LIC AAO (Prelims)",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "reasoning_ability_1",
+            "name": "Reasoning Ability",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "quantitative_aptitude_2",
+            "name": "Quantitative Aptitude",
+            "durationMin": 20,
+            "dataFile": "banking/computer.json"
+          },
+          {
+            "id": "english_language_3",
+            "name": "English Language",
+            "durationMin": 20,
+            "dataFile": "banking/english.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "railways",
+    "name": "Railways (RRB / RPF)",
+    "fullName": "Railway Recruitment Board & RPF",
+    "exams": [
+      {
+        "id": "rrb_ntpc",
+        "name": "RRB NTPC (CBT 1)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "mathematics_1",
+            "name": "Mathematics",
+            "durationMin": 30,
+            "dataFile": "railways/maths.json"
+          },
+          {
+            "id": "general_intelligence_reasoning_2",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 30,
+            "dataFile": "railways/reasoning.json"
+          },
+          {
+            "id": "general_awareness_3",
+            "name": "General Awareness",
+            "durationMin": 30,
+            "dataFile": "railways/ga.json"
+          }
+        ]
+      },
+      {
+        "id": "rrb_group_d",
+        "name": "RRB Group D",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "general_science_1",
+            "name": "General Science",
+            "durationMin": 23,
+            "dataFile": "railways/science.json"
+          },
+          {
+            "id": "mathematics_2",
+            "name": "Mathematics",
+            "durationMin": 23,
+            "dataFile": "railways/maths.json"
+          },
+          {
+            "id": "general_intelligence_reasoning_3",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 22,
+            "dataFile": "railways/reasoning.json"
+          },
+          {
+            "id": "general_awareness_current_affairs_4",
+            "name": "General Awareness & Current Affairs",
+            "durationMin": 22,
+            "dataFile": "railways/ga.json"
+          }
+        ]
+      },
+      {
+        "id": "rrb_alp",
+        "name": "RRB ALP (CBT 1)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "mathematics_1",
+            "name": "Mathematics",
+            "durationMin": 15,
+            "dataFile": "railways/maths.json"
+          },
+          {
+            "id": "mental_ability_reasoning_2",
+            "name": "Mental Ability (Reasoning)",
+            "durationMin": 15,
+            "dataFile": "railways/computer.json"
+          },
+          {
+            "id": "general_science_3",
+            "name": "General Science",
+            "durationMin": 15,
+            "dataFile": "railways/science.json"
+          },
+          {
+            "id": "general_awareness_4",
+            "name": "General Awareness",
+            "durationMin": 15,
+            "dataFile": "railways/ga.json"
+          }
+        ]
+      },
+      {
+        "id": "rrb_je",
+        "name": "RRB JE (CBT 1)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "mathematics_1",
+            "name": "Mathematics",
+            "durationMin": 23,
+            "dataFile": "railways/maths.json"
+          },
+          {
+            "id": "general_intelligence_reasoning_2",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 23,
+            "dataFile": "railways/reasoning.json"
+          },
+          {
+            "id": "general_awareness_3",
+            "name": "General Awareness",
+            "durationMin": 22,
+            "dataFile": "railways/ga.json"
+          },
+          {
+            "id": "general_science_4",
+            "name": "General Science",
+            "durationMin": 22,
+            "dataFile": "railways/science.json"
+          }
+        ]
+      },
+      {
+        "id": "rpf_constable_si",
+        "name": "RPF Constable / SI",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "general_awareness_1",
+            "name": "General Awareness",
+            "durationMin": 30,
+            "dataFile": "railways/ga.json"
+          },
+          {
+            "id": "arithmetic_2",
+            "name": "Arithmetic",
+            "durationMin": 30,
+            "dataFile": "railways/computer.json"
+          },
+          {
+            "id": "general_intelligence_reasoning_3",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 30,
+            "dataFile": "railways/reasoning.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "teaching",
+    "name": "Teaching Exams",
+    "fullName": "TET, Central & State Teaching",
+    "exams": [
+      {
+        "id": "ctet_p1",
+        "name": "CTET (Paper 1 - Primary)",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "child_development_pedagogy_cdp_1",
+            "name": "Child Development & Pedagogy (CDP)",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "hindi_2",
+            "name": "Hindi",
+            "durationMin": 30,
+            "dataFile": "teaching/hindi.json"
+          },
+          {
+            "id": "english_3",
+            "name": "English",
+            "durationMin": 30,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "mathematics_4",
+            "name": "Mathematics",
+            "durationMin": 30,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "environmental_studies_evs_5",
+            "name": "Environmental Studies (EVS)",
+            "durationMin": 30,
+            "dataFile": "teaching/evs.json"
+          }
+        ]
+      },
+      {
+        "id": "ctet_p2",
+        "name": "CTET (Paper 2 - Upper Primary)",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "child_development_pedagogy_cdp_1",
+            "name": "Child Development & Pedagogy (CDP)",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "hindi_2",
+            "name": "Hindi",
+            "durationMin": 30,
+            "dataFile": "teaching/hindi.json"
+          },
+          {
+            "id": "english_3",
+            "name": "English",
+            "durationMin": 30,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "mathematics_science_4",
+            "name": "Mathematics & Science",
+            "durationMin": 30,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "social_studies_5",
+            "name": "Social Studies",
+            "durationMin": 30,
+            "dataFile": "teaching/evs.json"
+          }
+        ]
+      },
+      {
+        "id": "uptet",
+        "name": "UPTET / State TET",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "child_development_pedagogy_cdp_1",
+            "name": "Child Development & Pedagogy (CDP)",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "hindi_2",
+            "name": "Hindi",
+            "durationMin": 30,
+            "dataFile": "teaching/hindi.json"
+          },
+          {
+            "id": "english_sanskrit_3",
+            "name": "English / Sanskrit",
+            "durationMin": 30,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "mathematics_4",
+            "name": "Mathematics",
+            "durationMin": 30,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "environmental_studies_evs_5",
+            "name": "Environmental Studies (EVS)",
+            "durationMin": 30,
+            "dataFile": "teaching/evs.json"
+          }
+        ]
+      },
+      {
+        "id": "kvs_nvs",
+        "name": "KVS / NVS (PRT / TGT)",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "general_english_1",
+            "name": "General English",
+            "durationMin": 30,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "general_hindi_2",
+            "name": "General Hindi",
+            "durationMin": 30,
+            "dataFile": "teaching/hindi.json"
+          },
+          {
+            "id": "gk_current_affairs_3",
+            "name": "GK & Current Affairs",
+            "durationMin": 30,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "reasoning_ability_4",
+            "name": "Reasoning Ability",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "computer_literacy_5",
+            "name": "Computer Literacy",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "pedagogy_6",
+            "name": "Pedagogy",
+            "durationMin": 30,
+            "dataFile": "teaching/cdp.json"
+          }
+        ]
+      },
+      {
+        "id": "dsssb",
+        "name": "DSSSB (PRT / TGT / PGT)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "general_awareness_1",
+            "name": "General Awareness",
+            "durationMin": 20,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "general_intelligence_reasoning_2",
+            "name": "General Intelligence & Reasoning",
+            "durationMin": 20,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "arithmetical_numerical_ability_3",
+            "name": "Arithmetical & Numerical Ability",
+            "durationMin": 20,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "hindi_4",
+            "name": "Hindi",
+            "durationMin": 20,
+            "dataFile": "teaching/hindi.json"
+          },
+          {
+            "id": "english_5",
+            "name": "English",
+            "durationMin": 20,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "teaching_methodology_6",
+            "name": "Teaching Methodology",
+            "durationMin": 20,
+            "dataFile": "teaching/cdp.json"
+          }
+        ]
+      },
+      {
+        "id": "super_tet",
+        "name": "Super TET",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "language_hindi_english_sanskrit_1",
+            "name": "Language (Hindi/English/Sanskrit)",
+            "durationMin": 22,
+            "dataFile": "teaching/english.json"
+          },
+          {
+            "id": "science_2",
+            "name": "Science",
+            "durationMin": 22,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 22,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "evs_social_studies_4",
+            "name": "EVS & Social Studies",
+            "durationMin": 21,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "teaching_methodology_cdp_5",
+            "name": "Teaching Methodology & CDP",
+            "durationMin": 21,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "gk_current_affairs_6",
+            "name": "GK & Current Affairs",
+            "durationMin": 21,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "reasoning_it_7",
+            "name": "Reasoning & IT",
+            "durationMin": 21,
+            "dataFile": "teaching/cdp.json"
+          }
+        ]
+      },
+      {
+        "id": "ugc_net_p1",
+        "name": "UGC NET (Paper 1)",
+        "positiveMarks": 2,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "teaching_aptitude_1",
+            "name": "Teaching Aptitude",
+            "durationMin": 9,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "research_aptitude_2",
+            "name": "Research Aptitude",
+            "durationMin": 9,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "logical_mathematical_reasoning_3",
+            "name": "Logical & Mathematical Reasoning",
+            "durationMin": 9,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "data_interpretation_4",
+            "name": "Data Interpretation",
+            "durationMin": 9,
+            "dataFile": "teaching/maths.json"
+          },
+          {
+            "id": "ict_5",
+            "name": "ICT",
+            "durationMin": 8,
+            "dataFile": "teaching/cdp.json"
+          },
+          {
+            "id": "people_environment_6",
+            "name": "People & Environment",
+            "durationMin": 8,
+            "dataFile": "teaching/evs.json"
+          },
+          {
+            "id": "higher_education_7",
+            "name": "Higher Education",
+            "durationMin": 8,
+            "dataFile": "teaching/cdp.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "defence",
+    "name": "Defence & Army",
+    "fullName": "Agniveer, NDA, CDS, AFCAT & CAPF",
+    "exams": [
+      {
+        "id": "army_agniveer_gd",
+        "name": "Indian Army Agniveer (GD)",
+        "positiveMarks": 2,
+        "negativeMarks": 0.5,
+        "subjects": [
+          {
+            "id": "general_knowledge_1",
+            "name": "General Knowledge",
+            "durationMin": 15,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "general_science_2",
+            "name": "General Science",
+            "durationMin": 15,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 15,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "logical_reasoning_4",
+            "name": "Logical Reasoning",
+            "durationMin": 15,
+            "dataFile": "defence/maths.json"
+          }
+        ]
+      },
+      {
+        "id": "army_agniveer_clerk",
+        "name": "Indian Army Agniveer (Clerk / SKT)",
+        "positiveMarks": 4,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "general_knowledge_1",
+            "name": "General Knowledge",
+            "durationMin": 12,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "general_science_2",
+            "name": "General Science",
+            "durationMin": 12,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 12,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "computer_science_4",
+            "name": "Computer Science",
+            "durationMin": 12,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "general_english_5",
+            "name": "General English",
+            "durationMin": 12,
+            "dataFile": "defence/english.json"
+          }
+        ]
+      },
+      {
+        "id": "army_agniveer_tech",
+        "name": "Indian Army Agniveer (Technical)",
+        "positiveMarks": 4,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "general_knowledge_1",
+            "name": "General Knowledge",
+            "durationMin": 15,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "mathematics_2",
+            "name": "Mathematics",
+            "durationMin": 15,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "physics_3",
+            "name": "Physics",
+            "durationMin": 15,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "chemistry_4",
+            "name": "Chemistry",
+            "durationMin": 15,
+            "dataFile": "defence/science.json"
+          }
+        ]
+      },
+      {
+        "id": "airforce_agniveer",
+        "name": "Airforce Agniveer Vayu (X & Y Group)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_1",
+            "name": "English",
+            "durationMin": 22,
+            "dataFile": "defence/english.json"
+          },
+          {
+            "id": "physics_2",
+            "name": "Physics",
+            "durationMin": 21,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 21,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "raga_reasoning_general_awareness_4",
+            "name": "RAGA (Reasoning & General Awareness)",
+            "durationMin": 21,
+            "dataFile": "defence/maths.json"
+          }
+        ]
+      },
+      {
+        "id": "navy_agniveer",
+        "name": "Indian Navy Agniveer (SSR / MR)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "english_1",
+            "name": "English",
+            "durationMin": 15,
+            "dataFile": "defence/english.json"
+          },
+          {
+            "id": "science_2",
+            "name": "Science",
+            "durationMin": 15,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 15,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "general_awareness_4",
+            "name": "General Awareness",
+            "durationMin": 15,
+            "dataFile": "defence/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "nda",
+        "name": "NDA (Mathematics & GAT)",
+        "positiveMarks": 2.5,
+        "negativeMarks": 0.83,
+        "subjects": [
+          {
+            "id": "mathematics_1",
+            "name": "Mathematics",
+            "durationMin": 50,
+            "dataFile": "defence/maths.json"
+          },
+          {
+            "id": "english_2",
+            "name": "English",
+            "durationMin": 50,
+            "dataFile": "defence/english.json"
+          },
+          {
+            "id": "general_knowledge_science_3",
+            "name": "General Knowledge & Science",
+            "durationMin": 50,
+            "dataFile": "defence/science.json"
+          }
+        ]
+      },
+      {
+        "id": "cds",
+        "name": "CDS (IMA / INA / AFA / OTA)",
+        "positiveMarks": 1,
+        "negativeMarks": 0.33,
+        "subjects": [
+          {
+            "id": "english_1",
+            "name": "English",
+            "durationMin": 40,
+            "dataFile": "defence/english.json"
+          },
+          {
+            "id": "general_knowledge_2",
+            "name": "General Knowledge",
+            "durationMin": 40,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "elementary_mathematics_3",
+            "name": "Elementary Mathematics",
+            "durationMin": 40,
+            "dataFile": "defence/maths.json"
+          }
+        ]
+      },
+      {
+        "id": "afcat",
+        "name": "AFCAT",
+        "positiveMarks": 3,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "general_awareness_1",
+            "name": "General Awareness",
+            "durationMin": 30,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "verbal_ability_in_english_2",
+            "name": "Verbal Ability in English",
+            "durationMin": 30,
+            "dataFile": "defence/english.json"
+          },
+          {
+            "id": "numerical_ability_3",
+            "name": "Numerical Ability",
+            "durationMin": 30,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "reasoning_military_aptitude_4",
+            "name": "Reasoning & Military Aptitude",
+            "durationMin": 30,
+            "dataFile": "defence/science.json"
+          }
+        ]
+      },
+      {
+        "id": "capf",
+        "name": "CAPF (Assistant Commandant)",
+        "positiveMarks": 2,
+        "negativeMarks": 0.66,
+        "subjects": [
+          {
+            "id": "general_mental_ability_1",
+            "name": "General Mental Ability",
+            "durationMin": 24,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "general_science_2",
+            "name": "General Science",
+            "durationMin": 24,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "current_events_3",
+            "name": "Current Events",
+            "durationMin": 24,
+            "dataFile": "defence/gk.json"
+          },
+          {
+            "id": "indian_polity_economy_4",
+            "name": "Indian Polity & Economy",
+            "durationMin": 24,
+            "dataFile": "defence/science.json"
+          },
+          {
+            "id": "history_geography_5",
+            "name": "History & Geography",
+            "durationMin": 24,
+            "dataFile": "defence/gk.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "police",
+    "name": "Police & Law Enforcement",
+    "fullName": "State & Central Police Recruitment",
+    "exams": [
+      {
+        "id": "up_police_constable",
+        "name": "UP Police Constable",
+        "positiveMarks": 2,
+        "negativeMarks": 0.5,
+        "subjects": [
+          {
+            "id": "general_knowledge_1",
+            "name": "General Knowledge",
+            "durationMin": 30,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "general_hindi_2",
+            "name": "General Hindi",
+            "durationMin": 30,
+            "dataFile": "police/hindi.json"
+          },
+          {
+            "id": "numerical_mental_ability_3",
+            "name": "Numerical & Mental Ability",
+            "durationMin": 30,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "mental_aptitude_iq_reasoning_4",
+            "name": "Mental Aptitude / IQ / Reasoning",
+            "durationMin": 30,
+            "dataFile": "police/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "up_police_si",
+        "name": "UP Police SI (Sub-Inspector)",
+        "positiveMarks": 2.5,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "general_hindi_1",
+            "name": "General Hindi",
+            "durationMin": 30,
+            "dataFile": "police/hindi.json"
+          },
+          {
+            "id": "basic_law_constitution_gk_2",
+            "name": "Basic Law / Constitution & GK",
+            "durationMin": 30,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "numerical_mental_ability_3",
+            "name": "Numerical & Mental Ability",
+            "durationMin": 30,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "reasoning_4",
+            "name": "Reasoning",
+            "durationMin": 30,
+            "dataFile": "police/reasoning.json"
+          }
+        ]
+      },
+      {
+        "id": "delhi_police",
+        "name": "Delhi Police Constable",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "gk_current_affairs_1",
+            "name": "GK & Current Affairs",
+            "durationMin": 23,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "reasoning_2",
+            "name": "Reasoning",
+            "durationMin": 23,
+            "dataFile": "police/reasoning.json"
+          },
+          {
+            "id": "numerical_ability_3",
+            "name": "Numerical Ability",
+            "durationMin": 22,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "computer_fundamentals_4",
+            "name": "Computer Fundamentals",
+            "durationMin": 22,
+            "dataFile": "police/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "bihar_police",
+        "name": "Bihar Police Constable",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "hindi_1",
+            "name": "Hindi",
+            "durationMin": 20,
+            "dataFile": "police/hindi.json"
+          },
+          {
+            "id": "english_2",
+            "name": "English",
+            "durationMin": 20,
+            "dataFile": "police/hindi.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 20,
+            "dataFile": "police/maths.json"
+          },
+          {
+            "id": "social_science_history_geography_polity_4",
+            "name": "Social Science (History/Geography/Polity)",
+            "durationMin": 20,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "general_science_5",
+            "name": "General Science",
+            "durationMin": 20,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "gk_current_affairs_6",
+            "name": "GK & Current Affairs",
+            "durationMin": 20,
+            "dataFile": "police/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "mp_raj_police",
+        "name": "MP / Rajasthan Police Constable",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "gk_state_gk_1",
+            "name": "GK & State GK",
+            "durationMin": 24,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "reasoning_logical_ability_2",
+            "name": "Reasoning & Logical Ability",
+            "durationMin": 24,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 24,
+            "dataFile": "police/maths.json"
+          },
+          {
+            "id": "general_science_4",
+            "name": "General Science",
+            "durationMin": 24,
+            "dataFile": "police/gk.json"
+          },
+          {
+            "id": "computer_knowledge_5",
+            "name": "Computer Knowledge",
+            "durationMin": 24,
+            "dataFile": "police/gk.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upsc_psc",
+    "name": "UPSC & State PSC",
+    "fullName": "Civil Services & State PCS",
+    "exams": [
+      {
+        "id": "upsc_gs1",
+        "name": "UPSC CSE Prelims (GS Paper 1)",
+        "positiveMarks": 2,
+        "negativeMarks": 0.66,
+        "subjects": [
+          {
+            "id": "history_1",
+            "name": "History",
+            "durationMin": 18,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "geography_2",
+            "name": "Geography",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "indian_polity_3",
+            "name": "Indian Polity",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/computer.json"
+          },
+          {
+            "id": "economy_4",
+            "name": "Economy",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "environment_ecology_5",
+            "name": "Environment & Ecology",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "science_tech_6",
+            "name": "Science & Tech",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "current_affairs_7",
+            "name": "Current Affairs",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          }
+        ]
+      },
+      {
+        "id": "upsc_csat",
+        "name": "UPSC CSE Prelims (CSAT Paper 2)",
+        "positiveMarks": 2.5,
+        "negativeMarks": 0.83,
+        "subjects": [
+          {
+            "id": "comprehension_1",
+            "name": "Comprehension",
+            "durationMin": 40,
+            "dataFile": "upsc_psc/csat.json"
+          },
+          {
+            "id": "logical_reasoning_2",
+            "name": "Logical Reasoning",
+            "durationMin": 40,
+            "dataFile": "upsc_psc/csat.json"
+          },
+          {
+            "id": "basic_numeracy_data_interpretation_3",
+            "name": "Basic Numeracy & Data Interpretation",
+            "durationMin": 40,
+            "dataFile": "upsc_psc/csat.json"
+          }
+        ]
+      },
+      {
+        "id": "state_pcs",
+        "name": "State PCS Prelims (UPPSC / BPSC / MPPSC / RAS)",
+        "positiveMarks": 1.33,
+        "negativeMarks": 0.44,
+        "subjects": [
+          {
+            "id": "history_1",
+            "name": "History",
+            "durationMin": 18,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "polity_2",
+            "name": "Polity",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/computer.json"
+          },
+          {
+            "id": "geography_3",
+            "name": "Geography",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "economy_4",
+            "name": "Economy",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "general_science_5",
+            "name": "General Science",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "state_special_gk_6",
+            "name": "State Special GK",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          },
+          {
+            "id": "current_affairs_7",
+            "name": "Current Affairs",
+            "durationMin": 17,
+            "dataFile": "upsc_psc/gs.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "state_govt",
+    "name": "State Govt & Clerical",
+    "fullName": "UPSSSC PET, Lekhpal, Patwari & High Court",
+    "exams": [
+      {
+        "id": "upsssc_pet",
+        "name": "UPSSSC PET",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "history_geography_1",
+            "name": "History & Geography",
+            "durationMin": 18,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "indian_economy_polity_2",
+            "name": "Indian Economy & Polity",
+            "durationMin": 17,
+            "dataFile": "state_govt/computer.json"
+          },
+          {
+            "id": "general_science_3",
+            "name": "General Science",
+            "durationMin": 17,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "elementary_arithmetic_4",
+            "name": "Elementary Arithmetic",
+            "durationMin": 17,
+            "dataFile": "state_govt/computer.json"
+          },
+          {
+            "id": "general_hindi_english_5",
+            "name": "General Hindi & English",
+            "durationMin": 17,
+            "dataFile": "state_govt/hindi.json"
+          },
+          {
+            "id": "reasoning_6",
+            "name": "Reasoning",
+            "durationMin": 17,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "current_affairs_ga_7",
+            "name": "Current Affairs & GA",
+            "durationMin": 17,
+            "dataFile": "state_govt/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "lekhpal_vdo",
+        "name": "Lekhpal / Patwari / VDO",
+        "positiveMarks": 1,
+        "negativeMarks": 0.25,
+        "subjects": [
+          {
+            "id": "general_hindi_1",
+            "name": "General Hindi",
+            "durationMin": 24,
+            "dataFile": "state_govt/hindi.json"
+          },
+          {
+            "id": "mathematics_2",
+            "name": "Mathematics",
+            "durationMin": 24,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "general_knowledge_3",
+            "name": "General Knowledge",
+            "durationMin": 24,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "computer_knowledge_4",
+            "name": "Computer Knowledge",
+            "durationMin": 24,
+            "dataFile": "state_govt/computer.json"
+          },
+          {
+            "id": "rural_development_state_gk_5",
+            "name": "Rural Development / State GK",
+            "durationMin": 24,
+            "dataFile": "state_govt/gk.json"
+          }
+        ]
+      },
+      {
+        "id": "hc_ro_aro",
+        "name": "High Court RO / ARO",
+        "positiveMarks": 1,
+        "negativeMarks": 0,
+        "subjects": [
+          {
+            "id": "general_studies_1",
+            "name": "General Studies",
+            "durationMin": 45,
+            "dataFile": "state_govt/gk.json"
+          },
+          {
+            "id": "general_hindi_2",
+            "name": "General Hindi",
+            "durationMin": 45,
+            "dataFile": "state_govt/hindi.json"
+          },
+          {
+            "id": "general_english_3",
+            "name": "General English",
+            "durationMin": 45,
+            "dataFile": "state_govt/hindi.json"
+          },
+          {
+            "id": "computer_knowledge_4",
+            "name": "Computer Knowledge",
+            "durationMin": 45,
+            "dataFile": "state_govt/computer.json"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "entrance",
+    "name": "Entrance Exams",
+    "fullName": "CUET, JEE Main & NEET (UG)",
+    "exams": [
+      {
+        "id": "cuet_ug",
+        "name": "CUET (UG)",
+        "positiveMarks": 5,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "language_english_hindi_1",
+            "name": "Language (English / Hindi)",
+            "durationMin": 20,
+            "dataFile": "entrance/maths.json"
+          },
+          {
+            "id": "general_test_gk_reasoning_quant_2",
+            "name": "General Test (GK, Reasoning, Quant)",
+            "durationMin": 20,
+            "dataFile": "entrance/maths.json"
+          },
+          {
+            "id": "domain_subjects_science_commerce_humanities_3",
+            "name": "Domain Subjects (Science / Commerce / Humanities)",
+            "durationMin": 20,
+            "dataFile": "entrance/computer.json"
+          }
+        ]
+      },
+      {
+        "id": "jee_main",
+        "name": "JEE Main",
+        "positiveMarks": 4,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "physics_1",
+            "name": "Physics",
+            "durationMin": 60,
+            "dataFile": "entrance/physics.json"
+          },
+          {
+            "id": "chemistry_2",
+            "name": "Chemistry",
+            "durationMin": 60,
+            "dataFile": "entrance/physics.json"
+          },
+          {
+            "id": "mathematics_3",
+            "name": "Mathematics",
+            "durationMin": 60,
+            "dataFile": "entrance/maths.json"
+          }
+        ]
+      },
+      {
+        "id": "neet_ug",
+        "name": "NEET (UG)",
+        "positiveMarks": 4,
+        "negativeMarks": 1,
+        "subjects": [
+          {
+            "id": "physics_1",
+            "name": "Physics",
+            "durationMin": 50,
+            "dataFile": "entrance/physics.json"
+          },
+          {
+            "id": "chemistry_2",
+            "name": "Chemistry",
+            "durationMin": 50,
+            "dataFile": "entrance/physics.json"
+          },
+          {
+            "id": "botany_3",
+            "name": "Botany",
+            "durationMin": 50,
+            "dataFile": "entrance/biology.json"
+          },
+          {
+            "id": "zoology_4",
+            "name": "Zoology",
+            "durationMin": 50,
+            "dataFile": "entrance/biology.json"
+          }
+        ]
+      }
+    ]
+  }
+]
