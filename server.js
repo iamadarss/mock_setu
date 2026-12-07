@@ -77,6 +77,13 @@ function validateQuestion(q) {
 }
 
 // ==================== PUBLIC ENDPOINTS ====================
+app.get('/api/config', (req, res) => {
+  res.json({
+    supabaseUrl: SUPABASE_URL,
+    supabaseAnonKey: process.env.SUPABASE_ANON_KEY || ''
+  });
+});
+
 app.get('/api/catalog', (req, res) => {
   try {
     res.json(readJson(CATALOG_FILE));
@@ -86,6 +93,7 @@ app.get('/api/catalog', (req, res) => {
 });
 
 app.get('/api/questions', async (req, res) => {
+  res.set('Cache-Control', 'no-store');
   const relFile = req.query.file;
   const filePath = resolveQuestionFile(relFile);
   if (!filePath) return res.status(400).json({ error: 'Invalid question file' });
@@ -120,6 +128,7 @@ app.get('/api/questions', async (req, res) => {
 });
 
 app.get('/api/daily-practice', (req, res) => {
+  res.set('Cache-Control', 'no-store');
   try {
     const catalog = readJson(CATALOG_FILE);
     const catFilter = req.query.category || '';
@@ -332,6 +341,13 @@ app.post('/api/admin/questions/bulk', requireAdmin, (req, res) => {
   list.push(...added);
   writeJson(filePath, list);
   res.status(201).json({ addedCount: added.length });
+});
+
+app.get('*', (req, res) => {
+  if (req.path.startsWith('/api/')) {
+    return res.status(404).json({ error: 'API route not found' });
+  }
+  res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
 app.listen(PORT, () => {

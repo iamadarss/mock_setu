@@ -51,20 +51,23 @@
             <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
           </svg>
         </a>
+        <button type="button" id="btn-nav-signin" class="btn btn-outline btn-sm">Sign In</button>
+        <div id="user-menu-wrap" class="user-menu-wrap" hidden>
+          <button type="button" id="btn-user-badge" class="btn btn-outline btn-sm user-badge-btn">
+            <span id="user-initial" class="user-initial">U</span>
+            <span id="user-email-short" class="user-email-short"></span>
+          </button>
+          <div id="user-dropdown" class="user-dropdown" hidden>
+            <a href="/dashboard" data-nav="dashboard" class="user-drop-item">My Dashboard</a>
+            <button type="button" id="btn-user-signout" class="user-drop-item user-drop-danger">Sign Out</button>
+          </div>
+        </div>
       </nav>
     </div>
   </header>
 
-  <!-- Universal Skeleton Loader -->
-  <div id="skeleton-loader" class="container skeleton-wrap" hidden>
-    <div class="skeleton-line skeleton-title"></div>
-    <div class="skeleton-line skeleton-subtitle"></div>
-    <div class="skeleton-grid">
-      <div class="skeleton-box"></div>
-      <div class="skeleton-box"></div>
-      <div class="skeleton-box"></div>
-    </div>
-  </div>
+  <!-- Route-Aware Skeleton Loader -->
+  <div id="skeleton-loader" class="skeleton-wrap" hidden></div>
 
   <main id="app-main">
     <!-- ==================== VIEW 1: HOMEPAGE ==================== -->
@@ -324,7 +327,10 @@
             <div class="summary-stat"><span class="summary-label">Matching Qs</span><strong id="exp-stat-qs">0</strong></div>
             <div class="summary-stat"><span class="summary-label">Est. Duration</span><strong id="exp-stat-dur">0 min</strong></div>
           </div>
-          <button type="button" id="btn-explore-start" class="btn btn-primary btn-lg">Launch This Configuration</button>
+          <div class="step-actions">
+            <button type="button" id="btn-explore-start" class="btn btn-primary btn-lg">Launch This Configuration</button>
+            <button type="button" id="btn-explore-share" class="btn btn-outline btn-lg">Share Mock Link</button>
+          </div>
         </div>
       </div>
     </section>
@@ -722,6 +728,39 @@
     </div>
   </div>
 
+  <!-- Supabase Auth Sign-In / Sign-Up Modal -->
+  <div id="auth-modal" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="admin-box-head">
+        <h2 id="auth-modal-title">Sign In to Mock Setu</h2>
+        <button type="button" id="btn-auth-close" class="btn btn-outline btn-sm">&times;</button>
+      </div>
+      <div class="segmented-control" id="auth-mode-tabs" style="margin-bottom: 16px;">
+        <button type="button" class="seg-btn active" data-auth-mode="signin">Sign In</button>
+        <button type="button" class="seg-btn" data-auth-mode="signup">Create Account</button>
+      </div>
+      <p id="auth-config-notice" class="text-secondary small-text" hidden>
+        Supabase Auth is not configured on this server. Running in local guest mode.
+      </p>
+      <form id="auth-form">
+        <div class="form-group">
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" class="form-control" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" class="form-control" required minlength="6" autocomplete="current-password" />
+        </div>
+        <p id="auth-error" class="text-red small-text" hidden></p>
+        <div class="form-actions" style="flex-direction: column;">
+          <button type="submit" id="btn-auth-submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+          <button type="button" id="btn-auth-google" class="btn btn-outline" style="width: 100%;">Continue with Google</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="apiClient.js"></script>
   <script src="app.js"></script>
 </body>

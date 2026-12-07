@@ -9,6 +9,9 @@
   let EXAM_CATALOG = [];
   let PYQ_CATALOG = [];
   let STUDY_DATA = null;
+  let supabaseClient = null;
+  let currentUser = null;
+  let authMode = 'signin';
 
   const selectionState = { categoryId: null, examId: null, selectedSubjectIds: new Set(), difficulty: 'all' };
   const exploreState = { categoryId: null, examId: null, selectedSubjectIds: new Set(), difficulty: 'all' };
@@ -62,6 +65,51 @@
     return null;
   }
 
+  function renderSkeletonForRoute(viewName) {
+    const templates = {
+      home: `<div class="container">
+        <div class="hero-split">
+          <div><div class="skel-block" style="height:36px;width:80%;margin-bottom:14px;"></div><div class="skel-block" style="height:18px;width:90%;margin-bottom:24px;"></div><div class="skel-block" style="height:44px;width:180px;"></div></div>
+          <div class="skel-block" style="height:260px;"></div>
+        </div>
+        <div class="skeleton-grid"><div class="skel-block skeleton-box"></div><div class="skel-block skeleton-box"></div><div class="skel-block skeleton-box"></div></div>
+      </div>`,
+      select: `<div class="container select-container">
+        <div class="skel-block" style="height:42px;width:100%;margin-bottom:20px;"></div>
+        <div class="skel-row">${Array(9).fill('<div class="skel-block skel-pill"></div>').join('')}</div>
+        <div class="skeleton-grid"><div class="skel-block skeleton-box"></div><div class="skel-block skeleton-box"></div><div class="skel-block skeleton-box"></div></div>
+      </div>`,
+      exams: `<div class="container select-container">
+        <div class="skel-row"><div class="skel-block" style="height:42px;flex:1;"></div><div class="skel-block" style="height:42px;width:220px;"></div></div>
+        <div class="skel-row">${Array(6).fill('<div class="skel-block skel-pill"></div>').join('')}</div>
+        <div class="skel-block" style="height:90px;width:100%;"></div>
+      </div>`,
+      daily: `<div class="container select-container">
+        <div class="skel-block" style="height:32px;width:55%;margin-bottom:12px;"></div>
+        <div class="skel-block" style="height:84px;width:100%;margin-bottom:20px;"></div>
+        <div class="skel-block" style="height:46px;width:200px;"></div>
+      </div>`,
+      pyq: `<div class="container select-container">
+        <div class="skel-row"><div class="skel-block" style="height:42px;flex:1;"></div><div class="skel-block" style="height:42px;flex:1;"></div></div>
+        ${Array(6).fill('<div class="skel-block" style="height:62px;width:100%;margin-bottom:10px;"></div>').join('')}
+      </div>`,
+      study: `<div class="container select-container">
+        <div class="skel-row">${Array(5).fill('<div class="skel-block skel-pill"></div>').join('')}</div>
+        <div class="skeleton-grid"><div class="skel-block skeleton-box"></div><div class="skel-block skeleton-box"></div></div>
+      </div>`,
+      dashboard: `<div class="container result-container">
+        <div class="skel-row">${Array(4).fill('<div class="skel-block" style="height:82px;flex:1;"></div>').join('')}</div>
+        <div class="skel-block" style="height:24px;width:100%;margin-bottom:20px;"></div>
+        ${Array(4).fill('<div class="skel-block" style="height:42px;width:100%;margin-bottom:8px;"></div>').join('')}
+      </div>`,
+      cbt: `<div class="container" style="padding-top:24px;">
+        <div class="skel-block" style="height:48px;width:100%;margin-bottom:16px;"></div>
+        <div class="skel-cbt-split"><div class="skel-block skel-cbt-left"></div><div class="skel-block skel-cbt-right"></div></div>
+      </div>`
+    };
+    return templates[viewName] || `<div class="container select-container"><div class="skeleton-line skeleton-title"></div><div class="skeleton-line skeleton-subtitle"></div><div class="skeleton-grid"><div class="skeleton-box"></div><div class="skeleton-box"></div><div class="skeleton-box"></div></div></div>`;
+  }
+
   function switchView(viewName, withSkeleton = true) {
     const allViews = ['home', 'select', 'instructions', 'exams', 'daily', 'pyq', 'study', 'dashboard', 'cbt', 'result', 'admin'];
     const skel = document.getElementById('skeleton-loader');
@@ -79,13 +127,14 @@
     });
     window.scrollTo(0, 0);
 
-    if (withSkeleton && viewName !== 'cbt') {
+    if (withSkeleton) {
+      skel.innerHTML = renderSkeletonForRoute(viewName);
       skel.hidden = false;
       setTimeout(() => {
         skel.hidden = true;
         const target = document.getElementById(`view-${viewName}`);
         if (target) target.hidden = false;
-      }, 250);
+      }, 240);
     } else {
       skel.hidden = true;
       const target = document.getElementById(`view-${viewName}`);
@@ -103,6 +152,14 @@
     return copy;
   }
 
+  function shuffleOptions(q) {
+    const indices = fisherYates([0, 1, 2, 3]);
+    const options_en = indices.map((i) => q.options_en[i]);
+    const options_hi = indices.map((i) => (q.options_hi && q.options_hi[i] !== undefined ? q.options_hi[i] : q.options_en[i]));
+    const correctIndex = indices.indexOf(q.correctIndex);
+    return { ...q, options_en, options_hi, correctIndex: correctIndex >= 0 ? correctIndex : 0 };
+  }
+
   function deduplicateQuestions(pool) {
     const seenIds = new Set();
     const seenText = new Set();
@@ -112,35 +169,136 @@
       if (seenIds.has(q.id) || (norm && seenText.has(norm))) continue;
       seenIds.add(q.id);
       if (norm) seenText.add(norm);
-      unique.push(q);
+      unique.push({ ...q });
     }
     return unique;
   }
 
   function selectSmartQuestions(pool, examId, subjectId, maxCount) {
-    const deduped = deduplicateQuestions(pool);
+    const deduped = deduplicateQuestions([...pool]);
     const cap = maxCount || deduped.length;
-    if (deduped.length <= 4) return deduped.slice(0, cap);
+    if (deduped.length === 0) return [];
 
     const key = `mocksetu_seen::${examId}::${subjectId}`;
     let seenIds = [];
     try { seenIds = JSON.parse(localStorage.getItem(key) || '[]'); } catch { seenIds = []; }
     const seenSet = new Set(seenIds);
-    const unseen = deduped.filter((q) => !seenSet.has(q.id));
-    const seen = deduped.filter((q) => seenSet.has(q.id));
 
-    let ordered;
+    const unseen = fisherYates(deduped.filter((q) => !seenSet.has(q.id)));
+    const seen = fisherYates(deduped.filter((q) => seenSet.has(q.id)));
+
+    let picked;
     if (unseen.length === 0) {
-      ordered = fisherYates(deduped);
-      const picked = ordered.slice(0, cap);
+      // All questions seen: clear seen list and reshuffle fresh
+      picked = fisherYates(deduped).slice(0, cap);
       localStorage.setItem(key, JSON.stringify(picked.map((q) => q.id)));
-      return picked;
+    } else {
+      picked = [...unseen, ...seen].slice(0, cap);
+      localStorage.setItem(key, JSON.stringify(Array.from(new Set([...seenIds, ...picked.map((q) => q.id)]))));
+    }
+    return picked.map(shuffleOptions);
+  }
+
+  const VIEW_TO_PATH = {
+    home: '/',
+    select: '/mock-tests',
+    exams: '/exams',
+    daily: '/daily-practice',
+    pyq: '/pyq-library',
+    study: '/study-material',
+    dashboard: '/dashboard',
+    instructions: '/instructions',
+    cbt: '/cbt',
+    result: '/results',
+    admin: '/admin'
+  };
+
+  const PATH_TO_VIEW = Object.fromEntries(Object.entries(VIEW_TO_PATH).map(([k, v]) => [v, k]));
+
+  function navigateTo(path, withSkeleton = true) {
+    if (window.location.pathname + window.location.search !== path) {
+      window.history.pushState({}, '', path);
+    }
+    handleRoute(withSkeleton);
+  }
+
+  function buildShareMockUrl(catId, examId, subjectIds, diff = 'all') {
+    let resolvedCat = catId;
+    if (!resolvedCat) {
+      const found = EXAM_CATALOG.find((c) => c.exams.some((e) => e.id === examId));
+      resolvedCat = found ? found.id : 'general';
+    }
+    const params = new URLSearchParams();
+    if (subjectIds && subjectIds.length > 0) params.set('subs', subjectIds.join(','));
+    if (diff && diff !== 'all') params.set('diff', diff);
+    const qs = params.toString();
+    return `${window.location.origin}/mock/${encodeURIComponent(resolvedCat)}/${encodeURIComponent(examId)}${qs ? '?' + qs : ''}`;
+  }
+
+  function copyShareLink(url) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(() => showToast('Mock Link Copied!', 'success'));
+    } else {
+      showToast(url, 'success');
+    }
+  }
+
+  function handleRoute(withSkeleton = true) {
+    const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+    if (INFO_CONTENT[pathname.slice(1)]) {
+      switchView('home', withSkeleton);
+      const info = INFO_CONTENT[pathname.slice(1)];
+      document.getElementById('info-modal-title').textContent = info.title;
+      document.getElementById('info-modal-body').textContent = info.body;
+      document.getElementById('info-modal').hidden = false;
+      return;
     }
 
-    ordered = [...fisherYates(unseen), ...fisherYates(seen)];
-    const picked = ordered.slice(0, cap);
-    localStorage.setItem(key, JSON.stringify(Array.from(new Set([...seenIds, ...picked.map((q) => q.id)]))));
-    return picked;
+    // Direct mock link: /mock/<category>/<exam_slug>?subs=...&diff=...
+    const mockMatch = pathname.match(/^\/mock\/([^/]+)\/([^/]+)$/);
+    if (mockMatch) {
+      const catId = decodeURIComponent(mockMatch[1]);
+      const examId = decodeURIComponent(mockMatch[2]);
+      const exam = getExamById(examId);
+      if (exam) {
+        const params = new URLSearchParams(window.location.search);
+        const subsParam = (params.get('subs') || '').split(',').filter(Boolean);
+        const subjectIds = subsParam.length ? subsParam : exam.subjects.map((s) => s.id);
+        const diff = params.get('diff') || 'all';
+        const dur = exam.subjects
+          .filter((s) => subjectIds.includes(s.id))
+          .reduce((sum, s) => sum + s.durationMin, 0);
+        selectionState.categoryId = catId;
+        selectionState.examId = examId;
+        selectionState.selectedSubjectIds = new Set(subjectIds);
+        selectionState.difficulty = diff;
+        prepareInstructions({
+          mode: 'Direct Mock Link',
+          examId,
+          subjectIds,
+          difficulty: diff,
+          durationMinutes: Math.max(1, dur)
+        }, false);
+        return;
+      }
+    }
+
+    const viewName = PATH_TO_VIEW[pathname] || 'home';
+    if (viewName === 'select') {
+      if (!handleShareableUrl()) renderCategoryStep();
+    } else if (viewName === 'exams') renderExploreView();
+    else if (viewName === 'daily') renderDailyView();
+    else if (viewName === 'pyq') renderPyqView();
+    else if (viewName === 'study') renderStudyView();
+    else if (viewName === 'dashboard') renderDashboardView();
+    else if (viewName === 'admin') openAdminView();
+    else if ((viewName === 'cbt' && !cbtState) || (viewName === 'instructions' && !pendingTestConfig) || (viewName === 'result' && !lastResultState)) {
+      switchView('select', withSkeleton);
+      renderCategoryStep();
+      return;
+    }
+
+    switchView(viewName, withSkeleton);
   }
 
   // ==================== NAVIGATION & MODALS ====================
@@ -149,20 +307,12 @@
       el.addEventListener('click', (e) => {
         e.preventDefault();
         const target = el.dataset.nav;
-        if (target === 'select') renderCategoryStep();
-        else if (target === 'exams') renderExploreView();
-        else if (target === 'daily') renderDailyView();
-        else if (target === 'pyq') renderPyqView();
-        else if (target === 'study') renderStudyView();
-        else if (target === 'dashboard') renderDashboardView();
-        else if (target === 'admin') openAdminView();
-        switchView(target);
+        navigateTo(VIEW_TO_PATH[target] || '/');
       });
     });
 
     document.getElementById('btn-home-start').addEventListener('click', () => {
-      renderCategoryStep();
-      switchView('select');
+      navigateTo('/mock-tests');
     });
 
     const menuBtn = document.getElementById('btn-mobile-menu');
@@ -175,17 +325,18 @@
     document.querySelectorAll('[data-info]').forEach((link) => {
       link.addEventListener('click', (e) => {
         e.preventDefault();
-        const info = INFO_CONTENT[link.dataset.info];
-        if (!info) return;
-        document.getElementById('info-modal-title').textContent = info.title;
-        document.getElementById('info-modal-body').textContent = info.body;
-        document.getElementById('info-modal').hidden = false;
+        navigateTo(`/${link.dataset.info}`, false);
       });
     });
 
     document.getElementById('btn-info-close').addEventListener('click', () => {
       document.getElementById('info-modal').hidden = true;
+      if (INFO_CONTENT[window.location.pathname.slice(1)]) {
+        window.history.pushState({}, '', '/');
+      }
     });
+
+    window.addEventListener('popstate', () => handleRoute(false));
   }
 
   // ==================== VIEW 2: MOCK TESTS CONFIGURATOR ====================
@@ -308,19 +459,13 @@
 
     document.getElementById('btn-share-mock').addEventListener('click', () => {
       if (!selectionState.examId) return;
-      const params = new URLSearchParams({
-        mode: 'mock',
-        cat: selectionState.categoryId || '',
-        exam: selectionState.examId,
-        subs: Array.from(selectionState.selectedSubjectIds).join(','),
-        diff: selectionState.difficulty
-      });
-      const url = `${window.location.origin}/?${params.toString()}`;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => showToast('Link Copied!', 'success'));
-      } else {
-        showToast(url, 'success');
-      }
+      const url = buildShareMockUrl(
+        selectionState.categoryId,
+        selectionState.examId,
+        Array.from(selectionState.selectedSubjectIds),
+        selectionState.difficulty
+      );
+      copyShareLink(url);
     });
 
     document.getElementById('btn-start-test').addEventListener('click', () => {
@@ -336,7 +481,7 @@
   }
 
   // ==================== PRE-TEST INSTRUCTIONS ====================
-  async function prepareInstructions(config) {
+  async function prepareInstructions(config, pushUrl = true) {
     const exam = getExamById(config.examId);
     if (!exam) return;
 
@@ -375,6 +520,7 @@
       document.getElementById('inst-checkbox').checked = false;
       document.getElementById('btn-inst-start').disabled = true;
 
+      if (pushUrl) window.history.pushState({}, '', '/instructions');
       switchView('instructions');
     } catch (err) {
       showToast(err.message || 'Failed to load test.', 'error');
@@ -505,6 +651,19 @@
         durationMinutes: Math.max(1, dur)
       });
     });
+
+    document.getElementById('btn-explore-share').addEventListener('click', () => {
+      if (!exploreState.examId) {
+        showToast('Select an exam first.', 'error');
+        return;
+      }
+      copyShareLink(buildShareMockUrl(
+        exploreState.categoryId,
+        exploreState.examId,
+        Array.from(exploreState.selectedSubjectIds),
+        exploreState.difficulty
+      ));
+    });
   }
 
   // ==================== DAILY PRACTICE ====================
@@ -524,11 +683,12 @@
           showToast('No questions found for this filter.', 'error');
           return;
         }
+        const shuffled = fisherYates(deduplicateQuestions(qs)).map(shuffleOptions);
         launchCbt({
           mode: 'Daily Practice',
           exam: { id: 'daily_practice', name: 'Daily Practice (10 Qs)', positiveMarks: 1, negativeMarks: 0.25 },
           subjects: [{ id: 'daily', name: 'Mixed Subjects', startIndex: 0 }],
-          questions: qs.map((q) => ({ ...q, subjectId: 'daily', subjectName: 'Mixed Subjects' })),
+          questions: shuffled.map((q) => ({ ...q, subjectId: 'daily', subjectName: 'Mixed Subjects' })),
           durationMinutes: 10
         });
       } catch (err) {
@@ -573,6 +733,17 @@
           <div class="pyq-row-meta">${paper.questionsCount} Qs &middot; ${paper.durationMin} min &middot; +${paper.positiveMarks} / -${paper.negativeMarks}</div>
         </div>
       `;
+      const actions = document.createElement('div');
+      actions.className = 'admin-q-actions';
+
+      const shareBtn = document.createElement('button');
+      shareBtn.type = 'button';
+      shareBtn.className = 'btn btn-outline btn-sm';
+      shareBtn.textContent = 'Share Mock Link';
+      shareBtn.addEventListener('click', () => {
+        copyShareLink(`${window.location.origin}/pyq-library?paper=${encodeURIComponent(paper.id)}`);
+      });
+
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'btn btn-primary btn-sm';
@@ -580,7 +751,8 @@
       btn.addEventListener('click', async () => {
         try {
           const pools = await Promise.all(paper.files.map((f) => ApiClient.getQuestions(f)));
-          const qs = pools.flat().map((q) => ({ ...q, subjectId: 'pyq', subjectName: `${paper.exam} ${paper.year}` }));
+          const qs = selectSmartQuestions(pools.flat(), paper.id, 'pyq', paper.questionsCount)
+            .map((q) => ({ ...q, subjectId: 'pyq', subjectName: `${paper.exam} ${paper.year}` }));
           launchCbt({
             mode: 'PYQ',
             exam: { id: paper.id, name: `${paper.exam} ${paper.year} (${paper.shift})`, positiveMarks: paper.positiveMarks, negativeMarks: paper.negativeMarks },
@@ -592,7 +764,9 @@
           showToast(err.message || 'Failed to load PYQ paper.', 'error');
         }
       });
-      row.appendChild(btn);
+      actions.appendChild(shareBtn);
+      actions.appendChild(btn);
+      row.appendChild(actions);
       listEl.appendChild(row);
     }
   }
@@ -650,14 +824,18 @@
   }
 
   // ==================== MY DASHBOARD & EXCEL EXPORT ====================
+  function getHistoryKey() {
+    return currentUser ? `${HISTORY_KEY}::${currentUser.id}` : HISTORY_KEY;
+  }
+
   function loadHistory() {
-    try { return JSON.parse(localStorage.getItem(HISTORY_KEY) || '[]'); } catch { return []; }
+    try { return JSON.parse(localStorage.getItem(getHistoryKey()) || '[]'); } catch { return []; }
   }
 
   function saveHistoryRecord(record) {
     const list = loadHistory();
     list.unshift(record);
-    localStorage.setItem(HISTORY_KEY, JSON.stringify(list));
+    localStorage.setItem(getHistoryKey(), JSON.stringify(list));
   }
 
   function loadGoals() {
@@ -739,7 +917,7 @@
 
     document.getElementById('btn-clear-history').addEventListener('click', () => {
       if (confirm('Delete all personal test history? This cannot be undone.')) {
-        localStorage.removeItem(HISTORY_KEY);
+        localStorage.removeItem(getHistoryKey());
         renderDashboardView();
         showToast('History cleared.', 'success');
       }
@@ -786,6 +964,7 @@
       }
     }, 1000);
 
+    window.history.pushState({}, '', '/cbt');
     switchView('cbt', false);
   }
 
@@ -972,6 +1151,7 @@
     };
 
     renderResultView();
+    window.history.pushState({}, '', '/results');
     switchView('result');
   }
 
@@ -1281,10 +1461,10 @@
   // ==================== SHAREABLE URL & BOOTSTRAP ====================
   function handleShareableUrl() {
     const params = new URLSearchParams(window.location.search);
-    if (params.get('mode') !== 'mock') return;
     const examId = params.get('exam');
+    if (!examId) return false;
     const exam = getExamById(examId);
-    if (!exam) return;
+    if (!exam) return false;
 
     selectionState.categoryId = params.get('cat') || null;
     selectionState.examId = examId;
@@ -1296,10 +1476,137 @@
     const cat = EXAM_CATALOG.find((c) => c.id === selectionState.categoryId);
     if (cat) renderExamStep(cat);
     renderSubjectStep(exam);
-    switchView('select', false);
+    return true;
+  }
+
+  // ==================== SUPABASE USER AUTH ====================
+  function updateAuthNavbarUI() {
+    const signInBtn = document.getElementById('btn-nav-signin');
+    const menuWrap = document.getElementById('user-menu-wrap');
+    if (currentUser) {
+      signInBtn.hidden = true;
+      menuWrap.hidden = false;
+      const email = currentUser.email || 'User';
+      document.getElementById('user-initial').textContent = email[0].toUpperCase();
+      document.getElementById('user-email-short').textContent = email;
+    } else {
+      signInBtn.hidden = false;
+      menuWrap.hidden = true;
+      document.getElementById('user-dropdown').hidden = true;
+    }
+  }
+
+  async function initSupabaseAuth() {
+    const signInBtn = document.getElementById('btn-nav-signin');
+    const modal = document.getElementById('auth-modal');
+    const closeBtn = document.getElementById('btn-auth-close');
+    const form = document.getElementById('auth-form');
+    const googleBtn = document.getElementById('btn-auth-google');
+    const notice = document.getElementById('auth-config-notice');
+    const errorEl = document.getElementById('auth-error');
+    const submitBtn = document.getElementById('btn-auth-submit');
+
+    signInBtn.addEventListener('click', () => {
+      errorEl.hidden = true;
+      modal.hidden = false;
+    });
+    closeBtn.addEventListener('click', () => { modal.hidden = true; });
+
+    document.querySelectorAll('#auth-mode-tabs .seg-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        authMode = btn.dataset.authMode;
+        document.querySelectorAll('#auth-mode-tabs .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.getElementById('auth-modal-title').textContent = authMode === 'signup' ? 'Create Mock Setu Account' : 'Sign In to Mock Setu';
+        submitBtn.textContent = authMode === 'signup' ? 'Create Account' : 'Sign In';
+      });
+    });
+
+    document.getElementById('btn-user-badge').addEventListener('click', () => {
+      const dd = document.getElementById('user-dropdown');
+      dd.hidden = !dd.hidden;
+    });
+
+    document.getElementById('btn-user-signout').addEventListener('click', async () => {
+      if (supabaseClient) await supabaseClient.auth.signOut();
+      currentUser = null;
+      updateAuthNavbarUI();
+      showToast('Signed out.', 'success');
+      if (window.location.pathname === '/dashboard') renderDashboardView();
+    });
+
+    try {
+      const cfg = await ApiClient.getConfig();
+      if (cfg && cfg.supabaseUrl && cfg.supabaseAnonKey && window.supabase) {
+        supabaseClient = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
+        const { data } = await supabaseClient.auth.getSession();
+        currentUser = data && data.session ? data.session.user : null;
+        updateAuthNavbarUI();
+
+        supabaseClient.auth.onAuthStateChange((_event, session) => {
+          currentUser = session ? session.user : null;
+          updateAuthNavbarUI();
+          if (window.location.pathname === '/dashboard') renderDashboardView();
+        });
+      } else {
+        notice.hidden = false;
+      }
+    } catch {
+      notice.hidden = false;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      errorEl.hidden = true;
+      if (!supabaseClient) {
+        errorEl.textContent = 'Supabase Auth is not configured on this server.';
+        errorEl.hidden = false;
+        return;
+      }
+      const email = document.getElementById('auth-email').value.trim();
+      const password = document.getElementById('auth-password').value;
+      submitBtn.disabled = true;
+      submitBtn.textContent = authMode === 'signup' ? 'Creating...' : 'Signing in...';
+
+      try {
+        const res = authMode === 'signup'
+          ? await supabaseClient.auth.signUp({ email, password })
+          : await supabaseClient.auth.signInWithPassword({ email, password });
+        if (res.error) throw res.error;
+        modal.hidden = true;
+        showToast(authMode === 'signup' ? 'Account created! Check email if verification is enabled.' : 'Signed in!', 'success');
+      } catch (err) {
+        errorEl.textContent = err.message || 'Authentication failed';
+        errorEl.hidden = false;
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = authMode === 'signup' ? 'Create Account' : 'Sign In';
+      }
+    });
+
+    googleBtn.addEventListener('click', async () => {
+      if (!supabaseClient) {
+        errorEl.textContent = 'Supabase Auth is not configured on this server.';
+        errorEl.hidden = false;
+        return;
+      }
+      const { error } = await supabaseClient.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: window.location.origin }
+      });
+      if (error) {
+        errorEl.textContent = error.message;
+        errorEl.hidden = false;
+      }
+    });
   }
 
   document.addEventListener('DOMContentLoaded', async () => {
+    const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+    const initialView = PATH_TO_VIEW[pathname] || (pathname.startsWith('/mock/') ? 'instructions' : 'home');
+    const skel = document.getElementById('skeleton-loader');
+    skel.innerHTML = renderSkeletonForRoute(initialView);
+    skel.hidden = false;
+
     setTimeout(() => {
       const intro = document.getElementById('intro-overlay');
       if (intro) {
@@ -1324,6 +1631,7 @@
     initCbtControls();
     initResultControls();
     initAdminPanel();
-    handleShareableUrl();
+    await initSupabaseAuth();
+    handleRoute(true);
   });
 })();

@@ -32,6 +32,7 @@ window.ApiClient = (() => {
   return {
     getToken,
     setToken,
+    getConfig: () => request('/api/config'),
     getCatalog: () => request('/api/catalog'),
     getQuestions: (file, difficulty = '') => {
       const qs = new URLSearchParams({ file });
