@@ -1619,3 +1619,56 @@ body.is-cbt-mode #site-footer {
     display: flex;
   }
 }
+
+/* ==================== CBT INDEPENDENT SCROLLING FIX ==================== */
+.cbt-view {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.cbt-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cbt-question-panel {
+  flex: 1;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.cbt-palette-panel {
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-left: 1px solid #e5e7eb;
+}
+
+.palette-grid-wrap {
+  flex: 1;
+  overflow-y: auto;
+}
+
+@media (max-width: 960px) {
+  .cbt-view {
+    height: auto;
+    overflow: visible;
+  }
+  .cbt-main {
+    flex-direction: column;
+    overflow: visible;
+  }
+  .cbt-palette-panel {
+    width: 100%;
+    height: auto;
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+  }
+}

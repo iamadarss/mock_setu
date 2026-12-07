@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_capf_general_mental_ability_1",
+    "question_en": "Which vitamin is primarily produced in human skin in the presence of sunlight?",
+    "question_hi": "सूर्य के प्रकाश की उपस्थिति में मानव त्वचा में मुख्य रूप से कौन सा विटामिन बनता है?",
+    "options_en": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "options_hi": [
+      "विटामिन A",
+      "विटामिन C",
+      "विटामिन D",
+      "विटामिन K"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_capf_general_mental_ability_2",
+    "question_en": "What is the powerhouse of the cell?",
+    "question_hi": "कोशिका का पावरहाउस किसे कहा जाता है?",
+    "options_en": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondria",
+      "Golgi body"
+    ],
+    "options_hi": [
+      "केंद्रक",
+      "राइबोसोम",
+      "माइटोकॉन्ड्रिया",
+      "गॉल्जीकाय"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_capf_general_mental_ability_3",
+    "question_en": "Which gas is most abundant in Earth’s atmosphere?",
+    "question_hi": "पृथ्वी के वायुमंडल में कौन सी गैस सबसे अधिक मात्रा में पाई जाती है?",
+    "options_en": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "options_hi": [
+      "ऑक्सीजन",
+      "कार्बन डाइऑक्साइड",
+      "नाइट्रोजन",
+      "आर्गन"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_capf_general_mental_ability_4",
+    "question_en": "What is the normal pH value of human blood?",
+    "question_hi": "मानव रक्त का सामान्य pH मान कितना होता है?",
+    "options_en": [
+      "6.4",
+      "7.0",
+      "7.4",
+      "8.2"
+    ],
+    "options_hi": [
+      "6.4",
+      "7.0",
+      "7.4",
+      "8.2"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  }
+]

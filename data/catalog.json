@@ -14,25 +14,29 @@
             "id": "general_intelligence_reasoning_1",
             "name": "General Intelligence & Reasoning",
             "durationMin": 15,
-            "dataFile": "ssc/reasoning.json"
+            "dataFile": "ssc/ssc_cgl/general_intelligence_reasoning.json",
+            "questionCount": 25
           },
           {
             "id": "general_awareness_2",
             "name": "General Awareness",
             "durationMin": 15,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_cgl/general_awareness.json",
+            "questionCount": 25
           },
           {
             "id": "quantitative_aptitude_3",
             "name": "Quantitative Aptitude",
             "durationMin": 15,
-            "dataFile": "ssc/computer.json"
+            "dataFile": "ssc/ssc_cgl/quantitative_aptitude.json",
+            "questionCount": 25
           },
           {
             "id": "english_comprehension_4",
             "name": "English Comprehension",
             "durationMin": 15,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_cgl/english_comprehension.json",
+            "questionCount": 25
           }
         ]
       },
@@ -46,25 +50,29 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 15,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_chsl/english_language.json",
+            "questionCount": 25
           },
           {
             "id": "general_intelligence_2",
             "name": "General Intelligence",
             "durationMin": 15,
-            "dataFile": "ssc/reasoning.json"
+            "dataFile": "ssc/ssc_chsl/general_intelligence.json",
+            "questionCount": 25
           },
           {
             "id": "quantitative_aptitude_3",
             "name": "Quantitative Aptitude",
             "durationMin": 15,
-            "dataFile": "ssc/computer.json"
+            "dataFile": "ssc/ssc_chsl/quantitative_aptitude.json",
+            "questionCount": 25
           },
           {
             "id": "general_awareness_4",
             "name": "General Awareness",
             "durationMin": 15,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_chsl/general_awareness.json",
+            "questionCount": 25
           }
         ]
       },
@@ -78,25 +86,29 @@
             "id": "general_intelligence_reasoning_1",
             "name": "General Intelligence & Reasoning",
             "durationMin": 15,
-            "dataFile": "ssc/reasoning.json"
+            "dataFile": "ssc/ssc_gd/general_intelligence_reasoning.json",
+            "questionCount": 20
           },
           {
             "id": "general_knowledge_awareness_2",
             "name": "General Knowledge & Awareness",
             "durationMin": 15,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_gd/general_knowledge_awareness.json",
+            "questionCount": 20
           },
           {
             "id": "elementary_mathematics_3",
             "name": "Elementary Mathematics",
             "durationMin": 15,
-            "dataFile": "ssc/quant.json"
+            "dataFile": "ssc/ssc_gd/elementary_mathematics.json",
+            "questionCount": 20
           },
           {
             "id": "hindi_english_4",
             "name": "Hindi / English",
             "durationMin": 15,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_gd/hindi_english.json",
+            "questionCount": 20
           }
         ]
       },
@@ -110,25 +122,29 @@
             "id": "numerical_mathematical_ability_1",
             "name": "Numerical & Mathematical Ability",
             "durationMin": 23,
-            "dataFile": "ssc/computer.json"
+            "dataFile": "ssc/ssc_mts/numerical_mathematical_ability.json",
+            "questionCount": 20
           },
           {
             "id": "reasoning_ability_2",
             "name": "Reasoning Ability",
             "durationMin": 23,
-            "dataFile": "ssc/computer.json"
+            "dataFile": "ssc/ssc_mts/reasoning_ability.json",
+            "questionCount": 20
           },
           {
             "id": "general_awareness_3",
             "name": "General Awareness",
             "durationMin": 22,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_mts/general_awareness.json",
+            "questionCount": 25
           },
           {
             "id": "english_language_4",
             "name": "English Language",
             "durationMin": 22,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_mts/english_language.json",
+            "questionCount": 25
           }
         ]
       },
@@ -142,25 +158,29 @@
             "id": "general_intelligence_reasoning_1",
             "name": "General Intelligence & Reasoning",
             "durationMin": 30,
-            "dataFile": "ssc/reasoning.json"
+            "dataFile": "ssc/ssc_cpo/general_intelligence_reasoning.json",
+            "questionCount": 50
           },
           {
             "id": "general_knowledge_2",
             "name": "General Knowledge",
             "durationMin": 30,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_cpo/general_knowledge.json",
+            "questionCount": 50
           },
           {
             "id": "quantitative_aptitude_3",
             "name": "Quantitative Aptitude",
             "durationMin": 30,
-            "dataFile": "ssc/computer.json"
+            "dataFile": "ssc/ssc_cpo/quantitative_aptitude.json",
+            "questionCount": 50
           },
           {
             "id": "english_comprehension_4",
             "name": "English Comprehension",
             "durationMin": 30,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_cpo/english_comprehension.json",
+            "questionCount": 50
           }
         ]
       },
@@ -174,19 +194,22 @@
             "id": "general_intelligence_reasoning_1",
             "name": "General Intelligence & Reasoning",
             "durationMin": 40,
-            "dataFile": "ssc/reasoning.json"
+            "dataFile": "ssc/ssc_steno/general_intelligence_reasoning.json",
+            "questionCount": 50
           },
           {
             "id": "general_awareness_2",
             "name": "General Awareness",
             "durationMin": 40,
-            "dataFile": "ssc/gk_ga.json"
+            "dataFile": "ssc/ssc_steno/general_awareness.json",
+            "questionCount": 50
           },
           {
             "id": "english_language_comprehension_3",
             "name": "English Language & Comprehension",
             "durationMin": 40,
-            "dataFile": "ssc/english.json"
+            "dataFile": "ssc/ssc_steno/english_language_comprehension.json",
+            "questionCount": 100
           }
         ]
       }
@@ -207,19 +230,22 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/ibps_po/english_language.json",
+            "questionCount": 30
           },
           {
             "id": "quantitative_aptitude_2",
             "name": "Quantitative Aptitude",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_po/quantitative_aptitude.json",
+            "questionCount": 35
           },
           {
             "id": "reasoning_ability_3",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_po/reasoning_ability.json",
+            "questionCount": 35
           }
         ]
       },
@@ -233,19 +259,22 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/ibps_clerk/english_language.json",
+            "questionCount": 30
           },
           {
             "id": "numerical_ability_2",
             "name": "Numerical Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_clerk/numerical_ability.json",
+            "questionCount": 35
           },
           {
             "id": "reasoning_ability_3",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_clerk/reasoning_ability.json",
+            "questionCount": 35
           }
         ]
       },
@@ -259,19 +288,22 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/sbi_po/english_language.json",
+            "questionCount": 30
           },
           {
             "id": "quantitative_aptitude_2",
             "name": "Quantitative Aptitude",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/sbi_po/quantitative_aptitude.json",
+            "questionCount": 35
           },
           {
             "id": "reasoning_ability_3",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/sbi_po/reasoning_ability.json",
+            "questionCount": 35
           }
         ]
       },
@@ -285,19 +317,22 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/sbi_clerk/english_language.json",
+            "questionCount": 30
           },
           {
             "id": "numerical_ability_2",
             "name": "Numerical Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/sbi_clerk/numerical_ability.json",
+            "questionCount": 35
           },
           {
             "id": "reasoning_ability_3",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/sbi_clerk/reasoning_ability.json",
+            "questionCount": 35
           }
         ]
       },
@@ -311,13 +346,15 @@
             "id": "reasoning_ability_1",
             "name": "Reasoning Ability",
             "durationMin": 23,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_rrb/reasoning_ability.json",
+            "questionCount": 40
           },
           {
             "id": "numerical_ability_2",
             "name": "Numerical Ability",
             "durationMin": 22,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/ibps_rrb/numerical_ability.json",
+            "questionCount": 40
           }
         ]
       },
@@ -331,19 +368,22 @@
             "id": "english_language_1",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/rbi_assistant/english_language.json",
+            "questionCount": 30
           },
           {
             "id": "numerical_ability_2",
             "name": "Numerical Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/rbi_assistant/numerical_ability.json",
+            "questionCount": 35
           },
           {
             "id": "reasoning_ability_3",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/rbi_assistant/reasoning_ability.json",
+            "questionCount": 35
           }
         ]
       },
@@ -357,19 +397,22 @@
             "id": "reasoning_ability_1",
             "name": "Reasoning Ability",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/lic_aao/reasoning_ability.json",
+            "questionCount": 35
           },
           {
             "id": "quantitative_aptitude_2",
             "name": "Quantitative Aptitude",
             "durationMin": 20,
-            "dataFile": "banking/computer.json"
+            "dataFile": "banking/lic_aao/quantitative_aptitude.json",
+            "questionCount": 35
           },
           {
             "id": "english_language_3",
             "name": "English Language",
             "durationMin": 20,
-            "dataFile": "banking/english.json"
+            "dataFile": "banking/lic_aao/english_language.json",
+            "questionCount": 30
           }
         ]
       }
@@ -390,19 +433,22 @@
             "id": "mathematics_1",
             "name": "Mathematics",
             "durationMin": 30,
-            "dataFile": "railways/maths.json"
+            "dataFile": "railways/rrb_ntpc/mathematics.json",
+            "questionCount": 30
           },
           {
             "id": "general_intelligence_reasoning_2",
             "name": "General Intelligence & Reasoning",
             "durationMin": 30,
-            "dataFile": "railways/reasoning.json"
+            "dataFile": "railways/rrb_ntpc/general_intelligence_reasoning.json",
+            "questionCount": 30
           },
           {
             "id": "general_awareness_3",
             "name": "General Awareness",
             "durationMin": 30,
-            "dataFile": "railways/ga.json"
+            "dataFile": "railways/rrb_ntpc/general_awareness.json",
+            "questionCount": 40
           }
         ]
       },
@@ -416,25 +462,29 @@
             "id": "general_science_1",
             "name": "General Science",
             "durationMin": 23,
-            "dataFile": "railways/science.json"
+            "dataFile": "railways/rrb_group_d/general_science.json",
+            "questionCount": 25
           },
           {
             "id": "mathematics_2",
             "name": "Mathematics",
             "durationMin": 23,
-            "dataFile": "railways/maths.json"
+            "dataFile": "railways/rrb_group_d/mathematics.json",
+            "questionCount": 25
           },
           {
             "id": "general_intelligence_reasoning_3",
             "name": "General Intelligence & Reasoning",
             "durationMin": 22,
-            "dataFile": "railways/reasoning.json"
+            "dataFile": "railways/rrb_group_d/general_intelligence_reasoning.json",
+            "questionCount": 30
           },
           {
             "id": "general_awareness_current_affairs_4",
             "name": "General Awareness & Current Affairs",
             "durationMin": 22,
-            "dataFile": "railways/ga.json"
+            "dataFile": "railways/rrb_group_d/general_awareness_current_affairs.json",
+            "questionCount": 20
           }
         ]
       },
@@ -448,25 +498,29 @@
             "id": "mathematics_1",
             "name": "Mathematics",
             "durationMin": 15,
-            "dataFile": "railways/maths.json"
+            "dataFile": "railways/rrb_alp/mathematics.json",
+            "questionCount": 20
           },
           {
             "id": "mental_ability_reasoning_2",
             "name": "Mental Ability (Reasoning)",
             "durationMin": 15,
-            "dataFile": "railways/computer.json"
+            "dataFile": "railways/rrb_alp/mental_ability_reasoning.json",
+            "questionCount": 25
           },
           {
             "id": "general_science_3",
             "name": "General Science",
             "durationMin": 15,
-            "dataFile": "railways/science.json"
+            "dataFile": "railways/rrb_alp/general_science.json",
+            "questionCount": 20
           },
           {
             "id": "general_awareness_4",
             "name": "General Awareness",
             "durationMin": 15,
-            "dataFile": "railways/ga.json"
+            "dataFile": "railways/rrb_alp/general_awareness.json",
+            "questionCount": 10
           }
         ]
       },
@@ -480,25 +534,29 @@
             "id": "mathematics_1",
             "name": "Mathematics",
             "durationMin": 23,
-            "dataFile": "railways/maths.json"
+            "dataFile": "railways/rrb_je/mathematics.json",
+            "questionCount": 30
           },
           {
             "id": "general_intelligence_reasoning_2",
             "name": "General Intelligence & Reasoning",
             "durationMin": 23,
-            "dataFile": "railways/reasoning.json"
+            "dataFile": "railways/rrb_je/general_intelligence_reasoning.json",
+            "questionCount": 25
           },
           {
             "id": "general_awareness_3",
             "name": "General Awareness",
             "durationMin": 22,
-            "dataFile": "railways/ga.json"
+            "dataFile": "railways/rrb_je/general_awareness.json",
+            "questionCount": 15
           },
           {
             "id": "general_science_4",
             "name": "General Science",
             "durationMin": 22,
-            "dataFile": "railways/science.json"
+            "dataFile": "railways/rrb_je/general_science.json",
+            "questionCount": 30
           }
         ]
       },
@@ -512,19 +570,22 @@
             "id": "general_awareness_1",
             "name": "General Awareness",
             "durationMin": 30,
-            "dataFile": "railways/ga.json"
+            "dataFile": "railways/rpf_constable_si/general_awareness.json",
+            "questionCount": 50
           },
           {
             "id": "arithmetic_2",
             "name": "Arithmetic",
             "durationMin": 30,
-            "dataFile": "railways/computer.json"
+            "dataFile": "railways/rpf_constable_si/arithmetic.json",
+            "questionCount": 35
           },
           {
             "id": "general_intelligence_reasoning_3",
             "name": "General Intelligence & Reasoning",
             "durationMin": 30,
-            "dataFile": "railways/reasoning.json"
+            "dataFile": "railways/rpf_constable_si/general_intelligence_reasoning.json",
+            "questionCount": 35
           }
         ]
       }
@@ -545,31 +606,36 @@
             "id": "child_development_pedagogy_cdp_1",
             "name": "Child Development & Pedagogy (CDP)",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ctet_p1/child_development_pedagogy_cdp.json",
+            "questionCount": 30
           },
           {
             "id": "hindi_2",
             "name": "Hindi",
             "durationMin": 30,
-            "dataFile": "teaching/hindi.json"
+            "dataFile": "teaching/ctet_p1/hindi.json",
+            "questionCount": 30
           },
           {
             "id": "english_3",
             "name": "English",
             "durationMin": 30,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/ctet_p1/english.json",
+            "questionCount": 30
           },
           {
             "id": "mathematics_4",
             "name": "Mathematics",
             "durationMin": 30,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/ctet_p1/mathematics.json",
+            "questionCount": 30
           },
           {
             "id": "environmental_studies_evs_5",
             "name": "Environmental Studies (EVS)",
             "durationMin": 30,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/ctet_p1/environmental_studies_evs.json",
+            "questionCount": 30
           }
         ]
       },
@@ -583,31 +649,36 @@
             "id": "child_development_pedagogy_cdp_1",
             "name": "Child Development & Pedagogy (CDP)",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ctet_p2/child_development_pedagogy_cdp.json",
+            "questionCount": 30
           },
           {
             "id": "hindi_2",
             "name": "Hindi",
             "durationMin": 30,
-            "dataFile": "teaching/hindi.json"
+            "dataFile": "teaching/ctet_p2/hindi.json",
+            "questionCount": 30
           },
           {
             "id": "english_3",
             "name": "English",
             "durationMin": 30,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/ctet_p2/english.json",
+            "questionCount": 30
           },
           {
             "id": "mathematics_science_4",
             "name": "Mathematics & Science",
             "durationMin": 30,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/ctet_p2/mathematics_science.json",
+            "questionCount": 60
           },
           {
             "id": "social_studies_5",
             "name": "Social Studies",
             "durationMin": 30,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/ctet_p2/social_studies.json",
+            "questionCount": 60
           }
         ]
       },
@@ -621,31 +692,36 @@
             "id": "child_development_pedagogy_cdp_1",
             "name": "Child Development & Pedagogy (CDP)",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/uptet/child_development_pedagogy_cdp.json",
+            "questionCount": 30
           },
           {
             "id": "hindi_2",
             "name": "Hindi",
             "durationMin": 30,
-            "dataFile": "teaching/hindi.json"
+            "dataFile": "teaching/uptet/hindi.json",
+            "questionCount": 30
           },
           {
             "id": "english_sanskrit_3",
             "name": "English / Sanskrit",
             "durationMin": 30,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/uptet/english_sanskrit.json",
+            "questionCount": 30
           },
           {
             "id": "mathematics_4",
             "name": "Mathematics",
             "durationMin": 30,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/uptet/mathematics.json",
+            "questionCount": 30
           },
           {
             "id": "environmental_studies_evs_5",
             "name": "Environmental Studies (EVS)",
             "durationMin": 30,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/uptet/environmental_studies_evs.json",
+            "questionCount": 30
           }
         ]
       },
@@ -659,37 +735,43 @@
             "id": "general_english_1",
             "name": "General English",
             "durationMin": 30,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/kvs_nvs/general_english.json",
+            "questionCount": 15
           },
           {
             "id": "general_hindi_2",
             "name": "General Hindi",
             "durationMin": 30,
-            "dataFile": "teaching/hindi.json"
+            "dataFile": "teaching/kvs_nvs/general_hindi.json",
+            "questionCount": 15
           },
           {
             "id": "gk_current_affairs_3",
             "name": "GK & Current Affairs",
             "durationMin": 30,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/kvs_nvs/gk_current_affairs.json",
+            "questionCount": 20
           },
           {
             "id": "reasoning_ability_4",
             "name": "Reasoning Ability",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/kvs_nvs/reasoning_ability.json",
+            "questionCount": 20
           },
           {
             "id": "computer_literacy_5",
             "name": "Computer Literacy",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/kvs_nvs/computer_literacy.json",
+            "questionCount": 10
           },
           {
             "id": "pedagogy_6",
             "name": "Pedagogy",
             "durationMin": 30,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/kvs_nvs/pedagogy.json",
+            "questionCount": 100
           }
         ]
       },
@@ -703,37 +785,43 @@
             "id": "general_awareness_1",
             "name": "General Awareness",
             "durationMin": 20,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/dsssb/general_awareness.json",
+            "questionCount": 20
           },
           {
             "id": "general_intelligence_reasoning_2",
             "name": "General Intelligence & Reasoning",
             "durationMin": 20,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/dsssb/general_intelligence_reasoning.json",
+            "questionCount": 20
           },
           {
             "id": "arithmetical_numerical_ability_3",
             "name": "Arithmetical & Numerical Ability",
             "durationMin": 20,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/dsssb/arithmetical_numerical_ability.json",
+            "questionCount": 20
           },
           {
             "id": "hindi_4",
             "name": "Hindi",
             "durationMin": 20,
-            "dataFile": "teaching/hindi.json"
+            "dataFile": "teaching/dsssb/hindi.json",
+            "questionCount": 20
           },
           {
             "id": "english_5",
             "name": "English",
             "durationMin": 20,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/dsssb/english.json",
+            "questionCount": 20
           },
           {
             "id": "teaching_methodology_6",
             "name": "Teaching Methodology",
             "durationMin": 20,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/dsssb/teaching_methodology.json",
+            "questionCount": 100
           }
         ]
       },
@@ -747,43 +835,50 @@
             "id": "language_hindi_english_sanskrit_1",
             "name": "Language (Hindi/English/Sanskrit)",
             "durationMin": 22,
-            "dataFile": "teaching/english.json"
+            "dataFile": "teaching/super_tet/language_hindi_english_sanskrit.json",
+            "questionCount": 40
           },
           {
             "id": "science_2",
             "name": "Science",
             "durationMin": 22,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/super_tet/science.json",
+            "questionCount": 10
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 22,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/super_tet/mathematics.json",
+            "questionCount": 20
           },
           {
             "id": "evs_social_studies_4",
             "name": "EVS & Social Studies",
             "durationMin": 21,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/super_tet/evs_social_studies.json",
+            "questionCount": 10
           },
           {
             "id": "teaching_methodology_cdp_5",
             "name": "Teaching Methodology & CDP",
             "durationMin": 21,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/super_tet/teaching_methodology_cdp.json",
+            "questionCount": 20
           },
           {
             "id": "gk_current_affairs_6",
             "name": "GK & Current Affairs",
             "durationMin": 21,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/super_tet/gk_current_affairs.json",
+            "questionCount": 30
           },
           {
             "id": "reasoning_it_7",
             "name": "Reasoning & IT",
             "durationMin": 21,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/super_tet/reasoning_it.json",
+            "questionCount": 20
           }
         ]
       },
@@ -797,43 +892,50 @@
             "id": "teaching_aptitude_1",
             "name": "Teaching Aptitude",
             "durationMin": 9,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ugc_net_p1/teaching_aptitude.json",
+            "questionCount": 5
           },
           {
             "id": "research_aptitude_2",
             "name": "Research Aptitude",
             "durationMin": 9,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ugc_net_p1/research_aptitude.json",
+            "questionCount": 5
           },
           {
             "id": "logical_mathematical_reasoning_3",
             "name": "Logical & Mathematical Reasoning",
             "durationMin": 9,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/ugc_net_p1/logical_mathematical_reasoning.json",
+            "questionCount": 10
           },
           {
             "id": "data_interpretation_4",
             "name": "Data Interpretation",
             "durationMin": 9,
-            "dataFile": "teaching/maths.json"
+            "dataFile": "teaching/ugc_net_p1/data_interpretation.json",
+            "questionCount": 5
           },
           {
             "id": "ict_5",
             "name": "ICT",
             "durationMin": 8,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ugc_net_p1/ict.json",
+            "questionCount": 5
           },
           {
             "id": "people_environment_6",
             "name": "People & Environment",
             "durationMin": 8,
-            "dataFile": "teaching/evs.json"
+            "dataFile": "teaching/ugc_net_p1/people_environment.json",
+            "questionCount": 10
           },
           {
             "id": "higher_education_7",
             "name": "Higher Education",
             "durationMin": 8,
-            "dataFile": "teaching/cdp.json"
+            "dataFile": "teaching/ugc_net_p1/higher_education.json",
+            "questionCount": 10
           }
         ]
       }
@@ -854,25 +956,29 @@
             "id": "general_knowledge_1",
             "name": "General Knowledge",
             "durationMin": 15,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/army_agniveer_gd/general_knowledge.json",
+            "questionCount": 15
           },
           {
             "id": "general_science_2",
             "name": "General Science",
             "durationMin": 15,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/army_agniveer_gd/general_science.json",
+            "questionCount": 15
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 15,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/army_agniveer_gd/mathematics.json",
+            "questionCount": 15
           },
           {
             "id": "logical_reasoning_4",
             "name": "Logical Reasoning",
             "durationMin": 15,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/army_agniveer_gd/logical_reasoning.json",
+            "questionCount": 5
           }
         ]
       },
@@ -886,31 +992,36 @@
             "id": "general_knowledge_1",
             "name": "General Knowledge",
             "durationMin": 12,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/army_agniveer_clerk/general_knowledge.json",
+            "questionCount": 5
           },
           {
             "id": "general_science_2",
             "name": "General Science",
             "durationMin": 12,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/army_agniveer_clerk/general_science.json",
+            "questionCount": 5
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 12,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/army_agniveer_clerk/mathematics.json",
+            "questionCount": 10
           },
           {
             "id": "computer_science_4",
             "name": "Computer Science",
             "durationMin": 12,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/army_agniveer_clerk/computer_science.json",
+            "questionCount": 5
           },
           {
             "id": "general_english_5",
             "name": "General English",
             "durationMin": 12,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/army_agniveer_clerk/general_english.json",
+            "questionCount": 25
           }
         ]
       },
@@ -924,25 +1035,29 @@
             "id": "general_knowledge_1",
             "name": "General Knowledge",
             "durationMin": 15,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/army_agniveer_tech/general_knowledge.json",
+            "questionCount": 10
           },
           {
             "id": "mathematics_2",
             "name": "Mathematics",
             "durationMin": 15,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/army_agniveer_tech/mathematics.json",
+            "questionCount": 15
           },
           {
             "id": "physics_3",
             "name": "Physics",
             "durationMin": 15,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/army_agniveer_tech/physics.json",
+            "questionCount": 15
           },
           {
             "id": "chemistry_4",
             "name": "Chemistry",
             "durationMin": 15,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/army_agniveer_tech/chemistry.json",
+            "questionCount": 10
           }
         ]
       },
@@ -956,25 +1071,29 @@
             "id": "english_1",
             "name": "English",
             "durationMin": 22,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/airforce_agniveer/english.json",
+            "questionCount": 20
           },
           {
             "id": "physics_2",
             "name": "Physics",
             "durationMin": 21,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/airforce_agniveer/physics.json",
+            "questionCount": 25
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 21,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/airforce_agniveer/mathematics.json",
+            "questionCount": 25
           },
           {
             "id": "raga_reasoning_general_awareness_4",
             "name": "RAGA (Reasoning & General Awareness)",
             "durationMin": 21,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/airforce_agniveer/raga_reasoning_general_awareness.json",
+            "questionCount": 30
           }
         ]
       },
@@ -988,25 +1107,29 @@
             "id": "english_1",
             "name": "English",
             "durationMin": 15,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/navy_agniveer/english.json",
+            "questionCount": 25
           },
           {
             "id": "science_2",
             "name": "Science",
             "durationMin": 15,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/navy_agniveer/science.json",
+            "questionCount": 25
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 15,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/navy_agniveer/mathematics.json",
+            "questionCount": 25
           },
           {
             "id": "general_awareness_4",
             "name": "General Awareness",
             "durationMin": 15,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/navy_agniveer/general_awareness.json",
+            "questionCount": 25
           }
         ]
       },
@@ -1020,19 +1143,22 @@
             "id": "mathematics_1",
             "name": "Mathematics",
             "durationMin": 50,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/nda/mathematics.json",
+            "questionCount": 120
           },
           {
             "id": "english_2",
             "name": "English",
             "durationMin": 50,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/nda/english.json",
+            "questionCount": 50
           },
           {
             "id": "general_knowledge_science_3",
             "name": "General Knowledge & Science",
             "durationMin": 50,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/nda/general_knowledge_science.json",
+            "questionCount": 100
           }
         ]
       },
@@ -1046,19 +1172,22 @@
             "id": "english_1",
             "name": "English",
             "durationMin": 40,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/cds/english.json",
+            "questionCount": 120
           },
           {
             "id": "general_knowledge_2",
             "name": "General Knowledge",
             "durationMin": 40,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/cds/general_knowledge.json",
+            "questionCount": 120
           },
           {
             "id": "elementary_mathematics_3",
             "name": "Elementary Mathematics",
             "durationMin": 40,
-            "dataFile": "defence/maths.json"
+            "dataFile": "defence/cds/elementary_mathematics.json",
+            "questionCount": 100
           }
         ]
       },
@@ -1072,25 +1201,29 @@
             "id": "general_awareness_1",
             "name": "General Awareness",
             "durationMin": 30,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/afcat/general_awareness.json",
+            "questionCount": 25
           },
           {
             "id": "verbal_ability_in_english_2",
             "name": "Verbal Ability in English",
             "durationMin": 30,
-            "dataFile": "defence/english.json"
+            "dataFile": "defence/afcat/verbal_ability_in_english.json",
+            "questionCount": 30
           },
           {
             "id": "numerical_ability_3",
             "name": "Numerical Ability",
             "durationMin": 30,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/afcat/numerical_ability.json",
+            "questionCount": 20
           },
           {
             "id": "reasoning_military_aptitude_4",
             "name": "Reasoning & Military Aptitude",
             "durationMin": 30,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/afcat/reasoning_military_aptitude.json",
+            "questionCount": 25
           }
         ]
       },
@@ -1104,31 +1237,36 @@
             "id": "general_mental_ability_1",
             "name": "General Mental Ability",
             "durationMin": 24,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/capf/general_mental_ability.json",
+            "questionCount": 25
           },
           {
             "id": "general_science_2",
             "name": "General Science",
             "durationMin": 24,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/capf/general_science.json",
+            "questionCount": 25
           },
           {
             "id": "current_events_3",
             "name": "Current Events",
             "durationMin": 24,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/capf/current_events.json",
+            "questionCount": 25
           },
           {
             "id": "indian_polity_economy_4",
             "name": "Indian Polity & Economy",
             "durationMin": 24,
-            "dataFile": "defence/science.json"
+            "dataFile": "defence/capf/indian_polity_economy.json",
+            "questionCount": 25
           },
           {
             "id": "history_geography_5",
             "name": "History & Geography",
             "durationMin": 24,
-            "dataFile": "defence/gk.json"
+            "dataFile": "defence/capf/history_geography.json",
+            "questionCount": 25
           }
         ]
       }
@@ -1149,25 +1287,29 @@
             "id": "general_knowledge_1",
             "name": "General Knowledge",
             "durationMin": 30,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/up_police_constable/general_knowledge.json",
+            "questionCount": 38
           },
           {
             "id": "general_hindi_2",
             "name": "General Hindi",
             "durationMin": 30,
-            "dataFile": "police/hindi.json"
+            "dataFile": "police/up_police_constable/general_hindi.json",
+            "questionCount": 37
           },
           {
             "id": "numerical_mental_ability_3",
             "name": "Numerical & Mental Ability",
             "durationMin": 30,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/up_police_constable/numerical_mental_ability.json",
+            "questionCount": 38
           },
           {
             "id": "mental_aptitude_iq_reasoning_4",
             "name": "Mental Aptitude / IQ / Reasoning",
             "durationMin": 30,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/up_police_constable/mental_aptitude_iq_reasoning.json",
+            "questionCount": 37
           }
         ]
       },
@@ -1181,25 +1323,29 @@
             "id": "general_hindi_1",
             "name": "General Hindi",
             "durationMin": 30,
-            "dataFile": "police/hindi.json"
+            "dataFile": "police/up_police_si/general_hindi.json",
+            "questionCount": 40
           },
           {
             "id": "basic_law_constitution_gk_2",
             "name": "Basic Law / Constitution & GK",
             "durationMin": 30,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/up_police_si/basic_law_constitution_gk.json",
+            "questionCount": 40
           },
           {
             "id": "numerical_mental_ability_3",
             "name": "Numerical & Mental Ability",
             "durationMin": 30,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/up_police_si/numerical_mental_ability.json",
+            "questionCount": 40
           },
           {
             "id": "reasoning_4",
             "name": "Reasoning",
             "durationMin": 30,
-            "dataFile": "police/reasoning.json"
+            "dataFile": "police/up_police_si/reasoning.json",
+            "questionCount": 40
           }
         ]
       },
@@ -1213,25 +1359,29 @@
             "id": "gk_current_affairs_1",
             "name": "GK & Current Affairs",
             "durationMin": 23,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/delhi_police/gk_current_affairs.json",
+            "questionCount": 50
           },
           {
             "id": "reasoning_2",
             "name": "Reasoning",
             "durationMin": 23,
-            "dataFile": "police/reasoning.json"
+            "dataFile": "police/delhi_police/reasoning.json",
+            "questionCount": 25
           },
           {
             "id": "numerical_ability_3",
             "name": "Numerical Ability",
             "durationMin": 22,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/delhi_police/numerical_ability.json",
+            "questionCount": 15
           },
           {
             "id": "computer_fundamentals_4",
             "name": "Computer Fundamentals",
             "durationMin": 22,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/delhi_police/computer_fundamentals.json",
+            "questionCount": 10
           }
         ]
       },
@@ -1245,37 +1395,43 @@
             "id": "hindi_1",
             "name": "Hindi",
             "durationMin": 20,
-            "dataFile": "police/hindi.json"
+            "dataFile": "police/bihar_police/hindi.json",
+            "questionCount": 15
           },
           {
             "id": "english_2",
             "name": "English",
             "durationMin": 20,
-            "dataFile": "police/hindi.json"
+            "dataFile": "police/bihar_police/english.json",
+            "questionCount": 15
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 20,
-            "dataFile": "police/maths.json"
+            "dataFile": "police/bihar_police/mathematics.json",
+            "questionCount": 10
           },
           {
             "id": "social_science_history_geography_polity_4",
             "name": "Social Science (History/Geography/Polity)",
             "durationMin": 20,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/bihar_police/social_science_history_geography_polity.json",
+            "questionCount": 20
           },
           {
             "id": "general_science_5",
             "name": "General Science",
             "durationMin": 20,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/bihar_police/general_science.json",
+            "questionCount": 20
           },
           {
             "id": "gk_current_affairs_6",
             "name": "GK & Current Affairs",
             "durationMin": 20,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/bihar_police/gk_current_affairs.json",
+            "questionCount": 20
           }
         ]
       },
@@ -1289,31 +1445,36 @@
             "id": "gk_state_gk_1",
             "name": "GK & State GK",
             "durationMin": 24,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/mp_raj_police/gk_state_gk.json",
+            "questionCount": 30
           },
           {
             "id": "reasoning_logical_ability_2",
             "name": "Reasoning & Logical Ability",
             "durationMin": 24,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/mp_raj_police/reasoning_logical_ability.json",
+            "questionCount": 30
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 24,
-            "dataFile": "police/maths.json"
+            "dataFile": "police/mp_raj_police/mathematics.json",
+            "questionCount": 15
           },
           {
             "id": "general_science_4",
             "name": "General Science",
             "durationMin": 24,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/mp_raj_police/general_science.json",
+            "questionCount": 15
           },
           {
             "id": "computer_knowledge_5",
             "name": "Computer Knowledge",
             "durationMin": 24,
-            "dataFile": "police/gk.json"
+            "dataFile": "police/mp_raj_police/computer_knowledge.json",
+            "questionCount": 10
           }
         ]
       }
@@ -1334,43 +1495,50 @@
             "id": "history_1",
             "name": "History",
             "durationMin": 18,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/history.json",
+            "questionCount": 15
           },
           {
             "id": "geography_2",
             "name": "Geography",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/geography.json",
+            "questionCount": 15
           },
           {
             "id": "indian_polity_3",
             "name": "Indian Polity",
             "durationMin": 17,
-            "dataFile": "upsc_psc/computer.json"
+            "dataFile": "upsc_psc/upsc_gs1/indian_polity.json",
+            "questionCount": 15
           },
           {
             "id": "economy_4",
             "name": "Economy",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/economy.json",
+            "questionCount": 15
           },
           {
             "id": "environment_ecology_5",
             "name": "Environment & Ecology",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/environment_ecology.json",
+            "questionCount": 15
           },
           {
             "id": "science_tech_6",
             "name": "Science & Tech",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/science_tech.json",
+            "questionCount": 10
           },
           {
             "id": "current_affairs_7",
             "name": "Current Affairs",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/upsc_gs1/current_affairs.json",
+            "questionCount": 15
           }
         ]
       },
@@ -1384,19 +1552,22 @@
             "id": "comprehension_1",
             "name": "Comprehension",
             "durationMin": 40,
-            "dataFile": "upsc_psc/csat.json"
+            "dataFile": "upsc_psc/upsc_csat/comprehension.json",
+            "questionCount": 30
           },
           {
             "id": "logical_reasoning_2",
             "name": "Logical Reasoning",
             "durationMin": 40,
-            "dataFile": "upsc_psc/csat.json"
+            "dataFile": "upsc_psc/upsc_csat/logical_reasoning.json",
+            "questionCount": 25
           },
           {
             "id": "basic_numeracy_data_interpretation_3",
             "name": "Basic Numeracy & Data Interpretation",
             "durationMin": 40,
-            "dataFile": "upsc_psc/csat.json"
+            "dataFile": "upsc_psc/upsc_csat/basic_numeracy_data_interpretation.json",
+            "questionCount": 25
           }
         ]
       },
@@ -1410,43 +1581,50 @@
             "id": "history_1",
             "name": "History",
             "durationMin": 18,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/history.json",
+            "questionCount": 25
           },
           {
             "id": "polity_2",
             "name": "Polity",
             "durationMin": 17,
-            "dataFile": "upsc_psc/computer.json"
+            "dataFile": "upsc_psc/state_pcs/polity.json",
+            "questionCount": 25
           },
           {
             "id": "geography_3",
             "name": "Geography",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/geography.json",
+            "questionCount": 20
           },
           {
             "id": "economy_4",
             "name": "Economy",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/economy.json",
+            "questionCount": 20
           },
           {
             "id": "general_science_5",
             "name": "General Science",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/general_science.json",
+            "questionCount": 20
           },
           {
             "id": "state_special_gk_6",
             "name": "State Special GK",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/state_special_gk.json",
+            "questionCount": 20
           },
           {
             "id": "current_affairs_7",
             "name": "Current Affairs",
             "durationMin": 17,
-            "dataFile": "upsc_psc/gs.json"
+            "dataFile": "upsc_psc/state_pcs/current_affairs.json",
+            "questionCount": 20
           }
         ]
       }
@@ -1467,43 +1645,50 @@
             "id": "history_geography_1",
             "name": "History & Geography",
             "durationMin": 18,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/upsssc_pet/history_geography.json",
+            "questionCount": 10
           },
           {
             "id": "indian_economy_polity_2",
             "name": "Indian Economy & Polity",
             "durationMin": 17,
-            "dataFile": "state_govt/computer.json"
+            "dataFile": "state_govt/upsssc_pet/indian_economy_polity.json",
+            "questionCount": 10
           },
           {
             "id": "general_science_3",
             "name": "General Science",
             "durationMin": 17,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/upsssc_pet/general_science.json",
+            "questionCount": 5
           },
           {
             "id": "elementary_arithmetic_4",
             "name": "Elementary Arithmetic",
             "durationMin": 17,
-            "dataFile": "state_govt/computer.json"
+            "dataFile": "state_govt/upsssc_pet/elementary_arithmetic.json",
+            "questionCount": 5
           },
           {
             "id": "general_hindi_english_5",
             "name": "General Hindi & English",
             "durationMin": 17,
-            "dataFile": "state_govt/hindi.json"
+            "dataFile": "state_govt/upsssc_pet/general_hindi_english.json",
+            "questionCount": 10
           },
           {
             "id": "reasoning_6",
             "name": "Reasoning",
             "durationMin": 17,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/upsssc_pet/reasoning.json",
+            "questionCount": 5
           },
           {
             "id": "current_affairs_ga_7",
             "name": "Current Affairs & GA",
             "durationMin": 17,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/upsssc_pet/current_affairs_ga.json",
+            "questionCount": 55
           }
         ]
       },
@@ -1517,31 +1702,36 @@
             "id": "general_hindi_1",
             "name": "General Hindi",
             "durationMin": 24,
-            "dataFile": "state_govt/hindi.json"
+            "dataFile": "state_govt/lekhpal_vdo/general_hindi.json",
+            "questionCount": 25
           },
           {
             "id": "mathematics_2",
             "name": "Mathematics",
             "durationMin": 24,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/lekhpal_vdo/mathematics.json",
+            "questionCount": 25
           },
           {
             "id": "general_knowledge_3",
             "name": "General Knowledge",
             "durationMin": 24,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/lekhpal_vdo/general_knowledge.json",
+            "questionCount": 25
           },
           {
             "id": "computer_knowledge_4",
             "name": "Computer Knowledge",
             "durationMin": 24,
-            "dataFile": "state_govt/computer.json"
+            "dataFile": "state_govt/lekhpal_vdo/computer_knowledge.json",
+            "questionCount": 15
           },
           {
             "id": "rural_development_state_gk_5",
             "name": "Rural Development / State GK",
             "durationMin": 24,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/lekhpal_vdo/rural_development_state_gk.json",
+            "questionCount": 10
           }
         ]
       },
@@ -1555,25 +1745,29 @@
             "id": "general_studies_1",
             "name": "General Studies",
             "durationMin": 45,
-            "dataFile": "state_govt/gk.json"
+            "dataFile": "state_govt/hc_ro_aro/general_studies.json",
+            "questionCount": 140
           },
           {
             "id": "general_hindi_2",
             "name": "General Hindi",
             "durationMin": 45,
-            "dataFile": "state_govt/hindi.json"
+            "dataFile": "state_govt/hc_ro_aro/general_hindi.json",
+            "questionCount": 60
           },
           {
             "id": "general_english_3",
             "name": "General English",
             "durationMin": 45,
-            "dataFile": "state_govt/hindi.json"
+            "dataFile": "state_govt/hc_ro_aro/general_english.json",
+            "questionCount": 50
           },
           {
             "id": "computer_knowledge_4",
             "name": "Computer Knowledge",
             "durationMin": 45,
-            "dataFile": "state_govt/computer.json"
+            "dataFile": "state_govt/hc_ro_aro/computer_knowledge.json",
+            "questionCount": 20
           }
         ]
       }
@@ -1594,19 +1788,22 @@
             "id": "language_english_hindi_1",
             "name": "Language (English / Hindi)",
             "durationMin": 20,
-            "dataFile": "entrance/maths.json"
+            "dataFile": "entrance/cuet_ug/language_english_hindi.json",
+            "questionCount": 40
           },
           {
             "id": "general_test_gk_reasoning_quant_2",
             "name": "General Test (GK, Reasoning, Quant)",
             "durationMin": 20,
-            "dataFile": "entrance/maths.json"
+            "dataFile": "entrance/cuet_ug/general_test_gk_reasoning_quant.json",
+            "questionCount": 50
           },
           {
             "id": "domain_subjects_science_commerce_humanities_3",
             "name": "Domain Subjects (Science / Commerce / Humanities)",
             "durationMin": 20,
-            "dataFile": "entrance/computer.json"
+            "dataFile": "entrance/cuet_ug/domain_subjects_science_commerce_humanities.json",
+            "questionCount": 40
           }
         ]
       },
@@ -1620,19 +1817,22 @@
             "id": "physics_1",
             "name": "Physics",
             "durationMin": 60,
-            "dataFile": "entrance/physics.json"
+            "dataFile": "entrance/jee_main/physics.json",
+            "questionCount": 30
           },
           {
             "id": "chemistry_2",
             "name": "Chemistry",
             "durationMin": 60,
-            "dataFile": "entrance/physics.json"
+            "dataFile": "entrance/jee_main/chemistry.json",
+            "questionCount": 30
           },
           {
             "id": "mathematics_3",
             "name": "Mathematics",
             "durationMin": 60,
-            "dataFile": "entrance/maths.json"
+            "dataFile": "entrance/jee_main/mathematics.json",
+            "questionCount": 30
           }
         ]
       },
@@ -1646,25 +1846,29 @@
             "id": "physics_1",
             "name": "Physics",
             "durationMin": 50,
-            "dataFile": "entrance/physics.json"
+            "dataFile": "entrance/neet_ug/physics.json",
+            "questionCount": 50
           },
           {
             "id": "chemistry_2",
             "name": "Chemistry",
             "durationMin": 50,
-            "dataFile": "entrance/physics.json"
+            "dataFile": "entrance/neet_ug/chemistry.json",
+            "questionCount": 50
           },
           {
             "id": "botany_3",
             "name": "Botany",
             "durationMin": 50,
-            "dataFile": "entrance/biology.json"
+            "dataFile": "entrance/neet_ug/botany.json",
+            "questionCount": 50
           },
           {
             "id": "zoology_4",
             "name": "Zoology",
             "durationMin": 50,
-            "dataFile": "entrance/biology.json"
+            "dataFile": "entrance/neet_ug/zoology.json",
+            "questionCount": 50
           }
         ]
       }

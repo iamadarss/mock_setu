@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_ssc_mts_numerical_mathematical_ability_1",
+    "question_en": "What does CPU stand for?",
+    "question_hi": "CPU का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing Unit"
+    ],
+    "options_hi": [
+      "सेंट्रल प्रोसेसिंग यूनिट",
+      "कंप्यूटर पर्सनल यूनिट",
+      "सेंट्रल प्रोग्राम यूटिलिटी",
+      "कोर प्रोसेसिंग यूनिट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_mts_numerical_mathematical_ability_2",
+    "question_en": "Which shortcut key is used to copy selected text in Windows?",
+    "question_hi": "विंडोज़ में चयनित टेक्स्ट को कॉपी करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+    "options_en": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + Z"
+    ],
+    "options_hi": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + Z"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_mts_numerical_mathematical_ability_3",
+    "question_en": "1 Kilobyte (KB) is equal to how many bytes?",
+    "question_hi": "1 किलोबाइट (KB) कितने बाइट्स के बराबर होता है?",
+    "options_en": [
+      "1000 bytes",
+      "1024 bytes",
+      "512 bytes",
+      "2048 bytes"
+    ],
+    "options_hi": [
+      "1000 बाइट्स",
+      "1024 बाइट्स",
+      "512 बाइट्स",
+      "2048 बाइट्स"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_mts_numerical_mathematical_ability_4",
+    "question_en": "Which of the following is a volatile memory?",
+    "question_hi": "निम्नलिखित में से कौन सी एक अस्थायी (Volatile) मेमोरी है?",
+    "options_en": [
+      "ROM",
+      "Hard Disk",
+      "RAM",
+      "SSD"
+    ],
+    "options_hi": [
+      "ROM",
+      "हार्ड डिस्क",
+      "RAM",
+      "SSD"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  }
+]

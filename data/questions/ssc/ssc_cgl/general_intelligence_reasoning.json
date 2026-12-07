@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_ssc_cgl_general_intelligence_reasoning_1",
+    "question_en": "Find the missing number in the series: 4, 9, 19, 39, 79, ?",
+    "question_hi": "श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 4, 9, 19, 39, 79, ?",
+    "options_en": [
+      "149",
+      "159",
+      "169",
+      "139"
+    ],
+    "options_hi": [
+      "149",
+      "159",
+      "169",
+      "139"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_general_intelligence_reasoning_2",
+    "question_en": "If \"CLOCK\" is coded as \"KCOLC\", how is \"STEPS\" coded?",
+    "question_hi": "यदि \"CLOCK\" को \"KCOLC\" लिखा जाता है, तो \"STEPS\" को कैसे लिखा जाएगा?",
+    "options_en": [
+      "SPETS",
+      "STPES",
+      "SEPTS",
+      "SPTES"
+    ],
+    "options_hi": [
+      "SPETS",
+      "STPES",
+      "SEPTS",
+      "SPTES"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_general_intelligence_reasoning_3",
+    "question_en": "Pointing to a photograph, Rohan said, \"He is the son of the only daughter of my grandfather.\" How is the boy related to Rohan?",
+    "question_hi": "एक तस्वीर की ओर इशारा करते हुए रोहन ने कहा, \"वह मेरे दादा की इकलौती बेटी का बेटा है।\" वह लड़का रोहन से किस प्रकार संबंधित है?",
+    "options_en": [
+      "Brother / Cousin",
+      "Uncle",
+      "Father",
+      "Nephew"
+    ],
+    "options_hi": [
+      "भाई / चचेरा-ममेरा भाई",
+      "चाचा / मामा",
+      "पिता",
+      "भतीजा"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_general_intelligence_reasoning_4",
+    "question_en": "Select the odd word from the given alternatives:",
+    "question_hi": "दिए गए विकल्पों में से विषम शब्द चुनिए:",
+    "options_en": [
+      "Square",
+      "Triangle",
+      "Rectangle",
+      "Cube"
+    ],
+    "options_hi": [
+      "वर्ग",
+      "त्रिभुज",
+      "आयत",
+      "घन"
+    ],
+    "correctIndex": 3,
+    "difficulty": "medium"
+  }
+]

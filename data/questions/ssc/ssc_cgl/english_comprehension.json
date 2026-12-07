@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_ssc_cgl_english_comprehension_1",
+    "question_en": "Choose the synonym of \"ABUNDANT\":",
+    "question_hi": "\"ABUNDANT\" का समानार्थी शब्द चुनिए:",
+    "options_en": [
+      "Scarce",
+      "Plentiful",
+      "Rare",
+      "Brief"
+    ],
+    "options_hi": [
+      "Scarce",
+      "Plentiful",
+      "Rare",
+      "Brief"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_english_comprehension_2",
+    "question_en": "Select the correctly spelt word:",
+    "question_hi": "सही वर्तनी वाला शब्द चुनिए:",
+    "options_en": [
+      "Accomodation",
+      "Accommodation",
+      "Acommodation",
+      "Accommadation"
+    ],
+    "options_hi": [
+      "Accomodation",
+      "Accommodation",
+      "Acommodation",
+      "Accommadation"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_english_comprehension_3",
+    "question_en": "Fill in the blank: \"She has been living in Delhi _____ 2018.\"",
+    "question_hi": "रिक्त स्थान भरिए: \"She has been living in Delhi _____ 2018.\"",
+    "options_en": [
+      "for",
+      "from",
+      "since",
+      "by"
+    ],
+    "options_hi": [
+      "for",
+      "from",
+      "since",
+      "by"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_ssc_cgl_english_comprehension_4",
+    "question_en": "Choose the antonym of \"TRANSPARENT\":",
+    "question_hi": "\"TRANSPARENT\" का विलोम शब्द चुनिए:",
+    "options_en": [
+      "Clear",
+      "Opaque",
+      "Lucid",
+      "Bright"
+    ],
+    "options_hi": [
+      "Clear",
+      "Opaque",
+      "Lucid",
+      "Bright"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  }
+]

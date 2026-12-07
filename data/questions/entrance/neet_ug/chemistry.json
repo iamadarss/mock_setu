@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_neet_ug_chemistry_1",
+    "question_en": "What is the SI unit of electric current?",
+    "question_hi": "विद्युत धारा का SI मात्रक क्या है?",
+    "options_en": [
+      "Volt",
+      "Ohm",
+      "Ampere",
+      "Watt"
+    ],
+    "options_hi": [
+      "वोल्ट",
+      "ओम",
+      "एम्पीयर",
+      "वाट"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_neet_ug_chemistry_2",
+    "question_en": "Which of the following is the chemical symbol for Gold?",
+    "question_hi": "निम्नलिखित में से सोने (Gold) का रासायनिक प्रतीक क्या है?",
+    "options_en": [
+      "Ag",
+      "Au",
+      "Fe",
+      "Gd"
+    ],
+    "options_hi": [
+      "Ag",
+      "Au",
+      "Fe",
+      "Gd"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_neet_ug_chemistry_3",
+    "question_en": "Newton’s First Law of Motion is also known as the Law of:",
+    "question_hi": "न्यूटन के गति के प्रथम नियम को किस नियम के रूप में भी जाना जाता है?",
+    "options_en": [
+      "Momentum",
+      "Inertia",
+      "Gravitation",
+      "Action-Reaction"
+    ],
+    "options_hi": [
+      "संवेग",
+      "जड़त्व",
+      "गुरुत्वाकर्षण",
+      "क्रिया-प्रतिक्रिया"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_neet_ug_chemistry_4",
+    "question_en": "What is the chemical formula of baking soda?",
+    "question_hi": "बेकिंग सोडा का रासायनिक सूत्र क्या है?",
+    "options_en": [
+      "Na2CO3",
+      "NaHCO3",
+      "NaCl",
+      "CaCO3"
+    ],
+    "options_hi": [
+      "Na2CO3",
+      "NaHCO3",
+      "NaCl",
+      "CaCO3"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  }
+]

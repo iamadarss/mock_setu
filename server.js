@@ -14,6 +14,23 @@ const JWT_SECRET = process.env.JWT_SECRET || 'mock_setu_dev_secret';
 const DATA_DIR = path.join(__dirname, 'data');
 const QUESTIONS_DIR = path.join(DATA_DIR, 'questions');
 const CATALOG_FILE = path.join(DATA_DIR, 'catalog.json');
+const SUPABASE_URL = (process.env.SUPABASE_URL || '').replace(/\/$/, '');
+const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || '';
+const USE_SUPABASE = Boolean(SUPABASE_URL && SUPABASE_KEY);
+
+async function supabaseFetch(endpoint, options = {}) {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${endpoint}`, {
+    ...options,
+    headers: {
+      apikey: SUPABASE_KEY,
+      Authorization: `Bearer ${SUPABASE_KEY}`,
+      'Content-Type': 'application/json',
+      ...(options.headers || {})
+    }
+  });
+  if (!res.ok) throw new Error(`Supabase error (${res.status})`);
+  return res.status === 204 ? null : res.json();
+}
 
 app.use(cors());
 app.use(express.json({ limit: '5mb' }));
@@ -68,13 +85,30 @@ app.get('/api/catalog', (req, res) => {
   }
 });
 
-app.get('/api/questions', (req, res) => {
-  const filePath = resolveQuestionFile(req.query.file);
-  if (!filePath || !fs.existsSync(filePath)) {
-    return res.status(400).json({ error: 'Invalid or missing question file' });
-  }
+app.get('/api/questions', async (req, res) => {
+  const relFile = req.query.file;
+  const filePath = resolveQuestionFile(relFile);
+  if (!filePath) return res.status(400).json({ error: 'Invalid question file' });
+
   try {
-    let list = readJson(filePath).map((q) => ({ ...q, difficulty: q.difficulty || 'medium' }));
+    let list = [];
+    if (USE_SUPABASE) {
+      const rows = await supabaseFetch(`questions?file_path=eq.${encodeURIComponent(relFile)}&select=*`);
+      if (rows && rows.length > 0) {
+        list = rows.map((r) => ({
+          id: r.id,
+          question_en: r.question_en,
+          question_hi: r.question_hi,
+          options_en: r.options_en,
+          options_hi: r.options_hi,
+          correctIndex: r.correct_index,
+          difficulty: r.difficulty || 'medium'
+        }));
+      }
+    }
+    if (list.length === 0 && fs.existsSync(filePath)) {
+      list = readJson(filePath).map((q) => ({ ...q, difficulty: q.difficulty || 'medium' }));
+    }
     const diff = (req.query.difficulty || '').toLowerCase();
     if (diff === 'easy' || diff === 'medium' || diff === 'hard') {
       list = list.filter((q) => q.difficulty === diff);
@@ -157,13 +191,12 @@ app.get('/api/admin/verify', requireAdmin, (req, res) => {
 });
 
 // ==================== PROTECTED ADMIN CRUD ====================
-app.post('/api/admin/questions', requireAdmin, (req, res) => {
+app.post('/api/admin/questions', requireAdmin, async (req, res) => {
   const { file, question } = req.body || {};
   const filePath = resolveQuestionFile(file);
   if (!filePath) return res.status(400).json({ error: 'Invalid question file' });
   if (!validateQuestion(question)) return res.status(400).json({ error: 'Invalid question payload' });
 
-  const list = fs.existsSync(filePath) ? readJson(filePath) : [];
   const diff = ['easy', 'medium', 'hard'].includes(question.difficulty) ? question.difficulty : 'medium';
   const created = {
     id: `q_${Date.now()}_${Math.floor(Math.random() * 1000)}`,
@@ -174,23 +207,43 @@ app.post('/api/admin/questions', requireAdmin, (req, res) => {
     correctIndex: question.correctIndex,
     difficulty: diff
   };
+
+  if (USE_SUPABASE) {
+    try {
+      await supabaseFetch('questions', {
+        method: 'POST',
+        headers: { Prefer: 'return=minimal' },
+        body: JSON.stringify({
+          id: created.id,
+          file_path: file,
+          question_en: created.question_en,
+          question_hi: created.question_hi,
+          options_en: created.options_en,
+          options_hi: created.options_hi,
+          correct_index: created.correctIndex,
+          difficulty: created.difficulty
+        })
+      });
+      return res.status(201).json(created);
+    } catch (err) {
+      return res.status(500).json({ error: err.message });
+    }
+  }
+
+  const list = fs.existsSync(filePath) ? readJson(filePath) : [];
   list.push(created);
   writeJson(filePath, list);
   res.status(201).json(created);
 });
 
-app.put('/api/admin/questions/:id', requireAdmin, (req, res) => {
+app.put('/api/admin/questions/:id', requireAdmin, async (req, res) => {
   const { file, question } = req.body || {};
   const filePath = resolveQuestionFile(file);
-  if (!filePath || !fs.existsSync(filePath)) return res.status(400).json({ error: 'Invalid question file' });
+  if (!filePath) return res.status(400).json({ error: 'Invalid question file' });
   if (!validateQuestion(question)) return res.status(400).json({ error: 'Invalid question payload' });
 
-  const list = readJson(filePath);
-  const idx = list.findIndex((q) => q.id === req.params.id);
-  if (idx === -1) return res.status(404).json({ error: 'Question not found' });
-
   const diff = ['easy', 'medium', 'hard'].includes(question.difficulty) ? question.difficulty : 'medium';
-  list[idx] = {
+  const updated = {
     id: req.params.id,
     question_en: question.question_en.trim(),
     question_hi: question.question_hi.trim(),
@@ -199,14 +252,51 @@ app.put('/api/admin/questions/:id', requireAdmin, (req, res) => {
     correctIndex: question.correctIndex,
     difficulty: diff
   };
+
+  if (USE_SUPABASE) {
+    try {
+      await supabaseFetch(`questions?id=eq.${encodeURIComponent(req.params.id)}`, {
+        method: 'PATCH',
+        headers: { Prefer: 'return=minimal' },
+        body: JSON.stringify({
+          question_en: updated.question_en,
+          question_hi: updated.question_hi,
+          options_en: updated.options_en,
+          options_hi: updated.options_hi,
+          correct_index: updated.correctIndex,
+          difficulty: updated.difficulty
+        })
+      });
+      return res.json(updated);
+    } catch (err) {
+      return res.status(500).json({ error: err.message });
+    }
+  }
+
+  if (!fs.existsSync(filePath)) return res.status(400).json({ error: 'Invalid question file' });
+  const list = readJson(filePath);
+  const idx = list.findIndex((q) => q.id === req.params.id);
+  if (idx === -1) return res.status(404).json({ error: 'Question not found' });
+
+  list[idx] = updated;
   writeJson(filePath, list);
   res.json(list[idx]);
 });
 
-app.delete('/api/admin/questions/:id', requireAdmin, (req, res) => {
+app.delete('/api/admin/questions/:id', requireAdmin, async (req, res) => {
   const filePath = resolveQuestionFile(req.query.file);
-  if (!filePath || !fs.existsSync(filePath)) return res.status(400).json({ error: 'Invalid question file' });
+  if (!filePath) return res.status(400).json({ error: 'Invalid question file' });
 
+  if (USE_SUPABASE) {
+    try {
+      await supabaseFetch(`questions?id=eq.${encodeURIComponent(req.params.id)}`, { method: 'DELETE' });
+      return res.json({ deleted: true });
+    } catch (err) {
+      return res.status(500).json({ error: err.message });
+    }
+  }
+
+  if (!fs.existsSync(filePath)) return res.status(400).json({ error: 'Invalid question file' });
   const list = readJson(filePath);
   const next = list.filter((q) => q.id !== req.params.id);
   if (next.length === list.length) return res.status(404).json({ error: 'Question not found' });

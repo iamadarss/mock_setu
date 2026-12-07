@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_upsssc_pet_general_science_1",
+    "question_en": "Who was the first woman Governor of an Indian state?",
+    "question_hi": "किसी भारतीय राज्य की पहली महिला राज्यपाल कौन थीं?",
+    "options_en": [
+      "Indira Gandhi",
+      "Sarojini Naidu",
+      "Sucheta Kriplani",
+      "Vijaya Lakshmi Pandit"
+    ],
+    "options_hi": [
+      "इंदिरा गांधी",
+      "सरोजिनी नायडू",
+      "सुचेता कृपलानी",
+      "विजया लक्ष्मी पंडित"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_upsssc_pet_general_science_2",
+    "question_en": "Which river is known as the \"Dakshin Ganga\"?",
+    "question_hi": "किस नदी को \"दक्षिण गंगा\" के नाम से जाना जाता है?",
+    "options_en": [
+      "Krishna",
+      "Kaveri",
+      "Godavari",
+      "Narmada"
+    ],
+    "options_hi": [
+      "कृष्णा",
+      "कावेरी",
+      "गोदावरी",
+      "नर्मदा"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_upsssc_pet_general_science_3",
+    "question_en": "In which year did the Quit India Movement begin?",
+    "question_hi": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ था?",
+    "options_en": [
+      "1930",
+      "1940",
+      "1942",
+      "1945"
+    ],
+    "options_hi": [
+      "1930",
+      "1940",
+      "1942",
+      "1945"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_upsssc_pet_general_science_4",
+    "question_en": "Which is the largest freshwater lake in India?",
+    "question_hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+    "options_en": [
+      "Dal Lake",
+      "Wular Lake",
+      "Chilika Lake",
+      "Loktak Lake"
+    ],
+    "options_hi": [
+      "डल झील",
+      "वुलर झील",
+      "चिल्का झील",
+      "लोकटक झील"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  }
+]

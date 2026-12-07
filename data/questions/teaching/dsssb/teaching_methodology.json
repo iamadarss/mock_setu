@@ -1,0 +1,78 @@
+[
+  {
+    "id": "q_dsssb_teaching_methodology_1",
+    "question_en": "Who proposed the Theory of Cognitive Development in children?",
+    "question_hi": "बच्चों में संज्ञानात्मक विकास का सिद्धांत किसने प्रतिपादित किया?",
+    "options_en": [
+      "B.F. Skinner",
+      "Jean Piaget",
+      "Ivan Pavlov",
+      "Sigmund Freud"
+    ],
+    "options_hi": [
+      "बी.एफ. स्किनर",
+      "जीन पियाजे",
+      "इवान पावलोव",
+      "सिगमंड फ्रायड"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_dsssb_teaching_methodology_2",
+    "question_en": "According to Vygotsky, learning takes place primarily through:",
+    "question_hi": "वाइगोत्स्की के अनुसार, अधिगम मुख्य रूप से किसके माध्यम से होता है?",
+    "options_en": [
+      "Rote memorization",
+      "Social interaction",
+      "Punishment",
+      "Isolation"
+    ],
+    "options_hi": [
+      "रटकर याद करना",
+      "सामाजिक अंतःक्रिया",
+      "दंड",
+      "एकांत"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_dsssb_teaching_methodology_3",
+    "question_en": "What is the full form of NCF 2005?",
+    "question_hi": "NCF 2005 का पूर्ण रूप क्या है?",
+    "options_en": [
+      "National Curriculum Framework",
+      "National Child Foundation",
+      "New Course Format",
+      "National Council Forum"
+    ],
+    "options_hi": [
+      "नेशनल करिकुलम फ्रेमवर्क",
+      "नेशनल चाइल्ड फाउंडेशन",
+      "न्यू कोर्स फॉर्मेट",
+      "नेशनल काउंसिल फोरम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_dsssb_teaching_methodology_4",
+    "question_en": "Formative assessment is primarily conducted to:",
+    "question_hi": "रचनात्मक मूल्यांकन मुख्य रूप से किस लिए किया जाता है?",
+    "options_en": [
+      "Rank students at year end",
+      "Monitor learning and give feedback",
+      "Award degrees",
+      "Expel weak students"
+    ],
+    "options_hi": [
+      "वर्ष के अंत में रैंक देने के लिए",
+      "सीखने की निगरानी और फीडबैक देने के लिए",
+      "डिग्री देने के लिए",
+      "कमजोर छात्रों को निकालने के लिए"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  }
+]

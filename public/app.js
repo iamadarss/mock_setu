@@ -103,24 +103,44 @@
     return copy;
   }
 
-  function selectSmartQuestions(pool, dataFile) {
-    if (pool.length <= 4) return [...pool];
-    const key = `mocksetu_seen::${dataFile}`;
+  function deduplicateQuestions(pool) {
+    const seenIds = new Set();
+    const seenText = new Set();
+    const unique = [];
+    for (const q of pool) {
+      const norm = (q.question_en || '').trim().toLowerCase();
+      if (seenIds.has(q.id) || (norm && seenText.has(norm))) continue;
+      seenIds.add(q.id);
+      if (norm) seenText.add(norm);
+      unique.push(q);
+    }
+    return unique;
+  }
+
+  function selectSmartQuestions(pool, examId, subjectId, maxCount) {
+    const deduped = deduplicateQuestions(pool);
+    const cap = maxCount || deduped.length;
+    if (deduped.length <= 4) return deduped.slice(0, cap);
+
+    const key = `mocksetu_seen::${examId}::${subjectId}`;
     let seenIds = [];
     try { seenIds = JSON.parse(localStorage.getItem(key) || '[]'); } catch { seenIds = []; }
     const seenSet = new Set(seenIds);
-    const unseen = pool.filter((q) => !seenSet.has(q.id));
-    const seen = pool.filter((q) => seenSet.has(q.id));
+    const unseen = deduped.filter((q) => !seenSet.has(q.id));
+    const seen = deduped.filter((q) => seenSet.has(q.id));
 
     let ordered;
     if (unseen.length === 0) {
-      ordered = fisherYates(pool);
-      localStorage.setItem(key, JSON.stringify(ordered.map((q) => q.id)));
-    } else {
-      ordered = [...fisherYates(unseen), ...fisherYates(seen)];
-      localStorage.setItem(key, JSON.stringify(Array.from(new Set([...seenIds, ...unseen.map((q) => q.id)]))));
+      ordered = fisherYates(deduped);
+      const picked = ordered.slice(0, cap);
+      localStorage.setItem(key, JSON.stringify(picked.map((q) => q.id)));
+      return picked;
     }
-    return ordered;
+
+    ordered = [...fisherYates(unseen), ...fisherYates(seen)];
+    const picked = ordered.slice(0, cap);
+    localStorage.setItem(key, JSON.stringify(Array.from(new Set([...seenIds, ...picked.map((q) => q.id)]))));
+    return picked;
   }
 
   // ==================== NAVIGATION & MODALS ====================
@@ -330,7 +350,7 @@
       const subjects = [];
       for (const { subject, qs } of pools) {
         if (!qs || qs.length === 0) continue;
-        const picked = selectSmartQuestions(qs, subject.dataFile);
+        const picked = selectSmartQuestions(qs, exam.id, subject.id, subject.questionCount || 25);
         subjects.push({ id: subject.id, name: subject.name, startIndex: questions.length });
         for (const q of picked) questions.push({ ...q, subjectId: subject.id, subjectName: subject.name });
       }

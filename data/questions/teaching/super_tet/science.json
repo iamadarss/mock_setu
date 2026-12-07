@@ -1,0 +1,4638 @@
+[
+  {
+    "id": "q_super_tet_science_1",
+    "question_en": "Which vitamin is primarily produced in human skin in the presence of sunlight?",
+    "question_hi": "सूर्य के प्रकाश की उपस्थिति में मानव त्वचा में मुख्य रूप से कौन सा विटामिन बनता है?",
+    "options_en": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "options_hi": [
+      "विटामिन A",
+      "विटामिन C",
+      "विटामिन D",
+      "विटामिन K"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_2",
+    "question_en": "What is the powerhouse of the cell?",
+    "question_hi": "कोशिका का पावरहाउस किसे कहा जाता है?",
+    "options_en": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondria",
+      "Golgi body"
+    ],
+    "options_hi": [
+      "केंद्रक",
+      "राइबोसोम",
+      "माइटोकॉन्ड्रिया",
+      "गॉल्जीकाय"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_3",
+    "question_en": "Which gas is most abundant in Earth’s atmosphere?",
+    "question_hi": "पृथ्वी के वायुमंडल में कौन सी गैस सबसे अधिक मात्रा में पाई जाती है?",
+    "options_en": [
+      "Oxygen",
+      "Carbon Dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "options_hi": [
+      "ऑक्सीजन",
+      "कार्बन डाइऑक्साइड",
+      "नाइट्रोजन",
+      "आर्गन"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_4",
+    "question_en": "What is the normal pH value of human blood?",
+    "question_hi": "मानव रक्त का सामान्य pH मान कितना होता है?",
+    "options_en": [
+      "6.4",
+      "7.0",
+      "7.4",
+      "8.2"
+    ],
+    "options_hi": [
+      "6.4",
+      "7.0",
+      "7.4",
+      "8.2"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_5",
+    "question_en": "Who chaired the Drafting Committee of the Constitution?",
+    "question_hi": "संविधान की प्रारूप समिति के अध्यक्ष कौन थे?",
+    "options_en": [
+      "B. R. Ambedkar",
+      "Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+    ],
+    "options_hi": [
+      "बी. आर. अम्बेडकर",
+      "राजेन्द्र प्रसाद",
+      "जवाहरलाल नेहरू",
+      "सरदार पटेल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_6",
+    "question_en": "When was the Constitution adopted?",
+    "question_hi": "संविधान कब अंगीकृत किया गया?",
+    "options_en": [
+      "15 Aug 1947",
+      "26 Nov 1949",
+      "26 Jan 1950",
+      "2 Oct 1950"
+    ],
+    "options_hi": [
+      "15 अगस्त 1947",
+      "26 नवम्बर 1949",
+      "26 जनवरी 1950",
+      "2 अक्टूबर 1950"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_7",
+    "question_en": "Equality before law is guaranteed by which Article?",
+    "question_hi": "विधि के समक्ष समानता किस अनुच्छेद में है?",
+    "options_en": [
+      "14",
+      "19",
+      "21",
+      "32"
+    ],
+    "options_hi": [
+      "14",
+      "19",
+      "21",
+      "32"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_8",
+    "question_en": "The Quit India Movement began in:",
+    "question_hi": "भारत छोड़ो आन्दोलन कब शुरू हुआ?",
+    "options_en": [
+      "1930",
+      "1935",
+      "1942",
+      "1946"
+    ],
+    "options_hi": [
+      "1930",
+      "1935",
+      "1942",
+      "1946"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_9",
+    "question_en": "Largest Indian state by area is:",
+    "question_hi": "क्षेत्रफल की दृष्टि से सबसे बड़ा भारतीय राज्य है:",
+    "options_en": [
+      "UP",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "options_hi": [
+      "उत्तर प्रदेश",
+      "राजस्थान",
+      "मध्य प्रदेश",
+      "महाराष्ट्र"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_10",
+    "question_en": "RBI was established in:",
+    "question_hi": "RBI की स्थापना कब हुई?",
+    "options_en": [
+      "1935",
+      "1947",
+      "1949",
+      "1951"
+    ],
+    "options_hi": [
+      "1935",
+      "1947",
+      "1949",
+      "1951"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_11",
+    "question_en": "Vitamin synthesised in skin by sunlight is:",
+    "question_hi": "सूर्य के प्रकाश से त्वचा में कौन-सा विटामिन बनता है?",
+    "options_en": [
+      "A",
+      "B12",
+      "C",
+      "D"
+    ],
+    "options_hi": [
+      "A",
+      "B12",
+      "C",
+      "D"
+    ],
+    "correctIndex": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_12",
+    "question_en": "UNESCO headquarters is in:",
+    "question_hi": "यूनेस्को का मुख्यालय कहाँ है?",
+    "options_en": [
+      "Geneva",
+      "Paris",
+      "New York",
+      "Rome"
+    ],
+    "options_hi": [
+      "जेनेवा",
+      "पेरिस",
+      "न्यूयॉर्क",
+      "रोम"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_13",
+    "question_en": "Who conducts elections to Parliament in India?",
+    "question_hi": "भारत में संसद के चुनाव कौन कराता है?",
+    "options_en": [
+      "UPSC",
+      "Election Commission",
+      "Finance Commission",
+      "NITI Aayog"
+    ],
+    "options_hi": [
+      "संघ लोक सेवा आयोग",
+      "निर्वाचन आयोग",
+      "वित्त आयोग",
+      "नीति आयोग"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_14",
+    "question_en": "GDP stands for:",
+    "question_hi": "GDP का पूर्ण रूप है:",
+    "options_en": [
+      "Gross Domestic Product",
+      "General Development Plan",
+      "Gross Development Price",
+      "Government Domestic Policy"
+    ],
+    "options_hi": [
+      "सकल घरेलू उत्पाद",
+      "सामान्य विकास योजना",
+      "सकल विकास मूल्य",
+      "सरकारी घरेलू नीति"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_15",
+    "question_en": "The Tropic of Cancer passes through how many Indian states?",
+    "question_hi": "कर्क रेखा भारत के कितने राज्यों से गुजरती है?",
+    "options_en": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_16",
+    "question_en": "The founder of the Maurya Empire was:",
+    "question_hi": "मौर्य साम्राज्य के संस्थापक थे:",
+    "options_en": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Bimbisara"
+    ],
+    "options_hi": [
+      "अशोक",
+      "चन्द्रगुप्त मौर्य",
+      "बिन्दुसार",
+      "बिम्बिसार"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_17",
+    "question_en": "Which is a Tatsama word?",
+    "question_hi": "तत्सम शब्द कौन-सा है?",
+    "options_en": [
+      "आग",
+      "अग्नि",
+      "आँख",
+      "दूध"
+    ],
+    "options_hi": [
+      "आग",
+      "अग्नि",
+      "आँख",
+      "दूध"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_18",
+    "question_en": "‘नीलकंठ’ is which type of compound?",
+    "question_hi": "‘नीलकंठ’ में कौन-सा समास है?",
+    "options_en": [
+      "द्वंद्व",
+      "बहुव्रीहि",
+      "अव्ययीभाव",
+      "द्विगु"
+    ],
+    "options_hi": [
+      "द्वंद्व",
+      "बहुव्रीहि",
+      "अव्ययीभाव",
+      "द्विगु"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_19",
+    "question_en": "‘आँख का तारा’ means:",
+    "question_hi": "‘आँख का तारा’ मुहावरे का अर्थ है:",
+    "options_en": [
+      "बहुत प्रिय",
+      "बहुत दूर",
+      "क्रोधित",
+      "चालाक"
+    ],
+    "options_hi": [
+      "बहुत प्रिय",
+      "बहुत दूर",
+      "क्रोधित",
+      "चालाक"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_20",
+    "question_en": "Who wrote ‘कामायनी’?",
+    "question_hi": "‘कामायनी’ के रचयिता कौन हैं?",
+    "options_en": [
+      "निराला",
+      "जयशंकर प्रसाद",
+      "पंत",
+      "महादेवी वर्मा"
+    ],
+    "options_hi": [
+      "निराला",
+      "जयशंकर प्रसाद",
+      "पंत",
+      "महादेवी वर्मा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_21",
+    "question_en": "The Rasa theory is associated with:",
+    "question_hi": "रस सिद्धान्त किस आचार्य से सम्बन्धित है?",
+    "options_en": [
+      "भरतमुनि",
+      "भामह",
+      "दंडी",
+      "वामन"
+    ],
+    "options_hi": [
+      "भरतमुनि",
+      "भामह",
+      "दंडी",
+      "वामन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_22",
+    "question_en": "‘यथाशक्ति’ contains which compound?",
+    "question_hi": "‘यथाशक्ति’ में कौन-सा समास है?",
+    "options_en": [
+      "तत्पुरुष",
+      "द्विगु",
+      "अव्ययीभाव",
+      "कर्मधारय"
+    ],
+    "options_hi": [
+      "तत्पुरुष",
+      "द्विगु",
+      "अव्ययीभाव",
+      "कर्मधारय"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_23",
+    "question_en": "One word for ‘जो पढ़ा-लिखा न हो’ is:",
+    "question_hi": "‘जो पढ़ा-लिखा न हो’ के लिए एक शब्द है:",
+    "options_en": [
+      "साक्षर",
+      "निरक्षर",
+      "विद्वान",
+      "मर्मज्ञ"
+    ],
+    "options_hi": [
+      "साक्षर",
+      "निरक्षर",
+      "विद्वान",
+      "मर्मज्ञ"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_24",
+    "question_en": "In ‘वह पुस्तक पढ़ रहा है’, the verb phrase is:",
+    "question_hi": "‘वह पुस्तक पढ़ रहा है’ में क्रिया पदबंध है:",
+    "options_en": [
+      "वह",
+      "पुस्तक",
+      "पढ़ रहा है",
+      "है"
+    ],
+    "options_hi": [
+      "वह",
+      "पुस्तक",
+      "पढ़ रहा है",
+      "है"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_25",
+    "question_en": "‘चरण-कमल’ illustrates:",
+    "question_hi": "‘चरण-कमल’ में कौन-सा अलंकार है?",
+    "options_en": [
+      "उपमा",
+      "रूपक",
+      "अनुप्रास",
+      "यमक"
+    ],
+    "options_hi": [
+      "उपमा",
+      "रूपक",
+      "अनुप्रास",
+      "यमक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_26",
+    "question_en": "‘आधुनिक मीरा’ is:",
+    "question_hi": "‘आधुनिक मीरा’ किसे कहा जाता है?",
+    "options_en": [
+      "सुभद्रा चौहान",
+      "महादेवी वर्मा",
+      "मन्नू भंडारी",
+      "कृष्णा सोबती"
+    ],
+    "options_hi": [
+      "सुभद्रा चौहान",
+      "महादेवी वर्मा",
+      "मन्नू भंडारी",
+      "कृष्णा सोबती"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_27",
+    "question_en": "Who wrote ‘गोदान’?",
+    "question_hi": "‘गोदान’ के लेखक कौन हैं?",
+    "options_en": [
+      "प्रेमचंद",
+      "यशपाल",
+      "रेणु",
+      "अज्ञेय"
+    ],
+    "options_hi": [
+      "प्रेमचंद",
+      "यशपाल",
+      "रेणु",
+      "अज्ञेय"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_28",
+    "question_en": "The smallest sound unit in language is:",
+    "question_hi": "भाषा की सबसे छोटी ध्वनि इकाई है:",
+    "options_en": [
+      "शब्द",
+      "वाक्य",
+      "स्वनिम",
+      "पद"
+    ],
+    "options_hi": [
+      "शब्द",
+      "वाक्य",
+      "स्वनिम",
+      "पद"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_29",
+    "question_en": "In ‘रामः वनं गच्छति’, the subject is:",
+    "question_hi": "‘रामः वनं गच्छति’ में कर्ता पद है:",
+    "options_en": [
+      "रामः",
+      "वनम्",
+      "गच्छति",
+      "न"
+    ],
+    "options_hi": [
+      "रामः",
+      "वनम्",
+      "गच्छति",
+      "न"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_30",
+    "question_en": "‘फलानि’ is which number?",
+    "question_hi": "‘फलानि’ किस वचन का रूप है?",
+    "options_en": [
+      "एकवचन",
+      "द्विवचन",
+      "बहुवचन",
+      "अव्यय"
+    ],
+    "options_hi": [
+      "एकवचन",
+      "द्विवचन",
+      "बहुवचन",
+      "अव्यय"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_31",
+    "question_en": "लट् लकार, प्रथमपुरुष, एकवचन of गम् is:",
+    "question_hi": "गम् धातु का लट् लकार प्रथम पुरुष एकवचन है:",
+    "options_en": [
+      "गच्छति",
+      "अगच्छत्",
+      "गमिष्यति",
+      "गच्छतु"
+    ],
+    "options_hi": [
+      "गच्छति",
+      "अगच्छत्",
+      "गमिष्यति",
+      "गच्छतु"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_32",
+    "question_en": "‘विद्या ददाति विनयम्’ means:",
+    "question_hi": "‘विद्या ददाति विनयम्’ का अर्थ है:",
+    "options_en": [
+      "विद्या धन देती है",
+      "विद्या विनय देती है",
+      "विद्या बल देती है",
+      "विद्या भय देती है"
+    ],
+    "options_hi": [
+      "विद्या धन देती है",
+      "विद्या विनय देती है",
+      "विद्या बल देती है",
+      "विद्या भय देती है"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_33",
+    "question_en": "‘राजपुरुषः’ is which compound?",
+    "question_hi": "‘राजपुरुषः’ में कौन-सा समास है?",
+    "options_en": [
+      "द्वन्द्व",
+      "षष्ठी तत्पुरुष",
+      "बहुव्रीहि",
+      "अव्ययीभाव"
+    ],
+    "options_hi": [
+      "द्वन्द्व",
+      "षष्ठी तत्पुरुष",
+      "बहुव्रीहि",
+      "अव्ययीभाव"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_34",
+    "question_en": "तृतीया एकवचन of नदी is:",
+    "question_hi": "नदी शब्द का तृतीया एकवचन है:",
+    "options_en": [
+      "नद्यै",
+      "नद्याः",
+      "नद्या",
+      "नदीम्"
+    ],
+    "options_hi": [
+      "नद्यै",
+      "नद्याः",
+      "नद्या",
+      "नदीम्"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_35",
+    "question_en": "Who wrote ‘अभिज्ञानशाकुन्तलम्’?",
+    "question_hi": "‘अभिज्ञानशाकुन्तलम्’ के रचयिता हैं:",
+    "options_en": [
+      "भास",
+      "कालिदास",
+      "भवभूति",
+      "शूद्रक"
+    ],
+    "options_hi": [
+      "भास",
+      "कालिदास",
+      "भवभूति",
+      "शूद्रक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_36",
+    "question_en": "Who composed ‘किरातार्जुनीयम्’?",
+    "question_hi": "‘किरातार्जुनीयम्’ के कवि हैं:",
+    "options_en": [
+      "भारवि",
+      "माघ",
+      "श्रीहर्ष",
+      "बाणभट्ट"
+    ],
+    "options_hi": [
+      "भारवि",
+      "माघ",
+      "श्रीहर्ष",
+      "बाणभट्ट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_37",
+    "question_en": "‘रामेण’ has which case?",
+    "question_hi": "‘रामेण’ में कौन-सी विभक्ति है?",
+    "options_en": [
+      "प्रथमा",
+      "द्वितीया",
+      "तृतीया",
+      "चतुर्थी"
+    ],
+    "options_hi": [
+      "प्रथमा",
+      "द्वितीया",
+      "तृतीया",
+      "चतुर्थी"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_38",
+    "question_en": "‘एव’ in ‘सत्यमेव जयते’ means:",
+    "question_hi": "‘सत्यमेव जयते’ में ‘एव’ का अर्थ है:",
+    "options_en": [
+      "भी",
+      "ही",
+      "नहीं",
+      "कब"
+    ],
+    "options_hi": [
+      "भी",
+      "ही",
+      "नहीं",
+      "कब"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_39",
+    "question_en": "‘माता-पितरौ’ is which compound?",
+    "question_hi": "‘माता-पितरौ’ में कौन-सा समास है?",
+    "options_en": [
+      "द्वन्द्व",
+      "तत्पुरुष",
+      "कर्मधारय",
+      "द्विगु"
+    ],
+    "options_hi": [
+      "द्वन्द्व",
+      "तत्पुरुष",
+      "कर्मधारय",
+      "द्विगु"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_40",
+    "question_en": "लङ् लकार, प्रथमपुरुष, एकवचन of पठ् is:",
+    "question_hi": "पठ् धातु का लङ् लकार प्रथम पुरुष एकवचन है:",
+    "options_en": [
+      "पठति",
+      "अपठत्",
+      "पठिष्यति",
+      "पठतु"
+    ],
+    "options_hi": [
+      "पठति",
+      "अपठत्",
+      "पठिष्यति",
+      "पठतु"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_41",
+    "question_en": "Urdu is primarily written in which script?",
+    "question_hi": "उर्दू मुख्यतः किस लिपि में लिखी जाती है?",
+    "options_en": [
+      "देवनागरी",
+      "नस्तालीक़",
+      "रोमन",
+      "गुरमुखी"
+    ],
+    "options_hi": [
+      "देवनागरी",
+      "नस्तालीक़",
+      "रोमन",
+      "गुरमुखी"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_42",
+    "question_en": "Who is called the Shakespeare of Urdu theatre?",
+    "question_hi": "उर्दू रंगमंच का शेक्सपियर किसे कहा जाता है?",
+    "options_en": [
+      "ग़ालिब",
+      "मीर हसन",
+      "आगा हश्र कश्मीरी",
+      "इक़बाल"
+    ],
+    "options_hi": [
+      "ग़ालिब",
+      "मीर हसन",
+      "आगा हश्र कश्मीरी",
+      "इक़बाल"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_43",
+    "question_en": "A ghazal is composed of:",
+    "question_hi": "ग़ज़ल मुख्यतः किससे बनती है?",
+    "options_en": [
+      "शेर",
+      "अध्याय",
+      "अनुच्छेद",
+      "कहावत"
+    ],
+    "options_hi": [
+      "शेर",
+      "अध्याय",
+      "अनुच्छेद",
+      "कहावत"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_44",
+    "question_en": "Who wrote ‘Bang-e-Dra’?",
+    "question_hi": "‘बांग-ए-दरा’ के लेखक हैं:",
+    "options_en": [
+      "फ़ैज़",
+      "अल्लामा इक़बाल",
+      "जोश",
+      "फ़िराक़"
+    ],
+    "options_hi": [
+      "फ़ैज़",
+      "अल्लामा इक़बाल",
+      "जोश",
+      "फ़िराक़"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_45",
+    "question_en": "The full name of poet ‘Meer’ is:",
+    "question_hi": "शायर ‘मीर’ का पूरा नाम है:",
+    "options_en": [
+      "मीर तकी मीर",
+      "मीर अनीस",
+      "मीर दर्द",
+      "मीर हसन"
+    ],
+    "options_hi": [
+      "मीर तकी मीर",
+      "मीर अनीस",
+      "मीर दर्द",
+      "मीर हसन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_46",
+    "question_en": "Urdu prose is called:",
+    "question_hi": "उर्दू गद्य को कहते हैं:",
+    "options_en": [
+      "नज़्म",
+      "नस्र",
+      "रदीफ़",
+      "क़ाफ़िया"
+    ],
+    "options_hi": [
+      "नज़्म",
+      "नस्र",
+      "रदीफ़",
+      "क़ाफ़िया"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_47",
+    "question_en": "The repeated phrase at the end of ghazal couplets is:",
+    "question_hi": "ग़ज़ल के अशआर के अन्त में दोहराया जाने वाला पद है:",
+    "options_en": [
+      "क़ाफ़िया",
+      "रदीफ़",
+      "मतला",
+      "मक़ता"
+    ],
+    "options_hi": [
+      "क़ाफ़िया",
+      "रदीफ़",
+      "मतला",
+      "मक़ता"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_48",
+    "question_en": "Who wrote ‘Umrao Jaan Ada’?",
+    "question_hi": "‘उमराव जान अदा’ के लेखक हैं:",
+    "options_en": [
+      "सरशार",
+      "मिर्ज़ा हादी रुस्वा",
+      "नज़ीर अहमद",
+      "क़ुर्रतुलऐन हैदर"
+    ],
+    "options_hi": [
+      "सरशार",
+      "मिर्ज़ा हादी रुस्वा",
+      "नज़ीर अहमद",
+      "क़ुर्रतुलऐन हैदर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_49",
+    "question_en": "Marsiya is associated with:",
+    "question_hi": "मर्सिया किससे सम्बन्धित है?",
+    "options_en": [
+      "प्रेम",
+      "शोक/विलाप",
+      "हास्य",
+      "प्रकृति"
+    ],
+    "options_hi": [
+      "प्रेम",
+      "शोक/विलाप",
+      "हास्य",
+      "प्रकृति"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_50",
+    "question_en": "Lucknow school of Urdu poetry is noted for:",
+    "question_hi": "उर्दू शायरी का लखनऊ दबिस्तान किसके लिए प्रसिद्ध है?",
+    "options_en": [
+      "सादगी",
+      "नज़ाकत और नफ़ासत",
+      "वीर रस",
+      "प्रगतिवाद"
+    ],
+    "options_hi": [
+      "सादगी",
+      "नज़ाकत और नफ़ासत",
+      "वीर रस",
+      "प्रगतिवाद"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_51",
+    "question_en": "The antonym of ‘आग़ाज़’ is:",
+    "question_hi": "‘आग़ाज़’ का विलोम है:",
+    "options_en": [
+      "इख़्तिताम",
+      "इब्तिदा",
+      "शुरुआत",
+      "आरम्भ"
+    ],
+    "options_hi": [
+      "इख़्तिताम",
+      "इब्तिदा",
+      "शुरुआत",
+      "आरम्भ"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_52",
+    "question_en": "A short fictional prose narrative is called:",
+    "question_hi": "लघु काल्पनिक गद्य रचना कहलाती है:",
+    "options_en": [
+      "अफ़साना",
+      "क़सीदा",
+      "रुबाई",
+      "मसनवी"
+    ],
+    "options_hi": [
+      "अफ़साना",
+      "क़सीदा",
+      "रुबाई",
+      "मसनवी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_53",
+    "question_en": "Passive: ‘They completed the work.’",
+    "question_hi": "‘They completed the work.’ का कर्मवाच्य चुनिए:",
+    "options_en": [
+      "The work is completed by them.",
+      "The work was completed by them.",
+      "The work has completed by them.",
+      "The work had completing by them."
+    ],
+    "options_hi": [
+      "The work is completed by them.",
+      "The work was completed by them.",
+      "The work has completed by them.",
+      "The work had completing by them."
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_54",
+    "question_en": "‘Abundant’ means:",
+    "question_hi": "‘Abundant’ का अर्थ है:",
+    "options_en": [
+      "Scarce",
+      "Plentiful",
+      "Tiny",
+      "Weak"
+    ],
+    "options_hi": [
+      "दुर्लभ",
+      "प्रचुर",
+      "छोटा",
+      "कमज़ोर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_55",
+    "question_en": "Who wrote ‘Paradise Lost’?",
+    "question_hi": "‘Paradise Lost’ किसने लिखी?",
+    "options_en": [
+      "John Milton",
+      "Wordsworth",
+      "John Keats",
+      "Alexander Pope"
+    ],
+    "options_hi": [
+      "जॉन मिल्टन",
+      "वर्ड्सवर्थ",
+      "जॉन कीट्स",
+      "अलेक्ज़ेंडर पोप"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_56",
+    "question_en": "‘The wind whispered’ is an example of:",
+    "question_hi": "‘The wind whispered’ किसका उदाहरण है?",
+    "options_en": [
+      "Simile",
+      "Personification",
+      "Hyperbole",
+      "Oxymoron"
+    ],
+    "options_hi": [
+      "उपमा",
+      "मानवीकरण",
+      "अतिशयोक्ति",
+      "विरोधाभास"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_57",
+    "question_en": "Choose: He is ___ honest man.",
+    "question_hi": "रिक्त स्थान भरें: He is ___ honest man.",
+    "options_en": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "options_hi": [
+      "a",
+      "an",
+      "the",
+      "कोई आर्टिकल नहीं"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_58",
+    "question_en": "Plural of ‘criterion’ is:",
+    "question_hi": "‘Criterion’ का बहुवचन है:",
+    "options_en": [
+      "criterions",
+      "criteria",
+      "criterias",
+      "criterion"
+    ],
+    "options_hi": [
+      "criterions",
+      "criteria",
+      "criterias",
+      "criterion"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_59",
+    "question_en": "Who wrote ‘Pride and Prejudice’?",
+    "question_hi": "‘Pride and Prejudice’ की लेखिका हैं:",
+    "options_en": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Virginia Woolf",
+      "George Eliot"
+    ],
+    "options_hi": [
+      "एमिली ब्रॉन्टे",
+      "जेन ऑस्टिन",
+      "वर्जीनिया वुल्फ",
+      "जॉर्ज एलियट"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_60",
+    "question_en": "A traditional sonnet has:",
+    "question_hi": "परम्परागत सॉनेट में कितनी पंक्तियाँ होती हैं?",
+    "options_en": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "options_hi": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctIndex": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_61",
+    "question_en": "Reported speech: He said, ‘I am tired.’",
+    "question_hi": "अप्रत्यक्ष कथन चुनिए: He said, ‘I am tired.’",
+    "options_en": [
+      "He said I am tired.",
+      "He said that he was tired.",
+      "He says he had tired.",
+      "He told that he is tired."
+    ],
+    "options_hi": [
+      "He said I am tired.",
+      "He said that he was tired.",
+      "He says he had tired.",
+      "He told that he is tired."
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_62",
+    "question_en": "‘To break the ice’ means:",
+    "question_hi": "‘To break the ice’ का अर्थ है:",
+    "options_en": [
+      "Start friendly conversation",
+      "Destroy something",
+      "Become angry",
+      "Stop working"
+    ],
+    "options_hi": [
+      "मैत्रीपूर्ण बातचीत शुरू करना",
+      "कुछ नष्ट करना",
+      "क्रोधित होना",
+      "काम रोकना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_63",
+    "question_en": "Which is a complex sentence?",
+    "question_hi": "जटिल वाक्य कौन-सा है?",
+    "options_en": [
+      "He came and sat.",
+      "I know that he is honest.",
+      "Stop talking.",
+      "The sun rises."
+    ],
+    "options_hi": [
+      "वह आया और बैठा।",
+      "मैं जानता हूँ कि वह ईमानदार है।",
+      "बात करना बंद करो।",
+      "सूर्य उगता है।"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_64",
+    "question_en": "Who wrote ‘Ode to a Nightingale’?",
+    "question_hi": "‘Ode to a Nightingale’ किसने लिखी?",
+    "options_en": [
+      "P. B. Shelley",
+      "John Keats",
+      "Lord Byron",
+      "T. S. Eliot"
+    ],
+    "options_hi": [
+      "पी. बी. शेली",
+      "जॉन कीट्स",
+      "लॉर्ड बायरन",
+      "टी. एस. एलियट"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_65",
+    "question_en": "If 3x − 7 = 11, x = ?",
+    "question_hi": "यदि 3x − 7 = 11, तो x = ?",
+    "options_en": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_66",
+    "question_en": "Roots of x² − 5x + 6 = 0 are:",
+    "question_hi": "x² − 5x + 6 = 0 के मूल हैं:",
+    "options_en": [
+      "1, 6",
+      "2, 3",
+      "−2, −3",
+      "−1, −6"
+    ],
+    "options_hi": [
+      "1, 6",
+      "2, 3",
+      "−2, −3",
+      "−1, −6"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_67",
+    "question_en": "Sum of interior angles of a hexagon is:",
+    "question_hi": "षट्भुज के अन्तः कोणों का योग है:",
+    "options_en": [
+      "540°",
+      "600°",
+      "720°",
+      "900°"
+    ],
+    "options_hi": [
+      "540°",
+      "600°",
+      "720°",
+      "900°"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_68",
+    "question_en": "sin 30° equals:",
+    "question_hi": "sin 30° का मान है:",
+    "options_en": [
+      "0",
+      "1/2",
+      "√3/2",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "1/2",
+      "√3/2",
+      "1"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_69",
+    "question_en": "HCF of 36 and 48 is:",
+    "question_hi": "36 और 48 का म.स.प. है:",
+    "options_en": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ],
+    "options_hi": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_70",
+    "question_en": "Derivative of x² is:",
+    "question_hi": "x² का अवकलज है:",
+    "options_en": [
+      "x",
+      "2x",
+      "x³",
+      "2"
+    ],
+    "options_hi": [
+      "x",
+      "2x",
+      "x³",
+      "2"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_71",
+    "question_en": "Probability of head on a fair coin is:",
+    "question_hi": "निष्पक्ष सिक्के पर चित आने की प्रायिकता है:",
+    "options_en": [
+      "0",
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "1/4",
+      "1/2",
+      "1"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_72",
+    "question_en": "Distance between (0,0) and (3,4) is:",
+    "question_hi": "(0,0) और (3,4) के बीच दूरी है:",
+    "options_en": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_73",
+    "question_en": "Sum of first n natural numbers is:",
+    "question_hi": "प्रथम n प्राकृतिक संख्याओं का योग है:",
+    "options_en": [
+      "n²",
+      "n(n+1)/2",
+      "n(n−1)/2",
+      "2n"
+    ],
+    "options_hi": [
+      "n²",
+      "n(n+1)/2",
+      "n(n−1)/2",
+      "2n"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_74",
+    "question_en": "If a:b = 2:3 and b = 12, a = ?",
+    "question_hi": "यदि a:b = 2:3 और b = 12, तो a = ?",
+    "options_en": [
+      "6",
+      "8",
+      "9",
+      "18"
+    ],
+    "options_hi": [
+      "6",
+      "8",
+      "9",
+      "18"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_75",
+    "question_en": "Circumference of a circle of radius r is:",
+    "question_hi": "r त्रिज्या वाले वृत्त की परिधि है:",
+    "options_en": [
+      "πr²",
+      "2πr",
+      "πd²",
+      "4πr"
+    ],
+    "options_hi": [
+      "πr²",
+      "2πr",
+      "πd²",
+      "4πr"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_76",
+    "question_en": "A matrix with equal rows and columns is:",
+    "question_hi": "समान पंक्ति और स्तम्भ वाली मैट्रिक्स है:",
+    "options_en": [
+      "Row",
+      "Column",
+      "Square",
+      "Null"
+    ],
+    "options_hi": [
+      "पंक्ति",
+      "स्तम्भ",
+      "वर्ग",
+      "शून्य"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_77",
+    "question_en": "SI unit of force is:",
+    "question_hi": "बल का SI मात्रक है:",
+    "options_en": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "options_hi": [
+      "जूल",
+      "न्यूटन",
+      "वाट",
+      "पास्कल"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_78",
+    "question_en": "V = IR represents:",
+    "question_hi": "V = IR किस नियम को दर्शाता है?",
+    "options_en": [
+      "Ohm’s law",
+      "Faraday’s law",
+      "Newton’s law",
+      "Boyle’s law"
+    ],
+    "options_hi": [
+      "ओम का नियम",
+      "फैराडे का नियम",
+      "न्यूटन का नियम",
+      "बॉयल का नियम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_79",
+    "question_en": "pH of a neutral solution at 25°C is:",
+    "question_hi": "25°C पर उदासीन विलयन का pH है:",
+    "options_en": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "options_hi": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_80",
+    "question_en": "Gas released in photosynthesis is:",
+    "question_hi": "प्रकाश संश्लेषण में निकलने वाली गैस है:",
+    "options_en": [
+      "CO₂",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड",
+      "ऑक्सीजन",
+      "नाइट्रोजन",
+      "हाइड्रोजन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_81",
+    "question_en": "Atomic number of carbon is:",
+    "question_hi": "कार्बन की परमाणु संख्या है:",
+    "options_en": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_82",
+    "question_en": "Vehicle rear-view mirrors are:",
+    "question_hi": "वाहनों में पीछे देखने के दर्पण होते हैं:",
+    "options_en": [
+      "Plane",
+      "Concave",
+      "Convex",
+      "Cylindrical"
+    ],
+    "options_hi": [
+      "समतल",
+      "अवतल",
+      "उत्तल",
+      "बेलनाकार"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_83",
+    "question_en": "Formula of washing soda is:",
+    "question_hi": "धोने के सोडे का सूत्र है:",
+    "options_en": [
+      "NaHCO₃",
+      "Na₂CO₃·10H₂O",
+      "CaCO₃",
+      "NaCl"
+    ],
+    "options_hi": [
+      "NaHCO₃",
+      "Na₂CO₃·10H₂O",
+      "CaCO₃",
+      "NaCl"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_84",
+    "question_en": "Liquid changes to vapour below boiling point by:",
+    "question_hi": "क्वथनांक से कम ताप पर द्रव वाष्प बनता है:",
+    "options_en": [
+      "Condensation",
+      "Evaporation",
+      "Freezing",
+      "Sublimation"
+    ],
+    "options_hi": [
+      "संघनन",
+      "वाष्पीकरण",
+      "जमना",
+      "ऊर्ध्वपातन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_85",
+    "question_en": "Electric current is measured by:",
+    "question_hi": "विद्युत धारा मापी जाती है:",
+    "options_en": [
+      "Voltmeter",
+      "Ammeter",
+      "Barometer",
+      "Thermometer"
+    ],
+    "options_hi": [
+      "वोल्टमीटर",
+      "एमीटर",
+      "बैरोमीटर",
+      "थर्मामीटर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_86",
+    "question_en": "Sharing of electron pairs forms:",
+    "question_hi": "इलेक्ट्रॉन युग्मों की साझेदारी से बनता है:",
+    "options_en": [
+      "Ionic bond",
+      "Covalent bond",
+      "Metallic bond",
+      "Hydrogen bond"
+    ],
+    "options_hi": [
+      "आयनिक बन्ध",
+      "सहसंयोजक बन्ध",
+      "धात्विक बन्ध",
+      "हाइड्रोजन बन्ध"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_87",
+    "question_en": "Approximate g near Earth’s surface is:",
+    "question_hi": "पृथ्वी की सतह के पास g का मान लगभग है:",
+    "options_en": [
+      "4.9",
+      "9.8",
+      "12.8",
+      "0"
+    ],
+    "options_hi": [
+      "4.9",
+      "9.8",
+      "12.8",
+      "0"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_88",
+    "question_en": "Liquid metal at room temperature is:",
+    "question_hi": "कमरे के ताप पर द्रव धातु है:",
+    "options_en": [
+      "Iron",
+      "Mercury",
+      "Aluminium",
+      "Copper"
+    ],
+    "options_hi": [
+      "लोहा",
+      "पारा",
+      "एल्युमिनियम",
+      "ताँबा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_89",
+    "question_en": "Powerhouse of the cell is:",
+    "question_hi": "कोशिका का ऊर्जा-गृह है:",
+    "options_en": [
+      "Nucleus",
+      "Mitochondrion",
+      "Ribosome",
+      "Golgi body"
+    ],
+    "options_hi": [
+      "केन्द्रक",
+      "माइटोकॉन्ड्रिया",
+      "राइबोसोम",
+      "गॉल्जी बॉडी"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_90",
+    "question_en": "Basic unit of heredity is:",
+    "question_hi": "आनुवंशिकता की मूल इकाई है:",
+    "options_en": [
+      "Cell",
+      "Gene",
+      "Tissue",
+      "Organ"
+    ],
+    "options_hi": [
+      "कोशिका",
+      "जीन",
+      "ऊतक",
+      "अंग"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_91",
+    "question_en": "Blood clotting is helped by:",
+    "question_hi": "रक्त का थक्का जमाने में सहायक हैं:",
+    "options_en": [
+      "RBC",
+      "WBC",
+      "Platelets",
+      "Plasma"
+    ],
+    "options_hi": [
+      "लाल रक्त कण",
+      "श्वेत रक्त कण",
+      "प्लेटलेट्स",
+      "प्लाज़्मा"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_92",
+    "question_en": "Insulin is secreted by:",
+    "question_hi": "इंसुलिन का स्राव होता है:",
+    "options_en": [
+      "Thyroid",
+      "Pancreas",
+      "Adrenal",
+      "Pituitary"
+    ],
+    "options_hi": [
+      "थायरॉयड",
+      "अग्न्याशय",
+      "अधिवृक्क",
+      "पीयूष"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_93",
+    "question_en": "Photosynthesis occurs in:",
+    "question_hi": "प्रकाश संश्लेषण होता है:",
+    "options_en": [
+      "Mitochondria",
+      "Chloroplast",
+      "Nucleus",
+      "Vacuole"
+    ],
+    "options_hi": [
+      "माइटोकॉन्ड्रिया",
+      "हरितलवक",
+      "केन्द्रक",
+      "रिक्तिका"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_94",
+    "question_en": "Balance is controlled by which brain part?",
+    "question_hi": "संतुलन मस्तिष्क के किस भाग से नियंत्रित होता है?",
+    "options_en": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla",
+      "Hypothalamus"
+    ],
+    "options_hi": [
+      "प्रमस्तिष्क",
+      "अनुमस्तिष्क",
+      "मेडुला",
+      "हाइपोथैलेमस"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_95",
+    "question_en": "Functional unit of kidney is:",
+    "question_hi": "वृक्क की क्रियात्मक इकाई है:",
+    "options_en": [
+      "Neuron",
+      "Nephron",
+      "Alveolus",
+      "Villus"
+    ],
+    "options_hi": [
+      "न्यूरॉन",
+      "नेफ्रॉन",
+      "वायुकोष्ठिका",
+      "रसांकुर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_96",
+    "question_en": "Vitamin C deficiency causes:",
+    "question_hi": "विटामिन C की कमी से होता है:",
+    "options_en": [
+      "Rickets",
+      "Scurvy",
+      "Beriberi",
+      "Night blindness"
+    ],
+    "options_hi": [
+      "रिकेट्स",
+      "स्कर्वी",
+      "बेरी-बेरी",
+      "रतौंधी"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_97",
+    "question_en": "DNA replication is:",
+    "question_hi": "DNA प्रतिकृति की प्रक्रिया है:",
+    "options_en": [
+      "Conservative",
+      "Semi-conservative",
+      "Dispersive only",
+      "Random"
+    ],
+    "options_hi": [
+      "संरक्षी",
+      "अर्ध-संरक्षी",
+      "केवल विसरित",
+      "यादृच्छिक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_98",
+    "question_en": "Water is transported in plants by:",
+    "question_hi": "पौधों में जल का परिवहन करता है:",
+    "options_en": [
+      "Phloem",
+      "Xylem",
+      "Cambium",
+      "Epidermis"
+    ],
+    "options_hi": [
+      "फ्लोएम",
+      "जाइलम",
+      "कैम्बियम",
+      "एपिडर्मिस"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_99",
+    "question_en": "Universal red-cell donor group is commonly:",
+    "question_hi": "लाल रक्त कोशिका आधान का सार्वत्रिक दाता समूह है:",
+    "options_en": [
+      "AB+",
+      "O−",
+      "A+",
+      "B−"
+    ],
+    "options_hi": [
+      "AB+",
+      "O−",
+      "A+",
+      "B−"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_100",
+    "question_en": "Natural selection theory is associated with:",
+    "question_hi": "प्राकृतिक चयन का सिद्धान्त सम्बन्धित है:",
+    "options_en": [
+      "Mendel",
+      "Darwin",
+      "Pasteur",
+      "Hooke"
+    ],
+    "options_hi": [
+      "मेंडल",
+      "डार्विन",
+      "पाश्चर",
+      "हुक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_101",
+    "question_en": "Battle of Plassey was fought in:",
+    "question_hi": "प्लासी का युद्ध कब हुआ?",
+    "options_en": [
+      "1757",
+      "1764",
+      "1857",
+      "1773"
+    ],
+    "options_hi": [
+      "1757",
+      "1764",
+      "1857",
+      "1773"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_102",
+    "question_en": "Permanent Settlement was introduced by:",
+    "question_hi": "स्थायी बंदोबस्त किसने लागू किया?",
+    "options_en": [
+      "Wellesley",
+      "Cornwallis",
+      "Dalhousie",
+      "Hastings"
+    ],
+    "options_hi": [
+      "वेलेजली",
+      "कॉर्नवालिस",
+      "डलहौजी",
+      "हेस्टिंग्स"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_103",
+    "question_en": "73rd Amendment relates to:",
+    "question_hi": "73वाँ संशोधन सम्बन्धित है:",
+    "options_en": [
+      "Municipalities",
+      "Panchayati Raj",
+      "Duties",
+      "GST"
+    ],
+    "options_hi": [
+      "नगरपालिकाएँ",
+      "पंचायती राज",
+      "कर्तव्य",
+      "GST"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_104",
+    "question_en": "Largest plateau in India is:",
+    "question_hi": "भारत का सबसे बड़ा पठार है:",
+    "options_en": [
+      "Malwa",
+      "Deccan",
+      "Chota Nagpur",
+      "Meghalaya"
+    ],
+    "options_hi": [
+      "मालवा",
+      "दक्कन",
+      "छोटानागपुर",
+      "मेघालय"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_105",
+    "question_en": "Green Revolution mainly increased:",
+    "question_hi": "हरित क्रान्ति से मुख्यतः वृद्धि हुई:",
+    "options_en": [
+      "Milk",
+      "Food grains",
+      "Fish",
+      "Oil"
+    ],
+    "options_hi": [
+      "दूध",
+      "खाद्यान्न",
+      "मछली",
+      "तेल"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_106",
+    "question_en": "First War of Indian Independence occurred in:",
+    "question_hi": "भारत का प्रथम स्वतंत्रता संग्राम हुआ:",
+    "options_en": [
+      "1757",
+      "1857",
+      "1885",
+      "1905"
+    ],
+    "options_hi": [
+      "1757",
+      "1857",
+      "1885",
+      "1905"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_107",
+    "question_en": "Lower House of Parliament is:",
+    "question_hi": "संसद का निम्न सदन है:",
+    "options_en": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Vidhan Parishad",
+      "Gram Sabha"
+    ],
+    "options_hi": [
+      "राज्यसभा",
+      "लोकसभा",
+      "विधान परिषद",
+      "ग्रामसभा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_108",
+    "question_en": "0° latitude is called:",
+    "question_hi": "0° अक्षांश कहलाता है:",
+    "options_en": [
+      "Tropic of Cancer",
+      "Equator",
+      "Prime Meridian",
+      "Arctic Circle"
+    ],
+    "options_hi": [
+      "कर्क रेखा",
+      "भूमध्य रेखा",
+      "प्रधान मध्यान्ह रेखा",
+      "आर्कटिक वृत्त"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_109",
+    "question_en": "‘The Discovery of India’ was written by:",
+    "question_hi": "‘द डिस्कवरी ऑफ इंडिया’ किसने लिखी?",
+    "options_en": [
+      "Gandhi",
+      "Nehru",
+      "Ambedkar",
+      "Tagore"
+    ],
+    "options_hi": [
+      "गांधी",
+      "नेहरू",
+      "अम्बेडकर",
+      "टैगोर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_110",
+    "question_en": "Primary sector mainly includes:",
+    "question_hi": "प्राथमिक क्षेत्र में मुख्यतः शामिल है:",
+    "options_en": [
+      "Banking",
+      "Agriculture",
+      "Software",
+      "Transport"
+    ],
+    "options_hi": [
+      "बैंकिंग",
+      "कृषि",
+      "सॉफ्टवेयर",
+      "परिवहन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_111",
+    "question_en": "Cotton grows well in:",
+    "question_hi": "कपास के लिए उपयुक्त मिट्टी है:",
+    "options_en": [
+      "Alluvial",
+      "Black",
+      "Laterite",
+      "Desert"
+    ],
+    "options_hi": [
+      "जलोढ़",
+      "काली",
+      "लैटेराइट",
+      "मरुस्थलीय"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_112",
+    "question_en": "Fundamental Duties were added by:",
+    "question_hi": "मौलिक कर्तव्य किस संशोधन से जोड़े गए?",
+    "options_en": [
+      "42nd",
+      "44th",
+      "52nd",
+      "61st"
+    ],
+    "options_hi": [
+      "42वाँ",
+      "44वाँ",
+      "52वाँ",
+      "61वाँ"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_113",
+    "question_en": "Basic accounting equation is:",
+    "question_hi": "लेखांकन का मूल समीकरण है:",
+    "options_en": [
+      "Assets = Liabilities + Capital",
+      "Assets = Income − Expense",
+      "Capital = Assets + Liabilities",
+      "Liabilities = Assets + Income"
+    ],
+    "options_hi": [
+      "सम्पत्तियाँ = देयताएँ + पूँजी",
+      "सम्पत्तियाँ = आय − व्यय",
+      "पूँजी = सम्पत्तियाँ + देयताएँ",
+      "देयताएँ = सम्पत्तियाँ + आय"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_114",
+    "question_en": "Book of original entry is:",
+    "question_hi": "मूल प्रविष्टि की पुस्तक है:",
+    "options_en": [
+      "Ledger",
+      "Journal",
+      "Trial balance",
+      "Balance sheet"
+    ],
+    "options_hi": [
+      "खाता-बही",
+      "रोजनामचा",
+      "तलपट",
+      "तुलन-पत्र"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_115",
+    "question_en": "Depreciation means:",
+    "question_hi": "मूल्यह्रास का अर्थ है:",
+    "options_en": [
+      "Increase in asset value",
+      "Decrease in asset value over time",
+      "Increase in liability",
+      "Cash inflow"
+    ],
+    "options_hi": [
+      "सम्पत्ति मूल्य में वृद्धि",
+      "समय के साथ सम्पत्ति मूल्य में कमी",
+      "देयता में वृद्धि",
+      "नकद आगम"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_116",
+    "question_en": "Dual aspect concept means:",
+    "question_hi": "द्विपक्षीय अवधारणा का अर्थ है:",
+    "options_en": [
+      "Each transaction has two aspects",
+      "Only cash is recorded",
+      "Profit is guaranteed",
+      "Assets are ignored"
+    ],
+    "options_hi": [
+      "हर लेन-देन के दो पक्ष होते हैं",
+      "केवल नकद दर्ज होता है",
+      "लाभ निश्चित है",
+      "सम्पत्तियाँ छोड़ी जाती हैं"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_117",
+    "question_en": "A balance sheet shows position:",
+    "question_hi": "तुलन-पत्र वित्तीय स्थिति दिखाता है:",
+    "options_en": [
+      "For a period",
+      "On a particular date",
+      "Only cash",
+      "Only sales"
+    ],
+    "options_hi": [
+      "एक अवधि के लिए",
+      "एक निश्चित तिथि पर",
+      "केवल नकद",
+      "केवल बिक्री"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_118",
+    "question_en": "Long-term funds are traded in:",
+    "question_hi": "दीर्घकालीन निधियों का बाजार है:",
+    "options_en": [
+      "Money market",
+      "Capital market",
+      "Spot market",
+      "Local market"
+    ],
+    "options_hi": [
+      "मुद्रा बाजार",
+      "पूँजी बाजार",
+      "हाजिर बाजार",
+      "स्थानीय बाजार"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_119",
+    "question_en": "GST stands for:",
+    "question_hi": "GST का पूर्ण रूप है:",
+    "options_en": [
+      "General Sales Tax",
+      "Goods and Services Tax",
+      "Government Service Tariff",
+      "Gross Supply Tax"
+    ],
+    "options_hi": [
+      "General Sales Tax",
+      "Goods and Services Tax",
+      "Government Service Tariff",
+      "Gross Supply Tax"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_120",
+    "question_en": "A cheque is drawn on:",
+    "question_hi": "चेक किस पर लिखा जाता है?",
+    "options_en": [
+      "Bank",
+      "Court",
+      "School",
+      "Registrar"
+    ],
+    "options_hi": [
+      "बैंक",
+      "न्यायालय",
+      "विद्यालय",
+      "रजिस्ट्रार"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_121",
+    "question_en": "Market division into groups is:",
+    "question_hi": "बाजार को समूहों में बाँटना कहलाता है:",
+    "options_en": [
+      "Branding",
+      "Segmentation",
+      "Packaging",
+      "Promotion"
+    ],
+    "options_hi": [
+      "ब्रांडिंग",
+      "बाजार विभक्तीकरण",
+      "पैकेजिंग",
+      "प्रचार"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_122",
+    "question_en": "Which is a current asset?",
+    "question_hi": "चालू सम्पत्ति कौन-सी है?",
+    "options_en": [
+      "Land",
+      "Building",
+      "Inventory",
+      "Goodwill"
+    ],
+    "options_hi": [
+      "भूमि",
+      "भवन",
+      "माल-सूची",
+      "ख्याति"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_123",
+    "question_en": "Break-even occurs when:",
+    "question_hi": "सम-विच्छेद बिन्दु पर:",
+    "options_en": [
+      "Total revenue equals total cost",
+      "Profit is maximum",
+      "Fixed cost is zero",
+      "Sales are zero"
+    ],
+    "options_hi": [
+      "कुल आय कुल लागत के बराबर होती है",
+      "लाभ अधिकतम होता है",
+      "स्थिर लागत शून्य होती है",
+      "बिक्री शून्य होती है"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_124",
+    "question_en": "Who wrote ‘The Wealth of Nations’?",
+    "question_hi": "‘द वेल्थ ऑफ नेशन्स’ किसने लिखी?",
+    "options_en": [
+      "Keynes",
+      "Adam Smith",
+      "Karl Marx",
+      "Marshall"
+    ],
+    "options_hi": [
+      "कीन्स",
+      "एडम स्मिथ",
+      "कार्ल मार्क्स",
+      "मार्शल"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_125",
+    "question_en": "A balanced diet contains:",
+    "question_hi": "सन्तुलित आहार में होते हैं:",
+    "options_en": [
+      "Only carbohydrates",
+      "All essential nutrients in proper amounts",
+      "Only proteins",
+      "Only vitamins"
+    ],
+    "options_hi": [
+      "केवल कार्बोहाइड्रेट",
+      "सभी आवश्यक पोषक तत्त्व उचित मात्रा में",
+      "केवल प्रोटीन",
+      "केवल विटामिन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_126",
+    "question_en": "Main function of carbohydrates is:",
+    "question_hi": "कार्बोहाइड्रेट का मुख्य कार्य है:",
+    "options_en": [
+      "Provide energy",
+      "Build antibodies only",
+      "Clot blood",
+      "Regulate vision"
+    ],
+    "options_hi": [
+      "ऊर्जा देना",
+      "केवल प्रतिरक्षी बनाना",
+      "रक्त जमाना",
+      "दृष्टि नियंत्रित करना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_127",
+    "question_en": "Vitamin important for blood clotting is:",
+    "question_hi": "रक्त का थक्का जमाने के लिए आवश्यक विटामिन है:",
+    "options_en": [
+      "A",
+      "C",
+      "K",
+      "D"
+    ],
+    "options_hi": [
+      "A",
+      "C",
+      "K",
+      "D"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_128",
+    "question_en": "First milk after childbirth is called:",
+    "question_hi": "प्रसव के बाद पहला दूध कहलाता है:",
+    "options_en": [
+      "Cream",
+      "Colostrum",
+      "Whey",
+      "Casein"
+    ],
+    "options_hi": [
+      "मलाई",
+      "कोलोस्ट्रम",
+      "मट्ठा",
+      "केसीन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_129",
+    "question_en": "A good method to preserve water-soluble vitamins is:",
+    "question_hi": "जल में घुलनशील विटामिन बचाने की अच्छी विधि है:",
+    "options_en": [
+      "Excessive boiling",
+      "Brief steaming",
+      "Repeated reheating",
+      "Long soaking"
+    ],
+    "options_hi": [
+      "अधिक उबालना",
+      "कम समय भाप में पकाना",
+      "बार-बार गर्म करना",
+      "लम्बे समय भिगोना"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_130",
+    "question_en": "A household budget plans:",
+    "question_hi": "पारिवारिक बजट किसकी योजना है?",
+    "options_en": [
+      "Income and expenditure",
+      "Only savings",
+      "Only food",
+      "Only borrowing"
+    ],
+    "options_hi": [
+      "आय और व्यय",
+      "केवल बचत",
+      "केवल भोजन",
+      "केवल उधार"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_131",
+    "question_en": "Birth to about two years is:",
+    "question_hi": "जन्म से लगभग दो वर्ष तक की अवस्था है:",
+    "options_en": [
+      "Infancy",
+      "Adolescence",
+      "Middle childhood",
+      "Adulthood"
+    ],
+    "options_hi": [
+      "शैशवावस्था",
+      "किशोरावस्था",
+      "मध्य बाल्यावस्था",
+      "प्रौढ़ावस्था"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_132",
+    "question_en": "Silk is obtained from:",
+    "question_hi": "रेशम प्राप्त होता है:",
+    "options_en": [
+      "Cotton plant",
+      "Silkworm cocoon",
+      "Sheep",
+      "Jute plant"
+    ],
+    "options_hi": [
+      "कपास का पौधा",
+      "रेशमकीट का कोकून",
+      "भेड़",
+      "जूट का पौधा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_133",
+    "question_en": "Removing dirt from fabric is:",
+    "question_hi": "कपड़े से गन्दगी हटाने की प्रक्रिया है:",
+    "options_en": [
+      "Finishing",
+      "Washing",
+      "Weaving",
+      "Dyeing"
+    ],
+    "options_hi": [
+      "परिष्करण",
+      "धुलाई",
+      "बुनाई",
+      "रंगाई"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_134",
+    "question_en": "ORS helps prevent:",
+    "question_hi": "ORS किससे बचाव में मदद करता है?",
+    "options_en": [
+      "Dehydration",
+      "Anaemia",
+      "Night blindness",
+      "Rickets"
+    ],
+    "options_hi": [
+      "निर्जलीकरण",
+      "रक्ताल्पता",
+      "रतौंधी",
+      "रिकेट्स"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_135",
+    "question_en": "Mineral needed for haemoglobin is:",
+    "question_hi": "हीमोग्लोबिन के लिए आवश्यक खनिज है:",
+    "options_en": [
+      "Iodine",
+      "Iron",
+      "Sodium",
+      "Fluorine"
+    ],
+    "options_hi": [
+      "आयोडीन",
+      "लोहा",
+      "सोडियम",
+      "फ्लोरीन"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_136",
+    "question_en": "Extension education aims at:",
+    "question_hi": "प्रसार शिक्षा का उद्देश्य है:",
+    "options_en": [
+      "Imposing rules",
+      "Desirable behaviour change",
+      "Only certificates",
+      "Replacing schools"
+    ],
+    "options_hi": [
+      "नियम थोपना",
+      "वांछनीय व्यवहार परिवर्तन",
+      "केवल प्रमाणपत्र",
+      "विद्यालय हटाना"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_137",
+    "question_en": "Olympic Games are normally held every:",
+    "question_hi": "ओलम्पिक खेल सामान्यतः कितने वर्ष में होते हैं?",
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_138",
+    "question_en": "Standard outdoor athletics track lap is:",
+    "question_hi": "मानक एथलेटिक्स ट्रैक की एक लैप है:",
+    "options_en": [
+      "200 m",
+      "300 m",
+      "400 m",
+      "500 m"
+    ],
+    "options_hi": [
+      "200 मीटर",
+      "300 मीटर",
+      "400 मीटर",
+      "500 मीटर"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_139",
+    "question_en": "Ability to change direction quickly is:",
+    "question_hi": "तेजी से दिशा बदलने की क्षमता है:",
+    "options_en": [
+      "Flexibility",
+      "Agility",
+      "Endurance",
+      "Strength"
+    ],
+    "options_hi": [
+      "लचीलापन",
+      "चपलता",
+      "सहनशक्ति",
+      "शक्ति"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_140",
+    "question_en": "BMI stands for:",
+    "question_hi": "BMI का पूर्ण रूप है:",
+    "options_en": [
+      "Body Mass Index",
+      "Basic Muscle Indicator",
+      "Body Motion Index",
+      "Bone Mass Indicator"
+    ],
+    "options_hi": [
+      "बॉडी मास इंडेक्स",
+      "बेसिक मसल इंडिकेटर",
+      "बॉडी मोशन इंडेक्स",
+      "बोन मास इंडिकेटर"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_141",
+    "question_en": "Main immediate fuel in high-intensity exercise is:",
+    "question_hi": "तीव्र व्यायाम में त्वरित ऊर्जा का मुख्य स्रोत है:",
+    "options_en": [
+      "Carbohydrate",
+      "Vitamin",
+      "Mineral",
+      "Water"
+    ],
+    "options_hi": [
+      "कार्बोहाइड्रेट",
+      "विटामिन",
+      "खनिज",
+      "जल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_142",
+    "question_en": "A sprain affects a:",
+    "question_hi": "मोच किसे प्रभावित करती है?",
+    "options_en": [
+      "Ligament",
+      "Bone marrow",
+      "Skin only",
+      "Cartilage only"
+    ],
+    "options_hi": [
+      "लिगामेंट",
+      "अस्थि मज्जा",
+      "केवल त्वचा",
+      "केवल उपास्थि"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_143",
+    "question_en": "Fartlek training is related to:",
+    "question_hi": "फार्टलेक प्रशिक्षण सम्बन्धित है:",
+    "options_en": [
+      "Speed play and endurance",
+      "Weightlifting",
+      "Meditation",
+      "Static stretching"
+    ],
+    "options_hi": [
+      "गति खेल और सहनशक्ति",
+      "भारोत्तोलन",
+      "ध्यान",
+      "स्थिर खिंचाव"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_144",
+    "question_en": "Tree pose in yoga is:",
+    "question_hi": "योग में वृक्ष मुद्रा है:",
+    "options_en": [
+      "Vrikshasana",
+      "Bhujangasana",
+      "Shavasana",
+      "Halasana"
+    ],
+    "options_hi": [
+      "वृक्षासन",
+      "भुजंगासन",
+      "शवासन",
+      "हलासन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_145",
+    "question_en": "Normal adult resting pulse is commonly:",
+    "question_hi": "वयस्क की सामान्य विश्राम नाड़ी दर है:",
+    "options_en": [
+      "20–30/min",
+      "60–100/min",
+      "120–150/min",
+      "160–180/min"
+    ],
+    "options_hi": [
+      "20–30/मिनट",
+      "60–100/मिनट",
+      "120–150/मिनट",
+      "160–180/मिनट"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_146",
+    "question_en": "Training matched to sport demands is:",
+    "question_hi": "खेल की आवश्यकताओं के अनुरूप प्रशिक्षण सिद्धान्त है:",
+    "options_en": [
+      "Specificity",
+      "Reversibility",
+      "Overload",
+      "Variation"
+    ],
+    "options_hi": [
+      "विशिष्टता",
+      "प्रतिवर्तनीयता",
+      "अधिभार",
+      "विविधता"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_147",
+    "question_en": "Players per volleyball team on court:",
+    "question_hi": "वॉलीबॉल में एक टीम के कोर्ट पर खिलाड़ी हैं:",
+    "options_en": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_148",
+    "question_en": "First aid for suspected fracture includes:",
+    "question_hi": "हड्डी टूटने की आशंका में प्राथमिक उपचार है:",
+    "options_en": [
+      "Massage",
+      "Immobilise the part",
+      "Force movement",
+      "Apply immediate heat"
+    ],
+    "options_hi": [
+      "मालिश",
+      "भाग को स्थिर रखना",
+      "जबरन हिलाना",
+      "तुरन्त गर्मी देना"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_149",
+    "question_en": "Traditional primary painting colours are:",
+    "question_hi": "परम्परागत चित्रकला के प्राथमिक रंग हैं:",
+    "options_en": [
+      "Red, yellow, blue",
+      "Red, green, blue",
+      "Orange, green, violet",
+      "Black, white, grey"
+    ],
+    "options_hi": [
+      "लाल, पीला, नीला",
+      "लाल, हरा, नीला",
+      "नारंगी, हरा, बैंगनी",
+      "काला, सफेद, धूसर"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_150",
+    "question_en": "Drawing from a live subject is called:",
+    "question_hi": "जीवित विषय को देखकर चित्र बनाना कहलाता है:",
+    "options_en": [
+      "Still life",
+      "Life study",
+      "Abstract art",
+      "Collage"
+    ],
+    "options_hi": [
+      "स्थिर जीवन",
+      "जीवन अध्ययन",
+      "अमूर्त कला",
+      "कोलाज"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_151",
+    "question_en": "Small pieces arranged to form an image create:",
+    "question_hi": "छोटे टुकड़ों को जोड़कर चित्र बनाने की तकनीक है:",
+    "options_en": [
+      "Mosaic",
+      "Etching",
+      "Fresco",
+      "Lithography"
+    ],
+    "options_hi": [
+      "मोज़ेक",
+      "एचिंग",
+      "फ्रेस्को",
+      "लिथोग्राफी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_152",
+    "question_en": "Lightness or darkness of a colour is its:",
+    "question_hi": "रंग के हल्के या गहरे होने को कहते हैं:",
+    "options_en": [
+      "Texture",
+      "Value",
+      "Form",
+      "Line"
+    ],
+    "options_hi": [
+      "बनावट",
+      "टोन/मान",
+      "रूप",
+      "रेखा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_153",
+    "question_en": "Ajanta paintings are associated mainly with:",
+    "question_hi": "अजन्ता चित्रकला मुख्यतः सम्बन्धित है:",
+    "options_en": [
+      "Buddhist themes",
+      "Mughal court",
+      "Modern abstraction",
+      "European realism"
+    ],
+    "options_hi": [
+      "बौद्ध विषय",
+      "मुगल दरबार",
+      "आधुनिक अमूर्तता",
+      "यूरोपीय यथार्थवाद"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_154",
+    "question_en": "Bengal School artist is:",
+    "question_hi": "बंगाल स्कूल के कलाकार हैं:",
+    "options_en": [
+      "Abanindranath Tagore",
+      "Raja Ravi Varma",
+      "Amrita Sher-Gil",
+      "M. F. Husain"
+    ],
+    "options_hi": [
+      "अवनीन्द्रनाथ टैगोर",
+      "राजा रवि वर्मा",
+      "अमृता शेरगिल",
+      "एम. एफ. हुसैन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_155",
+    "question_en": "Perspective creates an illusion of:",
+    "question_hi": "परिप्रेक्ष्य किसका आभास देता है?",
+    "options_en": [
+      "Depth and distance",
+      "Sound",
+      "Movement only",
+      "Texture only"
+    ],
+    "options_hi": [
+      "गहराई और दूरी",
+      "ध्वनि",
+      "केवल गति",
+      "केवल बनावट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_156",
+    "question_en": "Opposite colours on the colour wheel are:",
+    "question_hi": "रंग चक्र में विपरीत रंग कहलाते हैं:",
+    "options_en": [
+      "Analogous",
+      "Complementary",
+      "Neutral",
+      "Monochromatic"
+    ],
+    "options_hi": [
+      "सन्निकट",
+      "पूरक",
+      "तटस्थ",
+      "एकवर्णी"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_157",
+    "question_en": "Fresco is traditionally painted on:",
+    "question_hi": "फ्रेस्को परम्परागत रूप से किस पर बनता है?",
+    "options_en": [
+      "Wet plaster",
+      "Dry paper",
+      "Metal",
+      "Glass"
+    ],
+    "options_hi": [
+      "गीले प्लास्टर",
+      "सूखे कागज़",
+      "धातु",
+      "काँच"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_158",
+    "question_en": "Repeated basic decorative unit is a:",
+    "question_hi": "अलंकरण में दोहराई जाने वाली मूल इकाई है:",
+    "options_en": [
+      "Motif",
+      "Horizon",
+      "Shade",
+      "Contour"
+    ],
+    "options_hi": [
+      "मोटिफ",
+      "क्षितिज",
+      "छाया",
+      "रूपरेखा"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_159",
+    "question_en": "Opaque water-based pigment medium is:",
+    "question_hi": "अपारदर्शी जल-आधारित रंग माध्यम है:",
+    "options_en": [
+      "Gouache",
+      "Fresco",
+      "Etching",
+      "Charcoal"
+    ],
+    "options_hi": [
+      "गौश",
+      "फ्रेस्को",
+      "एचिंग",
+      "चारकोल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_160",
+    "question_en": "Carving a sculpture from a block is:",
+    "question_hi": "एक खण्ड को तराशकर मूर्ति बनाना है:",
+    "options_en": [
+      "Subtractive technique",
+      "Additive technique",
+      "Casting only",
+      "Printing"
+    ],
+    "options_hi": [
+      "हटाने की तकनीक",
+      "जोड़ने की तकनीक",
+      "केवल ढलाई",
+      "मुद्रण"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_161",
+    "question_en": "Miniature painting is known for:",
+    "question_hi": "लघुचित्रकला की विशेषता है:",
+    "options_en": [
+      "Fine detailed brushwork",
+      "Large rough marks",
+      "Photography",
+      "Sculpture"
+    ],
+    "options_hi": [
+      "सूक्ष्म तूलिका-कर्म",
+      "बड़े खुरदरे निशान",
+      "फोटोग्राफी",
+      "मूर्तिकला"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_162",
+    "question_en": "Mughal painting developed notably under:",
+    "question_hi": "मुगल चित्रकला का विशेष विकास हुआ:",
+    "options_en": [
+      "Akbar",
+      "Ashoka",
+      "Harsha",
+      "Shivaji"
+    ],
+    "options_hi": [
+      "अकबर",
+      "अशोक",
+      "हर्ष",
+      "शिवाजी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_163",
+    "question_en": "Kangra painting belongs to:",
+    "question_hi": "कांगड़ा चित्रकला किस शैली की है?",
+    "options_en": [
+      "Pahari",
+      "Deccan",
+      "Company",
+      "Mysore"
+    ],
+    "options_hi": [
+      "पहाड़ी",
+      "दक्कनी",
+      "कम्पनी",
+      "मैसूर"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_164",
+    "question_en": "Warli art uses mainly:",
+    "question_hi": "वारली कला में मुख्यतः प्रयोग होते हैं:",
+    "options_en": [
+      "Geometric figures of people and nature",
+      "Oil portraits",
+      "Calligraphy only",
+      "European landscapes"
+    ],
+    "options_hi": [
+      "मानव और प्रकृति की ज्यामितीय आकृतियाँ",
+      "तैलचित्र",
+      "केवल सुलेख",
+      "यूरोपीय दृश्य"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_165",
+    "question_en": "Pattachitra is traditionally painted on:",
+    "question_hi": "पट्टचित्र परम्परागत रूप से किस पर बनता है?",
+    "options_en": [
+      "Cloth/prepared surface",
+      "Steel plate",
+      "Plastic",
+      "Marble only"
+    ],
+    "options_hi": [
+      "कपड़ा/तैयार सतह",
+      "इस्पात प्लेट",
+      "प्लास्टिक",
+      "केवल संगमरमर"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_166",
+    "question_en": "Bani Thani is associated with:",
+    "question_hi": "बनी-ठनी किस शैली से सम्बन्धित है?",
+    "options_en": [
+      "Kishangarh",
+      "Mewar",
+      "Bundi",
+      "Kota"
+    ],
+    "options_hi": [
+      "किशनगढ़",
+      "मेवाड़",
+      "बूँदी",
+      "कोटा"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_167",
+    "question_en": "Wash technique uses:",
+    "question_hi": "वॉश तकनीक में प्रयोग होता है:",
+    "options_en": [
+      "Transparent diluted colour layers",
+      "Thick impasto only",
+      "Dry engraving",
+      "Clay"
+    ],
+    "options_hi": [
+      "पतले पारदर्शी रंगों की परतें",
+      "केवल मोटा रंग-लेप",
+      "सूखी उत्कीर्णन",
+      "मिट्टी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_168",
+    "question_en": "Chiaroscuro refers to:",
+    "question_hi": "कियारोस्क्यूरो का अर्थ है:",
+    "options_en": [
+      "Light-shade contrast",
+      "Colour harmony",
+      "Perspective",
+      "Paper texture"
+    ],
+    "options_hi": [
+      "प्रकाश-छाया का विरोध",
+      "रंग सामंजस्य",
+      "परिप्रेक्ष्य",
+      "कागज़ की बनावट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_169",
+    "question_en": "Indigo blue traditionally comes from:",
+    "question_hi": "नील रंग परम्परागत रूप से मिलता है:",
+    "options_en": [
+      "Indigo plant",
+      "Turmeric",
+      "Saffron",
+      "Madder"
+    ],
+    "options_hi": [
+      "नील का पौधा",
+      "हल्दी",
+      "केसर",
+      "मजीठ"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_170",
+    "question_en": "Composition means:",
+    "question_hi": "चित्रकला में संयोजन का अर्थ है:",
+    "options_en": [
+      "Arrangement of visual elements",
+      "Only title",
+      "Only frame",
+      "Price"
+    ],
+    "options_hi": [
+      "दृश्य तत्वों की व्यवस्था",
+      "केवल शीर्षक",
+      "केवल फ्रेम",
+      "मूल्य"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_171",
+    "question_en": "Canvas is prepared for painting by:",
+    "question_hi": "कैनवास को चित्रण हेतु तैयार किया जाता है:",
+    "options_en": [
+      "Priming/gesso",
+      "Bleaching only",
+      "Wet soaking",
+      "Waxing"
+    ],
+    "options_hi": [
+      "प्राइमिंग/जेसो",
+      "केवल विरंजन",
+      "गीला भिगोना",
+      "मोम लगाना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_172",
+    "question_en": "A painting with opaque watercolour is often called:",
+    "question_hi": "अपारदर्शी जलरंग से बनी चित्रकृति कहलाती है:",
+    "options_en": [
+      "Gouache",
+      "Fresco",
+      "Etching",
+      "Drypoint"
+    ],
+    "options_hi": [
+      "गौश",
+      "फ्रेस्को",
+      "एचिंग",
+      "ड्राईपॉइंट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_173",
+    "question_en": "Scientific study of soil is:",
+    "question_hi": "मृदा का वैज्ञानिक अध्ययन है:",
+    "options_en": [
+      "Agronomy",
+      "Pedology",
+      "Horticulture",
+      "Entomology"
+    ],
+    "options_hi": [
+      "कृषि विज्ञान",
+      "मृदा विज्ञान",
+      "उद्यानिकी",
+      "कीट विज्ञान"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_174",
+    "question_en": "N in fertiliser labels represents:",
+    "question_hi": "उर्वरक में N किसका प्रतीक है?",
+    "options_en": [
+      "Nitrogen",
+      "Nickel",
+      "Sodium",
+      "Neon"
+    ],
+    "options_hi": [
+      "नाइट्रोजन",
+      "निकेल",
+      "सोडियम",
+      "नियॉन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_175",
+    "question_en": "Kharif crops are generally sown with:",
+    "question_hi": "खरीफ फसलें सामान्यतः बोई जाती हैं:",
+    "options_en": [
+      "Monsoon onset",
+      "Winter",
+      "Frost",
+      "Spring snow"
+    ],
+    "options_hi": [
+      "मानसून के आगमन",
+      "शीत ऋतु",
+      "पाला",
+      "वसन्त हिमपात"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_176",
+    "question_en": "Wheat is a:",
+    "question_hi": "गेहूँ कौन-सी फसल है?",
+    "options_en": [
+      "Rabi",
+      "Kharif",
+      "Zaid",
+      "Plantation"
+    ],
+    "options_hi": [
+      "रबी",
+      "खरीफ",
+      "जायद",
+      "बागानी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_177",
+    "question_en": "Drip irrigation helps mainly in:",
+    "question_hi": "टपक सिंचाई मुख्यतः सहायक है:",
+    "options_en": [
+      "Saving water near roots",
+      "Flooding fields",
+      "Increasing runoff",
+      "Salting soil"
+    ],
+    "options_hi": [
+      "जड़ों के पास जल बचाने",
+      "खेत में बाढ़ लाने",
+      "बहाव बढ़ाने",
+      "मिट्टी खारी करने"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_178",
+    "question_en": "Wheat rust is caused by a:",
+    "question_hi": "गेहूँ का रतुआ रोग किससे होता है?",
+    "options_en": [
+      "Fungus",
+      "Virus",
+      "Bacterium",
+      "Nematode"
+    ],
+    "options_hi": [
+      "कवक",
+      "विषाणु",
+      "जीवाणु",
+      "सूत्रकृमि"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_179",
+    "question_en": "Primary tillage is done with:",
+    "question_hi": "प्राथमिक जुताई की जाती है:",
+    "options_en": [
+      "Mouldboard plough",
+      "Sprayer",
+      "Seed drill",
+      "Thresher"
+    ],
+    "options_hi": [
+      "मोल्डबोर्ड हल",
+      "स्प्रेयर",
+      "सीड ड्रिल",
+      "थ्रेशर"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_180",
+    "question_en": "Green manure adds mainly:",
+    "question_hi": "हरी खाद मुख्यतः जोड़ती है:",
+    "options_en": [
+      "Organic matter and nitrogen",
+      "Plastic",
+      "Heavy metals",
+      "Salt"
+    ],
+    "options_hi": [
+      "कार्बनिक पदार्थ और नाइट्रोजन",
+      "प्लास्टिक",
+      "भारी धातुएँ",
+      "लवण"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_181",
+    "question_en": "Most crops prefer soil pH:",
+    "question_hi": "अधिकांश फसलें किस pH की मिट्टी पसन्द करती हैं?",
+    "options_en": [
+      "Strongly acidic",
+      "Near neutral",
+      "Strongly alkaline",
+      "Exactly 14"
+    ],
+    "options_hi": [
+      "अत्यधिक अम्लीय",
+      "लगभग उदासीन",
+      "अत्यधिक क्षारीय",
+      "ठीक 14"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_182",
+    "question_en": "Seed drill ensures:",
+    "question_hi": "सीड ड्रिल सुनिश्चित करता है:",
+    "options_en": [
+      "Uniform seed placement",
+      "Fruit picking",
+      "Spraying",
+      "Grinding"
+    ],
+    "options_hi": [
+      "बीजों का समान वितरण",
+      "फल तोड़ना",
+      "छिड़काव",
+      "पीसना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_183",
+    "question_en": "Which is a leguminous crop?",
+    "question_hi": "दलहनी फसल कौन-सी है?",
+    "options_en": [
+      "Gram",
+      "Wheat",
+      "Rice",
+      "Maize"
+    ],
+    "options_hi": [
+      "चना",
+      "गेहूँ",
+      "धान",
+      "मक्का"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_184",
+    "question_en": "Integrated pest management combines:",
+    "question_hi": "समन्वित कीट प्रबन्धन में शामिल हैं:",
+    "options_en": [
+      "Cultural, biological and need-based chemical methods",
+      "Only excess pesticides",
+      "Only irrigation",
+      "Only harvesting"
+    ],
+    "options_hi": [
+      "सांस्कृतिक, जैविक और आवश्यकतानुसार रासायनिक विधियाँ",
+      "केवल अधिक कीटनाशक",
+      "केवल सिंचाई",
+      "केवल कटाई"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_185",
+    "question_en": "Basic unit of fabric construction is:",
+    "question_hi": "कपड़े की संरचना की मूल इकाई है:",
+    "options_en": [
+      "Stitch",
+      "Button",
+      "Zip",
+      "Hem"
+    ],
+    "options_hi": [
+      "टाँका",
+      "बटन",
+      "ज़िप",
+      "हेम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_186",
+    "question_en": "Lengthwise yarns in woven fabric are:",
+    "question_hi": "बुने कपड़े में लम्बाई के धागे कहलाते हैं:",
+    "options_en": [
+      "Weft",
+      "Warp",
+      "Bias",
+      "Selvedge"
+    ],
+    "options_hi": [
+      "बाना",
+      "ताना",
+      "तिरछा",
+      "किनारा"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_187",
+    "question_en": "Seam allowance is:",
+    "question_hi": "सीम अलाउंस है:",
+    "options_en": [
+      "Extra fabric beyond stitch line",
+      "A button type",
+      "Needle size",
+      "Fabric dye"
+    ],
+    "options_hi": [
+      "सिलाई रेखा से बाहर अतिरिक्त कपड़ा",
+      "बटन का प्रकार",
+      "सुई का आकार",
+      "कपड़े का रंग"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_188",
+    "question_en": "Pattern markings are transferred using:",
+    "question_hi": "पैटर्न के निशान स्थानान्तरित करने का उपकरण है:",
+    "options_en": [
+      "Tailor’s chalk",
+      "Thimble",
+      "Seam ripper",
+      "Pinking shears"
+    ],
+    "options_hi": [
+      "दर्जी की चॉक",
+      "थिम्बल",
+      "सीम रिपर",
+      "पिंकिंग कैंची"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_189",
+    "question_en": "Bias cut is approximately at:",
+    "question_hi": "बायस कट लगभग किस कोण पर होता है?",
+    "options_en": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "options_hi": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_190",
+    "question_en": "A hem is used to:",
+    "question_hi": "हेम का उपयोग होता है:",
+    "options_en": [
+      "Finish garment edge",
+      "Join sleeves",
+      "Make buttonhole",
+      "Measure waist"
+    ],
+    "options_hi": [
+      "कपड़े का किनारा साफ़ करना",
+      "आस्तीन जोड़ना",
+      "काज बनाना",
+      "कमर मापना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_191",
+    "question_en": "Temporary joining stitch is:",
+    "question_hi": "अस्थायी जोड़ने वाला टाँका है:",
+    "options_en": [
+      "Basting",
+      "Back stitch",
+      "Buttonhole",
+      "Chain stitch"
+    ],
+    "options_hi": [
+      "बास्टिंग",
+      "बैक स्टिच",
+      "काज टाँका",
+      "चेन स्टिच"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_192",
+    "question_en": "Upper thread tension is controlled by:",
+    "question_hi": "ऊपरी धागे का तनाव नियंत्रित करता है:",
+    "options_en": [
+      "Tension regulator",
+      "Bobbin case",
+      "Feed dog",
+      "Presser foot"
+    ],
+    "options_hi": [
+      "टेंशन रेगुलेटर",
+      "बॉबिन केस",
+      "फीड डॉग",
+      "प्रेसर फुट"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_193",
+    "question_en": "Pattern made to personal measurements is:",
+    "question_hi": "व्यक्तिगत माप से बना पैटर्न है:",
+    "options_en": [
+      "Made-to-measure pattern",
+      "Standard pattern",
+      "Drapery",
+      "Motif"
+    ],
+    "options_hi": [
+      "व्यक्तिगत माप का पैटर्न",
+      "मानक पैटर्न",
+      "ड्रेपरी",
+      "मोटिफ"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_194",
+    "question_en": "Flax fibres produce:",
+    "question_hi": "अलसी के रेशों से बनता है:",
+    "options_en": [
+      "Linen",
+      "Silk",
+      "Wool",
+      "Nylon"
+    ],
+    "options_hi": [
+      "लिनन",
+      "रेशम",
+      "ऊन",
+      "नायलॉन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_195",
+    "question_en": "French seam is useful for:",
+    "question_hi": "फ्रेंच सीम उपयोगी है:",
+    "options_en": [
+      "Enclosing raw edges",
+      "Making pleats",
+      "Attaching only zips",
+      "Cutting curves"
+    ],
+    "options_hi": [
+      "कच्चे किनारे भीतर बन्द करने",
+      "प्लीट बनाने",
+      "केवल ज़िप लगाने",
+      "घुमाव काटने"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_196",
+    "question_en": "Needle is held by which sewing machine part?",
+    "question_hi": "सिलाई मशीन में सुई को पकड़ता है:",
+    "options_en": [
+      "Needle clamp",
+      "Bobbin",
+      "Spool pin",
+      "Hand wheel"
+    ],
+    "options_hi": [
+      "नीडल क्लैम्प",
+      "बॉबिन",
+      "स्पूल पिन",
+      "हैंड व्हील"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_197",
+    "question_en": "Seven basic swaras are:",
+    "question_hi": "सात मूल स्वर हैं:",
+    "options_en": [
+      "Sa Re Ga Ma Pa Dha Ni",
+      "Do Re Mi Fa Sol La Ti",
+      "Sa Ga Ma Dha Ni Re Pa",
+      "Re Ga Pa Dha Sa Ma Ni"
+    ],
+    "options_hi": [
+      "सा रे ग म प ध नि",
+      "डो रे मी फा सोल ला टी",
+      "सा ग म ध नि रे प",
+      "रे ग प ध सा म नि"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_198",
+    "question_en": "Aroha means:",
+    "question_hi": "आरोह का अर्थ है:",
+    "options_en": [
+      "Ascending note order",
+      "Descending order",
+      "Rhythmic cycle",
+      "Lyrics"
+    ],
+    "options_hi": [
+      "स्वरों का आरोही क्रम",
+      "अवरोही क्रम",
+      "ताल चक्र",
+      "गीत के बोल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_199",
+    "question_en": "Tala is a system of:",
+    "question_hi": "ताल किसकी व्यवस्था है?",
+    "options_en": [
+      "Rhythm and time cycles",
+      "Pitch only",
+      "Lyrics",
+      "Tuning"
+    ],
+    "options_hi": [
+      "लय और मात्रा चक्र",
+      "केवल स्वर ऊँचाई",
+      "गीत के बोल",
+      "स्वर मिलाना"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_200",
+    "question_en": "First beat of a tala cycle is:",
+    "question_hi": "ताल चक्र की पहली मात्रा है:",
+    "options_en": [
+      "Sam",
+      "Khali",
+      "Tali",
+      "Matra"
+    ],
+    "options_hi": [
+      "सम",
+      "खाली",
+      "ताली",
+      "मात्रा"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_201",
+    "question_en": "Dhrupad is a form of:",
+    "question_hi": "ध्रुपद किसका रूप है?",
+    "options_en": [
+      "Hindustani vocal music",
+      "Carnatic percussion",
+      "Folk dance",
+      "Theatre"
+    ],
+    "options_hi": [
+      "हिन्दुस्तानी गायन",
+      "कर्नाटक तालवाद्य",
+      "लोक नृत्य",
+      "रंगमंच"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_202",
+    "question_en": "A morning raga is traditionally:",
+    "question_hi": "परम्परागत प्रातःकालीन राग है:",
+    "options_en": [
+      "Bhairav",
+      "Yaman",
+      "Darbari",
+      "Bageshri"
+    ],
+    "options_hi": [
+      "भैरव",
+      "यमन",
+      "दरबारी",
+      "बागेश्री"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_203",
+    "question_en": "‘Vande Mataram’ was written by:",
+    "question_hi": "‘वन्दे मातरम्’ के रचयिता हैं:",
+    "options_en": [
+      "Tagore",
+      "Bankim Chandra Chatterjee",
+      "Sarojini Naidu",
+      "Vidyasagar"
+    ],
+    "options_hi": [
+      "टैगोर",
+      "बंकिमचन्द्र चट्टोपाध्याय",
+      "सरोजिनी नायडू",
+      "विद्यासागर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_204",
+    "question_en": "Meend means:",
+    "question_hi": "मींड का अर्थ है:",
+    "options_en": [
+      "Gliding between notes",
+      "Sharp attack",
+      "Pause",
+      "Fixed beat"
+    ],
+    "options_hi": [
+      "स्वरों के बीच सरकना",
+      "तीव्र आघात",
+      "विराम",
+      "निश्चित ताल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_205",
+    "question_en": "A composer of Carnatic Trinity is:",
+    "question_hi": "कर्नाटक संगीत त्रिमूर्ति के संगीतकार हैं:",
+    "options_en": [
+      "Tyagaraja",
+      "Tansen",
+      "Amir Khusro",
+      "Sadarang"
+    ],
+    "options_hi": [
+      "त्यागराज",
+      "तानसेन",
+      "अमीर खुसरो",
+      "सदारंग"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_206",
+    "question_en": "Khyal is:",
+    "question_hi": "ख्याल है:",
+    "options_en": [
+      "Major Hindustani vocal genre",
+      "Percussion instrument",
+      "Dance costume",
+      "Folk theatre"
+    ],
+    "options_hi": [
+      "हिन्दुस्तानी गायन की प्रमुख शैली",
+      "ताल वाद्य",
+      "नृत्य वेशभूषा",
+      "लोक नाट्य"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_207",
+    "question_en": "Laya means:",
+    "question_hi": "लय का अर्थ है:",
+    "options_en": [
+      "Tempo",
+      "Pitch",
+      "Timbre",
+      "Notation"
+    ],
+    "options_hi": [
+      "गति",
+      "स्वर की ऊँचाई",
+      "ध्वनि-गुण",
+      "स्वरलिपि"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_208",
+    "question_en": "Tivra swara in Hindustani music is:",
+    "question_hi": "हिन्दुस्तानी संगीत में तीव्र स्वर है:",
+    "options_en": [
+      "Ma",
+      "Sa",
+      "Pa",
+      "Dha"
+    ],
+    "options_hi": [
+      "म",
+      "सा",
+      "प",
+      "ध"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_209",
+    "question_en": "Sitar is a:",
+    "question_hi": "सितार है:",
+    "options_en": [
+      "Plucked string instrument",
+      "Wind instrument",
+      "Membrane percussion",
+      "Metal idiophone"
+    ],
+    "options_hi": [
+      "तत् वाद्य",
+      "सुषिर वाद्य",
+      "अवनद्ध वाद्य",
+      "घन वाद्य"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_210",
+    "question_en": "Tabla belongs to which category?",
+    "question_hi": "तबला किस वाद्य वर्ग में है?",
+    "options_en": [
+      "Avanaddha",
+      "Tat",
+      "Sushir",
+      "Ghan"
+    ],
+    "options_hi": [
+      "अवनद्ध",
+      "तत्",
+      "सुषिर",
+      "घन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_211",
+    "question_en": "Bansuri is traditionally made from:",
+    "question_hi": "बाँसुरी परम्परागत रूप से बनती है:",
+    "options_en": [
+      "Bamboo",
+      "Metal wire",
+      "Leather",
+      "Clay"
+    ],
+    "options_hi": [
+      "बाँस",
+      "धातु तार",
+      "चमड़ा",
+      "मिट्टी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_212",
+    "question_en": "The resonating gourd of sitar is called:",
+    "question_hi": "सितार के अनुनादक तुम्बे को कहते हैं:",
+    "options_en": [
+      "Tumba",
+      "Plectrum",
+      "Bridge",
+      "Peg"
+    ],
+    "options_hi": [
+      "तुम्बा",
+      "मिज़राब",
+      "घुड़च",
+      "खूँटी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_213",
+    "question_en": "Ustad Bismillah Khan played:",
+    "question_hi": "उस्ताद बिस्मिल्लाह ख़ाँ बजाते थे:",
+    "options_en": [
+      "Shehnai",
+      "Sarod",
+      "Santoor",
+      "Tabla"
+    ],
+    "options_hi": [
+      "शहनाई",
+      "सरोद",
+      "सन्तूर",
+      "तबला"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_214",
+    "question_en": "Tanpura provides:",
+    "question_hi": "तानपुरा प्रदान करता है:",
+    "options_en": [
+      "Drone accompaniment",
+      "Melody solo",
+      "Rhythmic beats",
+      "Percussion bass"
+    ],
+    "options_hi": [
+      "स्वर आधार",
+      "मुख्य धुन",
+      "ताल की थाप",
+      "तालवाद्य बेस"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_215",
+    "question_en": "Sarod is a:",
+    "question_hi": "सरोद है:",
+    "options_en": [
+      "Plucked string instrument",
+      "Bowed string instrument",
+      "Wind instrument",
+      "Drum"
+    ],
+    "options_hi": [
+      "तत् वाद्य",
+      "गज से बजने वाला तार वाद्य",
+      "सुषिर वाद्य",
+      "ढोल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_216",
+    "question_en": "Which instrument is played with a bow?",
+    "question_hi": "कौन-सा वाद्य गज से बजता है?",
+    "options_en": [
+      "Sarangi",
+      "Sitar",
+      "Tabla",
+      "Flute"
+    ],
+    "options_hi": [
+      "सारंगी",
+      "सितार",
+      "तबला",
+      "बाँसुरी"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_217",
+    "question_en": "Jhala is generally the:",
+    "question_hi": "झाला सामान्यतः होता है:",
+    "options_en": [
+      "Fast concluding section",
+      "Slow alap opening",
+      "Spoken introduction",
+      "Tuning pause"
+    ],
+    "options_hi": [
+      "तीव्र समापन भाग",
+      "धीमा आलाप",
+      "मौखिक परिचय",
+      "स्वर मिलाने का विराम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_218",
+    "question_en": "Sitar plectrum is called:",
+    "question_hi": "सितार का मिज़राब है:",
+    "options_en": [
+      "Finger-worn wire plectrum",
+      "Bow",
+      "Drumstick",
+      "Reed"
+    ],
+    "options_hi": [
+      "उँगली में पहना तार का मिज़राब",
+      "गज",
+      "ड्रम स्टिक",
+      "रीड"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_219",
+    "question_en": "Santoor is traditionally associated with:",
+    "question_hi": "सन्तूर परम्परागत रूप से जुड़ा है:",
+    "options_en": [
+      "Kashmir",
+      "Kerala",
+      "Rajasthan",
+      "Assam"
+    ],
+    "options_hi": [
+      "कश्मीर",
+      "केरल",
+      "राजस्थान",
+      "असम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_220",
+    "question_en": "A bridge on a string instrument transmits:",
+    "question_hi": "तार वाद्य में ब्रिज किसे पहुँचाता है?",
+    "options_en": [
+      "String vibration to resonator",
+      "Stores strings",
+      "Changes scale electronically",
+      "Produces wind"
+    ],
+    "options_hi": [
+      "तार के कम्पन को अनुनादक तक",
+      "तारों को रखता है",
+      "इलेक्ट्रॉनिक स्केल बदलता है",
+      "वायु बनाता है"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_221",
+    "question_en": "Which Article provides the right to constitutional remedies?",
+    "question_hi": "संवैधानिक उपचारों का अधिकार किस अनुच्छेद में है?",
+    "options_en": [
+      "32",
+      "14",
+      "19",
+      "44"
+    ],
+    "options_hi": [
+      "32",
+      "14",
+      "19",
+      "44"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_222",
+    "question_en": "The first President of India was:",
+    "question_hi": "भारत के प्रथम राष्ट्रपति थे:",
+    "options_en": [
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "Zakir Husain",
+      "V. V. Giri"
+    ],
+    "options_hi": [
+      "राजेन्द्र प्रसाद",
+      "एस. राधाकृष्णन",
+      "जाकिर हुसैन",
+      "वी. वी. गिरि"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_223",
+    "question_en": "‘दशानन’ में कौन-सा समास है?",
+    "question_hi": "‘दशानन’ में कौन-सा समास है?",
+    "options_en": [
+      "द्विगु",
+      "बहुव्रीहि",
+      "द्वंद्व",
+      "अव्ययीभाव"
+    ],
+    "options_hi": [
+      "द्विगु",
+      "बहुव्रीहि",
+      "द्वंद्व",
+      "अव्ययीभाव"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_224",
+    "question_en": "‘जिसका कोई शत्रु न हो’ के लिए एक शब्द है:",
+    "question_hi": "‘जिसका कोई शत्रु न हो’ के लिए एक शब्द है:",
+    "options_en": [
+      "अजातशत्रु",
+      "दुर्जन",
+      "शत्रुघ्न",
+      "मित्रवत"
+    ],
+    "options_hi": [
+      "अजातशत्रु",
+      "दुर्जन",
+      "शत्रुघ्न",
+      "मित्रवत"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_225",
+    "question_en": "‘देवालयः’ इत्यत्र सन्धिः अस्ति:",
+    "question_hi": "‘देवालयः’ में कौन-सी सन्धि है?",
+    "options_en": [
+      "दीर्घ",
+      "गुण",
+      "वृद्धि",
+      "यण्"
+    ],
+    "options_hi": [
+      "दीर्घ",
+      "गुण",
+      "वृद्धि",
+      "यण्"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_226",
+    "question_en": "‘पठामः’ इति क्रियापदस्य पुरुष-वचनम् किम्?",
+    "question_hi": "‘पठामः’ क्रियापद का पुरुष-वचन है:",
+    "options_en": [
+      "उत्तमपुरुष बहुवचन",
+      "मध्यमपुरुष बहुवचन",
+      "प्रथमपुरुष एकवचन",
+      "उत्तमपुरुष एकवचन"
+    ],
+    "options_hi": [
+      "उत्तम पुरुष बहुवचन",
+      "मध्यम पुरुष बहुवचन",
+      "प्रथम पुरुष एकवचन",
+      "उत्तम पुरुष एकवचन"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_227",
+    "question_en": "‘मतला’ in a ghazal refers to:",
+    "question_hi": "ग़ज़ल में ‘मतला’ किसे कहते हैं?",
+    "options_en": [
+      "Opening couplet",
+      "Last couplet",
+      "Poet’s pen name",
+      "refrain"
+    ],
+    "options_hi": [
+      "पहला शेर",
+      "अन्तिम शेर",
+      "शायर का तख़ल्लुस",
+      "रदीफ़"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_228",
+    "question_en": "‘तख़ल्लुस’ means:",
+    "question_hi": "‘तख़ल्लुस’ का अर्थ है:",
+    "options_en": [
+      "Pen name",
+      "Book title",
+      "Metre",
+      "Rhyme"
+    ],
+    "options_hi": [
+      "उपनाम/शायर का नाम",
+      "पुस्तक शीर्षक",
+      "बहर",
+      "क़ाफ़िया"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_229",
+    "question_en": "The antonym of ‘benevolent’ is:",
+    "question_hi": "‘Benevolent’ का विलोम है:",
+    "options_en": [
+      "Kind",
+      "Malevolent",
+      "Generous",
+      "Helpful"
+    ],
+    "options_hi": [
+      "दयालु",
+      "दुर्भावनापूर्ण",
+      "उदार",
+      "सहायक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_230",
+    "question_en": "‘The Rime of the Ancient Mariner’ was written by:",
+    "question_hi": "‘The Rime of the Ancient Mariner’ किसने लिखी?",
+    "options_en": [
+      "Coleridge",
+      "Wordsworth",
+      "Shelley",
+      "Blake"
+    ],
+    "options_hi": [
+      "कॉलरिज",
+      "वर्ड्सवर्थ",
+      "शेली",
+      "ब्लेक"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_231",
+    "question_en": "The determinant of [[2,0],[0,3]] is:",
+    "question_hi": "मैट्रिक्स [[2,0],[0,3]] का सारणिक है:",
+    "options_en": [
+      "0",
+      "5",
+      "6",
+      "−6"
+    ],
+    "options_hi": [
+      "0",
+      "5",
+      "6",
+      "−6"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_232",
+    "question_en": "The value of log₁₀ 1000 is:",
+    "question_hi": "log₁₀ 1000 का मान है:",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "10"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "10"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_233",
+    "question_en": "The SI unit of power is:",
+    "question_hi": "शक्ति का SI मात्रक है:",
+    "options_en": [
+      "Joule",
+      "Watt",
+      "Newton",
+      "Ampere"
+    ],
+    "options_hi": [
+      "जूल",
+      "वाट",
+      "न्यूटन",
+      "एम्पियर"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_234",
+    "question_en": "Which acid is present in vinegar?",
+    "question_hi": "सिरके में कौन-सा अम्ल होता है?",
+    "options_en": [
+      "Citric",
+      "Acetic",
+      "Lactic",
+      "Formic"
+    ],
+    "options_hi": [
+      "सिट्रिक",
+      "एसिटिक",
+      "लैक्टिक",
+      "फॉर्मिक"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_235",
+    "question_en": "The site of protein synthesis is:",
+    "question_hi": "प्रोटीन संश्लेषण का स्थान है:",
+    "options_en": [
+      "Ribosome",
+      "Lysosome",
+      "Vacuole",
+      "Centrosome"
+    ],
+    "options_hi": [
+      "राइबोसोम",
+      "लाइसोसोम",
+      "रिक्तिका",
+      "सेन्ट्रोसोम"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_236",
+    "question_en": "Which blood group is the universal recipient for red-cell transfusion?",
+    "question_hi": "लाल रक्त कोशिका आधान के लिए सार्वत्रिक ग्राही समूह है:",
+    "options_en": [
+      "O−",
+      "AB+",
+      "A−",
+      "B+"
+    ],
+    "options_hi": [
+      "O−",
+      "AB+",
+      "A−",
+      "B+"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_237",
+    "question_en": "The Dandi March took place in:",
+    "question_hi": "दांडी मार्च किस वर्ष हुआ?",
+    "options_en": [
+      "1920",
+      "1930",
+      "1942",
+      "1947"
+    ],
+    "options_hi": [
+      "1920",
+      "1930",
+      "1942",
+      "1947"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_238",
+    "question_en": "The Planning Commission was replaced by:",
+    "question_hi": "योजना आयोग का स्थान किसने लिया?",
+    "options_en": [
+      "Finance Commission",
+      "NITI Aayog",
+      "RBI",
+      "SEBI"
+    ],
+    "options_hi": [
+      "वित्त आयोग",
+      "नीति आयोग",
+      "RBI",
+      "SEBI"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_239",
+    "question_en": "A trial balance is prepared to check:",
+    "question_hi": "तलपट तैयार किया जाता है:",
+    "options_en": [
+      "Arithmetical accuracy of ledger posting",
+      "Profit only",
+      "Cash balance only",
+      "Market value"
+    ],
+    "options_hi": [
+      "खाता-बही की अंकगणितीय शुद्धता",
+      "केवल लाभ",
+      "केवल नकद शेष",
+      "बाजार मूल्य"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_240",
+    "question_en": "A liability payable within one year is usually:",
+    "question_hi": "एक वर्ष के भीतर देय दायित्व सामान्यतः है:",
+    "options_en": [
+      "Non-current liability",
+      "Current liability",
+      "Capital reserve",
+      "Fixed asset"
+    ],
+    "options_hi": [
+      "दीर्घकालीन देयता",
+      "चालू देयता",
+      "पूँजी आरक्षित",
+      "स्थायी सम्पत्ति"
+    ],
+    "correctIndex": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_241",
+    "question_en": "Night blindness is commonly caused by deficiency of:",
+    "question_hi": "रतौंधी सामान्यतः किसकी कमी से होती है?",
+    "options_en": [
+      "Vitamin A",
+      "Vitamin B1",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "options_hi": [
+      "विटामिन A",
+      "विटामिन B1",
+      "विटामिन C",
+      "विटामिन K"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_242",
+    "question_en": "The ability of muscles to exert force is:",
+    "question_hi": "मांसपेशियों द्वारा बल लगाने की क्षमता है:",
+    "options_en": [
+      "Strength",
+      "Agility",
+      "Balance",
+      "Coordination"
+    ],
+    "options_hi": [
+      "शक्ति",
+      "चपलता",
+      "सन्तुलन",
+      "समन्वय"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_243",
+    "question_en": "A line showing the outer edge of a form is called:",
+    "question_hi": "आकृति के बाहरी किनारे को दर्शाने वाली रेखा है:",
+    "options_en": [
+      "Contour line",
+      "Horizon",
+      "Axis",
+      "Vanishing line"
+    ],
+    "options_hi": [
+      "कॉन्टूर रेखा",
+      "क्षितिज",
+      "अक्ष",
+      "लुप्त रेखा"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "q_super_tet_science_244",
+    "question_en": "The ‘Bhasholi’ style is a school of:",
+    "question_hi": "‘बसोहली’ किस चित्रकला शैली का भाग है?",
+    "options_en": [
+      "Pahari painting",
+      "Mughal painting",
+      "Company painting",
+      "Bengal School"
+    ],
+    "options_hi": [
+      "पहाड़ी चित्रकला",
+      "मुगल चित्रकला",
+      "कम्पनी चित्रकला",
+      "बंगाल स्कूल"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium"
+  }
+]
